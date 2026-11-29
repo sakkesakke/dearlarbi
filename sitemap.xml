@@ -1,5 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://dearlarbi.com/</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://dearlarbi.com/privacy.html</loc><lastmod>2026-11-29</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dearlarbi.com/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/nl/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/fr/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/nl/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/fr/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/privacy.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/privacy.html"/>
+  </url>
 </urlset>

@@ -1,0 +1,1 @@
+{"extends":["html-validate:recommended"],"rules":{"no-trailing-whitespace":"off","attribute-boolean-style":"off","void-style":"off","attribute-empty-style":"off","no-inline-style":"error","long-title":"off","prefer-native-element":"off","no-redundant-role":"off","unique-landmark":"off","doctype-style":"off"}}

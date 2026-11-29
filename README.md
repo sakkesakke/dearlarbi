@@ -18,7 +18,9 @@ supabase/             Database schema for early-access sign-ups
 CNAME                 Custom domain for GitHub Pages
 ```
 
-No framework and no build step: edit the files and push.
+No framework. English is the source in `index.html` and `privacy.html`; translations live in `assets/js/i18n.js` and `assets/js/privacy-i18n.js`.
+
+After changing text, run `python3 tools/build_i18n.py` to regenerate the crawlable language pages (`/nl/`, `/fr/`, `/ar/`), titles, hreflang, structured data and `sitemap.xml`, then push.
 
 ## Principles
 - WCAG 2.1 AA (axe: 0 violations in light, dark and RTL), body text 18–20px, Atkinson Hyperlegible.

@@ -22,15 +22,10 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch { /* private mode */ } }
   };
 
-  /* ---------- Language ---------- */
-  const originals = new Map();
-  const originalTitle = document.title;
-  const metaDesc = document.querySelector('meta[name="description"]');
-  const originalDesc = metaDesc ? metaDesc.content : "";
-  let current = "en";
-
-  document.querySelectorAll("[data-i18n]").forEach((el) => originals.set(el, el.textContent));
-  document.querySelectorAll("[data-i18n-aria]").forEach((el) => originals.set(el.getAttribute("data-i18n-aria") + "@aria", el.getAttribute("aria-label")));
+  /* ---------- Language ----------
+     Each language is its own static page (/, /nl/, /fr/, /ar/) for search engines.
+     The page language comes from <html lang>; the switcher navigates between pages. */
+  let current = LANGS.includes(document.documentElement.lang) ? document.documentElement.lang : "en";
 
   function t(key) {
     const dict = I18N[current];
@@ -38,42 +33,27 @@
     return EN_MESSAGES[key] || "";
   }
 
-  function pickLanguage() {
-    const fromUrl = new URLSearchParams(location.search).get("lang");
-    if (LANGS.includes(fromUrl)) return fromUrl;
-    const saved = store.get("dl-lang");
-    if (LANGS.includes(saved)) return saved;
-    for (const l of navigator.languages || [navigator.language || "en"]) {
-      const base = String(l).slice(0, 2).toLowerCase();
-      if (LANGS.includes(base)) return base;
-    }
-    return "en";
+  function hrefFor(lang) {
+    const opt = document.querySelector(`#lang option[value="${lang}"]`);
+    return opt ? opt.dataset.href : null;
   }
 
-  function applyLanguage(lang) {
-    current = LANGS.includes(lang) ? lang : "en";
-    const dict = current === "en" ? null : I18N[current] || {};
-    document.documentElement.lang = current;
-    document.documentElement.dir = RTL.has(current) ? "rtl" : "ltr";
+  function go(lang) {
+    const href = hrefFor(lang);
+    if (href && lang !== current) location.assign(href + location.hash);
+  }
 
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.getAttribute("data-i18n");
-      el.textContent = (dict && dict[key]) || originals.get(el);
-    });
-    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
-      const key = el.getAttribute("data-i18n-aria");
-      el.setAttribute("aria-label", (dict && dict[key]) || originals.get(key + "@aria"));
-    });
-
-    if (document.getElementById("hero-title")) {
-      const meta = (I18N.meta || {})[current];
-      document.title = meta ? meta.title : originalTitle;
-      if (metaDesc) metaDesc.content = meta ? meta.desc : originalDesc;
+  // Old links like ?lang=nl, and a first visit from a Dutch/French/Arabic browser, go to the right page.
+  function routeVisitor() {
+    const fromUrl = new URLSearchParams(location.search).get("lang");
+    if (LANGS.includes(fromUrl)) { store.set("dl-lang", fromUrl); if (fromUrl !== current) { location.replace(hrefFor(fromUrl) + location.hash); return true; } return false; }
+    if (current !== "en" || store.get("dl-lang") || /bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)) return false;
+    for (const l of navigator.languages || [navigator.language || "en"]) {
+      const base = String(l).slice(0, 2).toLowerCase();
+      if (base === "en") return false;
+      if (LANGS.includes(base)) { location.replace(hrefFor(base) + location.hash); return true; }
     }
-
-    const select = document.getElementById("lang");
-    if (select) select.value = current;
-    renderClock();
+    return false;
   }
 
   /* ---------- Live phone mock (date, part of day, sun position) ---------- */
@@ -191,11 +171,13 @@
   }
 
   /* ---------- Start ---------- */
-  applyLanguage(pickLanguage());
-  document.getElementById("lang")?.addEventListener("change", (e) => {
-    store.set("dl-lang", e.target.value);
-    applyLanguage(e.target.value);
-  });
+  if (routeVisitor()) return;
+  const select = document.getElementById("lang");
+  if (select) {
+    select.value = current;
+    select.addEventListener("change", (e) => { store.set("dl-lang", e.target.value); go(e.target.value); });
+  }
+  renderClock();
   watchHeader();
   reveal();
   setupForm();
