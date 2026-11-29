@@ -428,3 +428,445 @@ ARTICLES = [
         },
     },
 ]
+
+SRC.update({
+    "nhs_dlb_main": ("NHS — Dementia with Lewy bodies", "https://www.nhs.uk/conditions/dementia-with-lewy-bodies/"),
+    "nhs_dlb_sym": ("NHS — Dementia with Lewy bodies: symptoms", "https://www.nhs.uk/conditions/dementia-with-lewy-bodies/symptoms/"),
+    "hse_dlb": ("HSE (Ireland) — Dementia with Lewy bodies", "https://www.hse.ie/conditions/dementia-lewy-bodies/"),
+    "as_del": ("Alzheimer's Society — Delirium: symptoms, diagnosis and treatment", "https://www.alzheimers.org.uk/delirium"),
+    "duk_del": ("Dementia UK — Delirium and dementia", "https://www.dementiauk.org/delirium/"),
+    "glos_del": ("Gloucestershire Hospitals NHS — Delirium (patient leaflet)", "https://www.gloshospitals.nhs.uk/your-visit/patient-information-leaflets/delirium-ghpi1174/"),
+    "alv_brochure": ("Alzheimer Liga Vlaanderen — Brochure familiegroepen, praatcafés en inloophuizen (provincie Antwerpen, 2025)", "https://www.laakdal.be/gemeenschappelijke-brochure-antwerpen-2025"),
+    "ecd": ("Expertisecentrum Dementie Vlaanderen — dementie.be", "https://www.dementie.be"),
+    "baluchon": ("RTBF — Alzheimer, aidants proches : vous n'êtes pas seuls (Baluchon Alzheimer)", "https://www.rtbf.be/article/alzheimer-aidants-proches-vous-n-etes-pas-seuls-9936943"),
+    "aidants": ("La Libre — Semaine des Aidants Proches (Wallonie et Bruxelles)", "https://www.lalibre.be/dernieres-depeches/2024/09/25/plus-de-70-activites-organisees-dans-le-cadre-de-la-11e-semaine-des-aidants-proches-SEVGBVTN2ZE7HDXMECLCGDYO4Y/"),
+    "duk_self": ("Dementia UK — Looking after yourself as a carer", "https://www.dementiauk.org/information-and-support/looking-after-yourself-as-a-carer/looking-after-yourself-when-youre-caring-for-someone-with-dementia/"),
+    "as_carer": ("Alzheimer's Society — Carers: looking after yourself (factsheet 523)", "https://www.alzheimers.org.uk/factsheet/523"),
+    "nhs_look": ("NHS — Looking after someone with dementia", "https://nhs.uk/conditions/dementia/living-with-dementia/looking-after-someone"),
+    "da_self": ("Dementia Australia — Taking care of yourself (help sheet, PDF)", "https://www.dementia.org.au/sites/default/files/2025-08/Helpsheet-LookingAfterFamiliesAndCarers_02-TakingCareOfYourself_english.pdf"),
+})
+
+ARTICLES += [
+    # ------------------------------------------------------------------ 5
+    {
+        "id": "lbd",
+        "sources": ["nhs_dlb_main", "nhs_dlb_sym", "hse_dlb", "lbs_hall"],
+        "nl": {
+            "slug": "wat-is-lewy-body-dementie",
+            "title": "Wat is Lewy body dementie? Uitleg voor families",
+            "short": "Wat is Lewy body dementie?",
+            "desc": "Lewy body dementie uitgelegd in gewone taal: de typische klachten (hallucinaties, schommelingen, bewegen, slaap), hoe de diagnose gesteld wordt, wat helpt en waar families op moeten letten.",
+            "lead": "Je naaste kreeg de diagnose Lewy body dementie, of de arts denkt eraan. Wat betekent dat? Hier vind je de belangrijkste dingen om te weten, zonder vakjargon.",
+            "quick": [
+                "Lewy body dementie is een van de meest voorkomende vormen van dementie.",
+                "Typisch: dingen zien die er niet zijn, sterke schommelingen van dag tot dag, trager bewegen en onrustig slapen.",
+                "Het geheugen is in het begin vaak minder aangetast dan bij alzheimer.",
+                "Er is geen genezing, maar behandeling en een goede aanpak helpen.",
+                "Belangrijk: antipsychotica kunnen bij deze vorm gevaarlijk zijn. Zeg altijd dat het om Lewy body dementie gaat.",
+            ],
+            "body": """
+<h2>Wat gebeurt er in de hersenen?</h2>
+<p>Bij Lewy body dementie vormen zich kleine klonters eiwit (\"Lewy bodies\") in zenuwcellen van de hersenen. Ze stapelen zich op in de delen die zorgen voor denken, zien en bewegen. Hoe dat precies schade geeft, weet men nog niet goed. De ziekte begint meestal na 65, ontwikkelt zich langzaam en wordt over meerdere jaren erger. Erfelijk is ze zelden.</p>
+<p>Je hoort ook de term <strong>Lewy body ziekte</strong>. Artsen gebruiken die soms liever, omdat niet iedereen met deze ziekte al dementie heeft.</p>
+
+<h2>De typische klachten</h2>
+<ul>
+<li><strong>Hallucinaties</strong>: dingen zien (soms horen of ruiken) die er niet zijn. Vaak mensen of dieren, heel levendig. Lees <a href=\"hallucinaties-lewy-body-dementie.html\">wat je kunt doen bij hallucinaties</a>.</li>
+<li><strong>Schommelingen</strong>: de ene dag of het ene uur helder, het volgende verward of heel slaperig. Dat kan onverwacht wisselen, binnen minuten of uren.</li>
+<li><strong>Bewegen</strong>: trager bewegen, stijve spieren, beven, onzeker stappen en vallen, zoals bij parkinson.</li>
+<li><strong>Slaap</strong>: praten in de slaap, dromen \"naspelen\" (slaan, roepen), en overdag veel slapen.</li>
+<li><strong>Denken</strong>: trager denken, moeite met begrijpen, oordelen en inschatten van afstanden. Het geheugen is vaak pas later sterk aangetast.</li>
+<li><strong>Andere</strong>: flauwvallen of duizeligheid bij het rechtstaan, slikproblemen, somberheid en angst.</li>
+</ul>
+
+<h2>Hoe wordt de diagnose gesteld?</h2>
+<p>Er is geen enkele test die het meteen bewijst. De arts kijkt naar het geheel: de klachten (vooral de typische combinatie hierboven), tests van het denkvermogen, bloedonderzoek om andere oorzaken uit te sluiten, en soms hersenscans. Vaak gebeurt dat in een geheugenkliniek of bij een neuroloog of geriater.</p>
+
+<h2>Wat helpt?</h2>
+<ul>
+<li><strong>Medicijnen tegen dementie</strong> (cholinesteraseremmers) kunnen helpen bij het denken en soms bij hallucinaties.</li>
+<li><strong>Andere medicijnen</strong> kunnen gericht helpen, bijvoorbeeld bij bewegingsklachten of bij de typische droomslaapstoornis. De arts weegt telkens voor- en nadelen af, want sommige middelen kunnen andere klachten erger maken.</li>
+<li><strong>Therapie</strong>: kinesitherapie voor bewegen en vallen, ergotherapie voor het dagelijks leven, logopedie bij slik- en spraakproblemen.</li>
+<li><strong>Het huis aanpassen</strong>: goed licht, geen struikelgevaar, handgrepen en leuningen.</li>
+<li><strong>Rust en structuur</strong>, en begrip voor de goede en slechte dagen.</li>
+</ul>
+
+<h2>Waar moet je als familie extra op letten?</h2>
+<ul>
+<li><strong>Antipsychotica</strong> kunnen bij Lewy body dementie zware reacties geven. Lees <a href=\"medicijnen-lewy-body-dementie.html\">ons artikel over medicijnen</a> en draag een kaart met de diagnose bij je.</li>
+<li><strong>Vallen</strong>: let op bij het rechtstaan (bloeddruk) en zorg voor een veilige weg naar het toilet, ook 's nachts.</li>
+<li><strong>Slikken</strong>: verslikken kan tot een longontsteking leiden. Vraag advies aan een logopedist als je naaste vaak hoest bij het eten.</li>
+<li><strong>Plotse verslechtering</strong> is niet altijd \"de ziekte\": het kan ook een <a href=\"delier-herkennen.html\">delier</a> zijn.</li>
+</ul>
+""",
+            "doctor": "<p>Bel de huisarts als de klachten <strong>plots</strong> veel erger worden, bij een val met hoofdletsel, bij hoge koorts, of als je naaste veel minder drinkt of eet. Bij bewusteloosheid, ernstige ademnood of een zware val: <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Kies in Dear Larbi \"Lewy body dementie\" en alles past zich aan: de tips, de waarschuwingen, het dagboek (met schommelingen en hallucinaties) en de <strong>alarmkaart</strong> met een waarschuwing voor antipsychotica. Zo heeft de hele familie dezelfde informatie.</p>",
+        },
+        "fr": {
+            "slug": "demence-a-corps-de-lewy",
+            "title": "Qu'est-ce que la démence à corps de Lewy ? Explications pour les familles",
+            "short": "La démence à corps de Lewy",
+            "desc": "La démence à corps de Lewy expliquée simplement : les symptômes typiques (hallucinations, fluctuations, mouvements, sommeil), le diagnostic, ce qui aide et les points d'attention pour les familles.",
+            "lead": "Votre proche a reçu un diagnostic de démence à corps de Lewy, ou le médecin l'envisage. Qu'est-ce que cela signifie ? Voici l'essentiel, sans jargon.",
+            "quick": [
+                "La démence à corps de Lewy est l'une des formes de démence les plus fréquentes.",
+                "Typique : voir des choses qui ne sont pas là, de fortes variations d'un jour à l'autre, des mouvements ralentis et un sommeil agité.",
+                "La mémoire est souvent moins touchée au début que dans la maladie d'Alzheimer.",
+                "Il n'existe pas de guérison, mais un traitement et un bon accompagnement aident.",
+                "Important : les antipsychotiques peuvent être dangereux dans cette forme. Précisez toujours qu'il s'agit d'une démence à corps de Lewy.",
+            ],
+            "body": """
+<h2>Que se passe-t-il dans le cerveau ?</h2>
+<p>Dans la démence à corps de Lewy, de petits amas de protéines (les « corps de Lewy ») se forment dans les cellules nerveuses du cerveau. Ils s'accumulent dans les zones qui gèrent la pensée, la vision et le mouvement. On ne sait pas encore exactement comment ils causent des dégâts. La maladie débute généralement après 65 ans, évolue lentement et s'aggrave sur plusieurs années. Elle est rarement héréditaire.</p>
+
+<h2>Les symptômes typiques</h2>
+<ul>
+<li><strong>Hallucinations</strong> : voir (parfois entendre ou sentir) des choses qui ne sont pas là. Souvent des personnes ou des animaux, très vivants. Lisez <a href=\"hallucinations-demence-corps-de-lewy.html\">que faire face aux hallucinations</a>.</li>
+<li><strong>Fluctuations</strong> : un jour ou une heure lucide, le moment suivant confus ou très somnolent. Cela peut changer de façon inattendue, en quelques minutes ou heures.</li>
+<li><strong>Mouvements</strong> : lenteur, raideur, tremblements, marche instable et chutes, comme dans la maladie de Parkinson.</li>
+<li><strong>Sommeil</strong> : parler en dormant, « vivre » ses rêves (frapper, crier), et beaucoup dormir la journée.</li>
+<li><strong>Pensée</strong> : pensée ralentie, difficultés à comprendre, à juger et à évaluer les distances. La mémoire n'est souvent fortement touchée que plus tard.</li>
+<li><strong>Autres</strong> : malaises ou vertiges en se levant, troubles de la déglutition, tristesse et anxiété.</li>
+</ul>
+
+<h2>Comment pose-t-on le diagnostic ?</h2>
+<p>Aucun test unique ne le prouve directement. Le médecin regarde l'ensemble : les symptômes (surtout la combinaison typique ci-dessus), des tests des capacités mentales, des prises de sang pour exclure d'autres causes et parfois des examens d'imagerie du cerveau. Cela se fait souvent dans une clinique de la mémoire, chez un neurologue ou un gériatre.</p>
+
+<h2>Qu'est-ce qui aide ?</h2>
+<ul>
+<li><strong>Les médicaments contre la démence</strong> (inhibiteurs de la cholinestérase) peuvent aider la pensée et parfois les hallucinations.</li>
+<li><strong>D'autres médicaments</strong> peuvent cibler par exemple les troubles moteurs ou le trouble du sommeil paradoxal typique. Le médecin pèse chaque fois le pour et le contre, car certains peuvent aggraver d'autres symptômes.</li>
+<li><strong>Les thérapies</strong> : kinésithérapie pour la marche et les chutes, ergothérapie pour la vie quotidienne, logopédie pour la déglutition et la parole.</li>
+<li><strong>Adapter le logement</strong> : bon éclairage, pas d'obstacles, barres d'appui et rampes.</li>
+<li><strong>Calme et routine</strong>, et de la compréhension pour les bons et les mauvais jours.</li>
+</ul>
+
+<h2>Les points d'attention pour la famille</h2>
+<ul>
+<li><strong>Les antipsychotiques</strong> peuvent provoquer des réactions graves. Lisez <a href=\"medicaments-demence-corps-de-lewy.html\">notre article sur les médicaments</a> et gardez une carte avec le diagnostic.</li>
+<li><strong>Les chutes</strong> : attention en se levant (tension) et prévoyez un chemin sûr vers les toilettes, aussi la nuit.</li>
+<li><strong>La déglutition</strong> : les fausses routes peuvent mener à une pneumonie. Demandez l'avis d'un logopède si votre proche tousse souvent en mangeant.</li>
+<li><strong>Une aggravation soudaine</strong> n'est pas toujours « la maladie » : cela peut être un <a href=\"delirium-reconnaitre.html\">delirium</a>.</li>
+</ul>
+""",
+            "doctor": "<p>Appelez le médecin traitant si les symptômes s'aggravent <strong>soudainement</strong>, après une chute avec choc à la tête, en cas de forte fièvre, ou si votre proche boit ou mange beaucoup moins. En cas de perte de conscience, de grande difficulté à respirer ou de chute grave : <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Choisissez « démence à corps de Lewy » dans Dear Larbi et tout s'adapte : les conseils, les avertissements, le journal (avec fluctuations et hallucinations) et la <strong>carte d'alerte</strong> avec un avertissement sur les antipsychotiques. Toute la famille a ainsi les mêmes informations.</p>",
+        },
+    },
+    # ------------------------------------------------------------------ 6
+    {
+        "id": "delirium",
+        "sources": ["as_del", "duk_del", "da_del", "glos_del"],
+        "nl": {
+            "slug": "delier-herkennen",
+            "title": "Delier bij dementie: plotse verwardheid herkennen",
+            "short": "Delier herkennen",
+            "desc": "Je naaste met dementie is plots veel verwarder, suffer of onrustiger? Dat kan een delier zijn: ernstig maar vaak behandelbaar. Zo herken je het, dit zijn de oorzaken en zo handel je snel.",
+            "lead": "Een delier lijkt op \"de dementie die erger wordt\", maar is iets anders: een plotse verwardheid met een lichamelijke oorzaak. Snel handelen maakt het verschil.",
+            "quick": [
+                "Een delier is een plotse, sterke verwardheid: het ontstaat in uren of dagen.",
+                "Het komt veel voor bij mensen met dementie en is makkelijk te missen.",
+                "Vaak zit er een oorzaak achter: infectie, uitdroging, verstopping, pijn, een medicijn.",
+                "Bel dezelfde dag de huisarts. Wacht niet tot het vanzelf overgaat.",
+                "Bij ernstige ziekte of gevaar: 112.",
+            ],
+            "body": """
+<h2>Wat is een delier?</h2>
+<p>Een delier is een <strong>plotse verandering</strong> in het denken: iemand wordt veel verwarder, gedesoriënteerd of kan zich niet meer concentreren. Bij dementie zijn die dingen er soms ook, maar bij een delier gebeurt het <strong>snel</strong>, in uren of dagen. Ouderen en mensen met dementie krijgen het veel vaker, zeker in het ziekenhuis.</p>
+<p>Een delier is ernstig en kan zelden levensbedreigend zijn, maar het is vaak goed te behandelen. Als de oorzaken gevonden en aangepakt worden, knappen de meeste mensen binnen enkele dagen op. Soms duurt het langer.</p>
+
+<h2>Hoe herken je het?</h2>
+<ul>
+<li>Veel verwarder dan gewoonlijk, of verward op een andere manier.</li>
+<li>Moeite om de aandacht ergens bij te houden.</li>
+<li><strong>Onrustig, prikkelbaar of agressief</strong> (het \"drukke\" delier), <strong>of juist heel stil, suf en teruggetrokken</strong> (het \"stille\" delier, dat vaak gemist wordt).</li>
+<li>Nieuwe hallucinaties of achterdocht.</li>
+<li>Anders slapen of eten, minder drinken.</li>
+<li>Schommelingen in de loop van de dag.</li>
+</ul>
+<p><strong>Let op bij Lewy body dementie:</strong> schommelingen en hallucinaties horen daar al bij, waardoor een delier nog makkelijker gemist wordt. Neem elke plotse of onverwachte verandering ernstig.</p>
+
+<h2>Wat zijn de oorzaken?</h2>
+<p>Bijna alles kan een delier uitlokken, en vaak zijn er meerdere oorzaken tegelijk. De meest voorkomende:</p>
+<ul>
+<li><strong>Infectie</strong>, bijvoorbeeld van de blaas of de longen.</li>
+<li><strong>Uitdroging</strong> en te weinig eten.</li>
+<li><strong>Verstopping</strong> of niet kunnen plassen.</li>
+<li><strong>Pijn</strong>.</li>
+<li><strong>Medicijnen</strong>: een nieuw middel, een andere dosis of plots stoppen.</li>
+<li>Een operatie, een val, slecht slapen, een nieuwe omgeving.</li>
+</ul>
+
+<h2>Wat doe je?</h2>
+<ol>
+<li><strong>Bel dezelfde dag de huisarts</strong> en zeg: \"Ik denk aan een delier, hij of zij is sinds gisteren veel verwarder.\" Wacht niet af.</li>
+<li><strong>Noteer wat je ziet</strong>: sinds wanneer, wat er veranderd is, koorts, plassen, drinken, nieuwe medicijnen.</li>
+<li><strong>Breng de medicijnlijst</strong> mee naar de arts of het ziekenhuis.</li>
+<li><strong>Blijf geruststellen</strong>: rustige stem, vertrouwde gezichten, goed licht overdag en rust 's nachts, bril en hoortoestel op.</li>
+<li><strong>Laat drinken</strong>, als dat veilig kan.</li>
+</ol>
+
+<h2>Een delier voorkomen</h2>
+<ul>
+<li>Genoeg drinken en eten, en letten op de stoelgang.</li>
+<li>Infecties en pijn snel laten behandelen.</li>
+<li>Bril en hoortoestel dragen, een klok en kalender in zicht.</li>
+<li>Bewegen overdag, een goede nachtrust.</li>
+<li>Bij een ziekenhuisopname: vertrouwde spullen meenemen, zoveel mogelijk aanwezig zijn, en het personeel vertellen hoe je naaste \"normaal\" is.</li>
+</ul>
+""",
+            "doctor": "<p>Een vermoeden van delier betekent: <strong>dezelfde dag</strong> een arts. Lijkt je naaste <strong>ernstig of plots heel ziek</strong> (hoge koorts, ademnood, niet meer wakker te krijgen)? Bel <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Het <strong>dagboek</strong> in Dear Larbi laat zien hoe je naaste \"normaal\" is, zodat je een plotse verandering sneller opmerkt en de arts duidelijke informatie kunt geven. Onder <strong>\"Wat nu?\"</strong> vind je de stappen bij \"plots veel suffer of verwarder dan gisteren\".</p>",
+        },
+        "fr": {
+            "slug": "delirium-reconnaitre",
+            "title": "Delirium et démence : reconnaître une confusion soudaine",
+            "short": "Reconnaître un delirium",
+            "desc": "Votre proche atteint de démence est soudain beaucoup plus confus, somnolent ou agité ? Cela peut être un delirium : grave mais souvent traitable. Comment le reconnaître, ses causes et comment agir vite.",
+            "lead": "Un delirium ressemble à « la démence qui s'aggrave », mais c'est autre chose : une confusion soudaine avec une cause physique. Agir vite fait toute la différence.",
+            "quick": [
+                "Le delirium est une confusion soudaine et forte : il apparaît en quelques heures ou jours.",
+                "Il est fréquent chez les personnes atteintes de démence et facile à manquer.",
+                "Il a souvent une cause : infection, déshydratation, constipation, douleur, médicament.",
+                "Appelez le médecin le jour même. N'attendez pas que cela passe tout seul.",
+                "En cas de maladie grave ou de danger : 112.",
+            ],
+            "body": """
+<h2>Qu'est-ce qu'un delirium ?</h2>
+<p>Le delirium est un <strong>changement soudain</strong> de la pensée : la personne devient beaucoup plus confuse, désorientée ou n'arrive plus à se concentrer. Dans la démence, ces signes peuvent exister, mais dans un delirium cela arrive <strong>vite</strong>, en quelques heures ou jours. Les personnes âgées et atteintes de démence en souffrent beaucoup plus souvent, surtout à l'hôpital.</p>
+<p>Le delirium est grave et peut, rarement, mettre la vie en danger, mais il se traite souvent bien. Quand les causes sont trouvées et traitées, la plupart des personnes vont mieux en quelques jours. Parfois, cela prend plus de temps.</p>
+
+<h2>Comment le reconnaître ?</h2>
+<ul>
+<li>Beaucoup plus confus que d'habitude, ou confus d'une autre manière.</li>
+<li>Difficulté à rester attentif.</li>
+<li><strong>Agité, irritable ou agressif</strong> (delirium « hyperactif »), <strong>ou au contraire très calme, somnolent et replié</strong> (delirium « hypoactif », souvent manqué).</li>
+<li>Nouvelles hallucinations ou méfiance.</li>
+<li>Sommeil ou appétit modifiés, boit moins.</li>
+<li>Variations au cours de la journée.</li>
+</ul>
+<p><strong>Attention dans la démence à corps de Lewy :</strong> fluctuations et hallucinations en font déjà partie, ce qui rend le delirium encore plus facile à manquer. Prenez au sérieux tout changement soudain ou inattendu.</p>
+
+<h2>Quelles sont les causes ?</h2>
+<p>Presque tout peut déclencher un delirium, et souvent plusieurs causes s'additionnent. Les plus fréquentes :</p>
+<ul>
+<li><strong>Une infection</strong>, par exemple urinaire ou pulmonaire.</li>
+<li><strong>La déshydratation</strong> et le manque de nourriture.</li>
+<li><strong>La constipation</strong> ou une rétention d'urine.</li>
+<li><strong>La douleur</strong>.</li>
+<li><strong>Les médicaments</strong> : un nouveau traitement, une autre dose ou un arrêt brutal.</li>
+<li>Une opération, une chute, un mauvais sommeil, un nouvel environnement.</li>
+</ul>
+
+<h2>Que faire ?</h2>
+<ol>
+<li><strong>Appelez le médecin traitant le jour même</strong> et dites : « Je pense à un delirium, il ou elle est beaucoup plus confus depuis hier. » N'attendez pas.</li>
+<li><strong>Notez ce que vous observez</strong> : depuis quand, ce qui a changé, fièvre, urine, boisson, nouveaux médicaments.</li>
+<li><strong>Prenez la liste des médicaments</strong> chez le médecin ou à l'hôpital.</li>
+<li><strong>Continuez à rassurer</strong> : voix calme, visages familiers, bonne lumière le jour et calme la nuit, lunettes et appareil auditif.</li>
+<li><strong>Faites boire</strong>, si c'est sans danger.</li>
+</ol>
+
+<h2>Prévenir le delirium</h2>
+<ul>
+<li>Boire et manger suffisamment, surveiller le transit.</li>
+<li>Faire traiter rapidement les infections et la douleur.</li>
+<li>Porter lunettes et appareil auditif, garder une horloge et un calendrier en vue.</li>
+<li>Bouger en journée, bien dormir la nuit.</li>
+<li>En cas d'hospitalisation : emporter des objets familiers, être présent autant que possible et expliquer au personnel comment est votre proche « d'habitude ».</li>
+</ul>
+""",
+            "doctor": "<p>Un soupçon de delirium signifie : un médecin <strong>le jour même</strong>. Votre proche semble <strong>gravement ou soudainement très malade</strong> (forte fièvre, difficulté à respirer, impossible à réveiller) ? Appelez le <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Le <strong>journal</strong> de Dear Larbi montre comment est votre proche « d'habitude », pour repérer plus vite un changement soudain et donner au médecin des informations claires. Dans <strong>« Que faire ? »</strong>, vous trouvez les étapes pour « soudain beaucoup plus somnolent ou confus qu'hier ».</p>",
+        },
+    },
+    # ------------------------------------------------------------------ 7
+    {
+        "id": "belgium",
+        "sources": ["alv_brochure", "ecd", "baluchon", "aidants"],
+        "nl": {
+            "slug": "hulp-bij-dementie-belgie",
+            "title": "Hulp bij dementie in België: waar kun je terecht?",
+            "short": "Hulp bij dementie in België",
+            "desc": "Overzicht voor families in Vlaanderen en Brussel: de gratis Dementielijn, familiegroepen, praatcafés, expertisecentra dementie, thuisverpleging, dagopvang en kortverblijf. Waar begin je?",
+            "lead": "Na de diagnose voelen veel families zich alleen. Toch bestaat er in België veel hulp. Dit is waar je kunt beginnen.",
+            "quick": [
+                "Gratis luisterlijn: Dementielijn van Alzheimer Liga Vlaanderen, 0800 88 100.",
+                "Lotgenoten: familiegroepen, praatcafés en inloophuizen dementie in heel Vlaanderen.",
+                "Advies en doorverwijzing: de regionale expertisecentra dementie (dementie.be).",
+                "Praktische hulp: huisarts, dienst maatschappelijk werk van je ziekenfonds, thuisverpleging.",
+                "Even op adem komen: dagopvang en kortverblijf voor je naaste.",
+            ],
+            "body": """
+<h2>1. Een luisterend oor en informatie</h2>
+<ul>
+<li><strong>Dementielijn van Alzheimer Liga Vlaanderen</strong>: <a href=\"tel:080088100\">0800&nbsp;88&nbsp;100</a> (gratis). Een team van deskundigen en ervaringsdeskundigen luistert naar je vragen en je verhaal.</li>
+<li><strong>Tele-Onthaal</strong>: <a href=\"tel:106\">106</a>, dag en nacht, als je gewoon iemand nodig hebt om mee te praten.</li>
+<li>Franstalig, ook in Brussel: <strong>Ligue Alzheimer</strong>, <a href=\"tel:080015225\">0800&nbsp;15&nbsp;225</a>.</li>
+</ul>
+
+<h2>2. Lotgenoten ontmoeten</h2>
+<p>Praten met mensen die hetzelfde meemaken, helpt vaak meer dan je verwacht. Alzheimer Liga Vlaanderen organiseert meer dan 100 regionale <strong>familiegroepen dementie</strong> (ook voor jongdementie). Daarnaast zijn er <strong>praatcafés dementie</strong> met een thema en <strong>inloophuizen</strong> waar je zonder afspraak binnen kunt. Deelnemen is meestal gratis en zonder inschrijving.</p>
+
+<h2>3. Advies op maat: de expertisecentra dementie</h2>
+<p>Vlaanderen heeft een Expertisecentrum Dementie Vlaanderen en regionale <strong>expertisecentra dementie</strong>. Je kunt er terecht met vragen over informatie en advies, en zij verwijzen je gericht door naar hulp in je buurt. Je vindt ze via <a href=\"https://www.dementie.be\" rel=\"noopener\">dementie.be</a>.</p>
+
+<h2>4. Praktische hulp thuis</h2>
+<ul>
+<li><strong>De huisarts</strong> is je eerste aanspreekpunt, ook voor doorverwijzing naar een geheugenkliniek, geriater of neuroloog.</li>
+<li><strong>De dienst maatschappelijk werk van je ziekenfonds</strong> helpt met vragen over premies, tegemoetkomingen, hulpmiddelen en het regelen van zorg.</li>
+<li><strong>Thuisverpleging</strong> helpt bijvoorbeeld bij wassen en medicatie, en <strong>gezinszorg</strong> bij het huishouden en de dagelijkse zorg.</li>
+<li>Vraag bij je <strong>gemeente</strong> of er een mantelzorgpremie of andere steun voor mantelzorgers is.</li>
+</ul>
+
+<h2>5. Even op adem komen</h2>
+<ul>
+<li><strong>Dagopvang</strong> (een dagverzorgingscentrum): je naaste gaat één of meer dagen per week naar een plek met activiteiten en zorg.</li>
+<li><strong>Kortverblijf</strong> in een woonzorgcentrum: enkele dagen of weken, bijvoorbeeld als jij op vakantie gaat of zelf ziek bent.</li>
+<li>Ook vrijwilligers en oppasdiensten kunnen je een paar uur vrij maken.</li>
+</ul>
+<p>Hulp aanvaarden is geen falen. Het zorgt ervoor dat je het langer volhoudt. Lees ook <a href=\"zorgen-voor-jezelf-mantelzorger.html\">zorgen voor jezelf als mantelzorger</a>.</p>
+""",
+            "doctor": "<p>Bij medische vragen is de <strong>huisarts</strong> je eerste stap. Buiten de uren: de <strong>huisartsenwachtpost</strong> via <a href=\"tel:1733\">1733</a>. Bij levensgevaar: <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>In Dear Larbi staan de belangrijke hulplijnen voor jouw land altijd onder <strong>Hulp</strong>. In <strong>Familie</strong> zet je de nummers van huisarts, thuisverpleging en dagopvang samen, zodat iedereen ze heeft. En met \"hulp vragen\" stuur je de familie een concreet verzoek.</p>",
+        },
+        "fr": {
+            "slug": "aide-demence-belgique",
+            "title": "Aide et soutien pour la démence en Belgique : à qui s'adresser ?",
+            "short": "Aide en Belgique",
+            "desc": "Aperçu pour les familles en Wallonie et à Bruxelles : la ligne gratuite de la Ligue Alzheimer, les Alzheimer Cafés, le répit avec Baluchon Alzheimer, les associations d'aidants proches, les centres de jour et le court séjour.",
+            "lead": "Après le diagnostic, beaucoup de familles se sentent seules. Pourtant, il existe beaucoup d'aide en Belgique. Voici par où commencer.",
+            "quick": [
+                "Ligne d'écoute gratuite : Ligue Alzheimer, 0800 15 225.",
+                "Rencontres : Alzheimer Cafés et groupes de parole dans toutes les provinces et à Bruxelles.",
+                "Répit à domicile : Baluchon Alzheimer Belgique.",
+                "Aidants proches : associations en Wallonie et à Bruxelles.",
+                "Pour souffler : centre d'accueil de jour et court séjour pour votre proche.",
+            ],
+            "body": """
+<h2>1. Écoute et information</h2>
+<ul>
+<li><strong>Ligue Alzheimer</strong> : <a href=\"tel:080015225\">0800&nbsp;15&nbsp;225</a> (gratuit). Informations, écoute et orientation vers les activités près de chez vous.</li>
+<li><strong>Télé-Accueil</strong> : <a href=\"tel:107\">107</a>, jour et nuit, quand vous avez simplement besoin de parler à quelqu'un.</li>
+<li>En néerlandais : la <strong>Dementielijn</strong> d'Alzheimer Liga Vlaanderen, <a href=\"tel:080088100\">0800&nbsp;88&nbsp;100</a>.</li>
+</ul>
+
+<h2>2. Rencontrer d'autres familles</h2>
+<p>Parler avec des personnes qui vivent la même chose aide souvent plus qu'on ne le pense. La Ligue Alzheimer organise dans toutes les provinces et à Bruxelles des <strong>Alzheimer Cafés</strong>, des groupes de parole et des conférences pour les malades et leurs proches.</p>
+
+<h2>3. Le répit, sans culpabilité</h2>
+<ul>
+<li><strong>Baluchon Alzheimer Belgique</strong> offre du répit et du soutien aux aidants proches : une personne prend le relais à domicile, en respectant les habitudes de votre proche, par exemple si vous partez quelques jours ou devez être hospitalisé.</li>
+<li><strong>Centre d'accueil de jour</strong> : votre proche passe une ou plusieurs journées par semaine dans un lieu avec activités et soins.</li>
+<li><strong>Court séjour</strong> en maison de repos : quelques jours ou semaines, par exemple pendant vos vacances ou si vous êtes malade.</li>
+</ul>
+
+<h2>4. Le soutien aux aidants proches</h2>
+<p>En Wallonie et à Bruxelles, les associations <strong>Aidants Proches</strong> défendent et soutiennent les personnes qui accompagnent un proche dépendant. Chaque année, la Semaine des Aidants Proches propose des activités de détente, de répit et d'information. Renseignez-vous aussi sur le statut d'aidant proche et sur les aides de votre commune.</p>
+
+<h2>5. L'aide pratique à domicile</h2>
+<ul>
+<li><strong>Le médecin traitant</strong> est votre premier contact, aussi pour être orienté vers une clinique de la mémoire, un gériatre ou un neurologue.</li>
+<li><strong>Le service social de votre mutualité</strong> aide pour les primes, les interventions, le matériel et l'organisation des soins.</li>
+<li><strong>Les soins infirmiers à domicile</strong> aident par exemple pour la toilette et les médicaments, et les <strong>aides familiales</strong> pour le ménage et les soins quotidiens.</li>
+</ul>
+<p>Accepter de l'aide n'est pas un échec. C'est ce qui vous permet de tenir plus longtemps. Lisez aussi <a href=\"prendre-soin-de-soi-aidant.html\">prendre soin de soi quand on est aidant</a>.</p>
+""",
+            "doctor": "<p>Pour une question médicale, le <strong>médecin traitant</strong> est la première étape. En dehors des heures : le <strong>poste de garde</strong> via le <a href=\"tel:1733\">1733</a>. En cas de danger de mort : <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Dans Dear Larbi, les lignes d'aide importantes de votre pays sont toujours sous <strong>Aide</strong>. Dans <strong>Famille</strong>, vous rassemblez les numéros du médecin, des soins à domicile et du centre de jour pour que chacun les ait. Et vous pouvez envoyer à la famille une demande d'aide concrète.</p>",
+        },
+    },
+    # ------------------------------------------------------------------ 8
+    {
+        "id": "carer",
+        "sources": ["duk_self", "as_carer", "nhs_look", "da_self"],
+        "nl": {
+            "slug": "zorgen-voor-jezelf-mantelzorger",
+            "title": "Zorgen voor jezelf als mantelzorger bij dementie",
+            "short": "Zorgen voor jezelf",
+            "desc": "Zorgen voor iemand met dementie is zwaar. Waarom zorgen voor jezelf geen luxe is, signalen van overbelasting, en kleine en grote manieren om op adem te komen.",
+            "lead": "Het is zoals in het vliegtuig: eerst je eigen zuurstofmasker, dan dat van de ander. Wie zichzelf vergeet, houdt het niet vol.",
+            "quick": [
+                "Zorgen voor jezelf is geen egoïsme: je kunt pas goed zorgen als je zelf overeind blijft.",
+                "Alle gevoelens mogen: verdriet, boosheid, schuld, rouw terwijl de ander er nog is.",
+                "Verdeel de zorg: maak een rooster met familie en vrienden, ook voor het huishouden.",
+                "Neem pauzes, ook kleine: een wandeling, een telefoontje, een uur voor jezelf.",
+                "Ga naar je eigen huisarts bij slapeloosheid, somberheid of lichamelijke klachten.",
+            ],
+            "body": """
+<h2>Waarom dit zo belangrijk is</h2>
+<p>Zorgen voor iemand met dementie kan een taak van 24 uur per dag worden, lichamelijk en emotioneel. Veel mantelzorgers combineren het met werk, kinderen of hun eigen gezondheid. Als je zelf lichamelijk en emotioneel gezond blijft, kun je ook beter voor je naaste zorgen, en blijft jullie band beter.</p>
+
+<h2>Signalen dat het te veel wordt</h2>
+<ul>
+<li>Je slaapt slecht of bent voortdurend moe.</li>
+<li>Je bent sneller geïrriteerd, of je huilt vaker.</li>
+<li>Je ziet vrienden niet meer en hebt nergens zin in.</li>
+<li>Je negeert je eigen klachten: hoofdpijn, rugpijn, somberheid.</li>
+<li>Je denkt: \"Als ik ermee stop, valt alles in elkaar.\"</li>
+</ul>
+<p>Herken je dit? Dan is het tijd om hulp te vragen. Niet later, nu.</p>
+
+<h2>Wat helpt</h2>
+<ol>
+<li><strong>Praat erover</strong> met familie, vrienden of lotgenoten. Een familiegroep of praatcafé dementie kan heel veel steun geven.</li>
+<li><strong>Verdeel de zorg.</strong> Maak een rooster met de familie, ook voor koken, boodschappen en poetsen. Vraag concreet: \"Kun jij dinsdag van 14 tot 17 uur?\"</li>
+<li><strong>Neem regelmatig pauze</strong>: dagopvang of kortverblijf voor je naaste, of iemand die een paar uur overneemt.</li>
+<li><strong>Kleine momenten tellen</strong>: een wandeling, muziek, een telefoon- of videogesprek met een vriend op een vast moment, ontspanningsoefeningen.</li>
+<li><strong>Zorg voor je lichaam</strong>: regelmatig eten, bewegen, een vast slaapritme waar het kan.</li>
+<li><strong>Ga naar je eigen huisarts</strong> als je klachten hebt. Zeg dat je mantelzorger bent: dat helpt om de juiste steun te krijgen.</li>
+<li><strong>Geniet samen</strong> van wat nog kan: oude foto's, muziek, een hand vasthouden.</li>
+</ol>
+
+<h2>Rouw terwijl de ander er nog is</h2>
+<p>Dementie verandert iemand stap voor stap. Veel mantelzorgers rouwen al lang voor het afscheid: om gesprekken die niet meer lukken, om de vader of moeder die je kende. Dat gevoel is normaal en mag er zijn. Ook na het overlijden blijft steun belangrijk, en ook dan kun je bij de Dementielijn terecht.</p>
+""",
+            "doctor": "<p>Ga naar je <strong>eigen huisarts</strong> als je slecht slaapt, somber bent, of lichamelijke klachten blijft negeren. Heb je gedachten om jezelf iets aan te doen? Bel de <strong>Zelfmoordlijn</strong> op <a href=\"tel:1813\">1813</a> (Vlaanderen) of, bij direct gevaar, <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Dear Larbi heeft een deel <strong>voor jou</strong> als mantelzorger: hulp vragen aan de familie met een kant-en-klaar bericht, een noodplan voor als jij uitvalt, en steun ook na het verlies. In <strong>Familie</strong> zie je wie wat doet, zodat niet alles op jou valt.</p>",
+        },
+        "fr": {
+            "slug": "prendre-soin-de-soi-aidant",
+            "title": "Prendre soin de soi quand on est aidant d'une personne atteinte de démence",
+            "short": "Prendre soin de soi",
+            "desc": "Accompagner une personne atteinte de démence est épuisant. Pourquoi prendre soin de soi n'est pas un luxe, les signes d'épuisement, et des petites et grandes façons de souffler.",
+            "lead": "C'est comme dans l'avion : d'abord votre propre masque à oxygène, ensuite celui de l'autre. Qui s'oublie ne tient pas la distance.",
+            "quick": [
+                "Prendre soin de soi n'est pas de l'égoïsme : on ne peut bien aider que si l'on tient debout.",
+                "Toutes les émotions sont permises : tristesse, colère, culpabilité, deuil alors que l'autre est encore là.",
+                "Partagez la charge : un planning avec la famille et les amis, aussi pour les tâches ménagères.",
+                "Faites des pauses, même petites : une promenade, un appel, une heure pour vous.",
+                "Consultez votre propre médecin en cas d'insomnie, de tristesse ou de plaintes physiques.",
+            ],
+            "body": """
+<h2>Pourquoi c'est si important</h2>
+<p>Accompagner une personne atteinte de démence peut devenir un rôle de 24 heures sur 24, physiquement et émotionnellement. Beaucoup d'aidants le combinent avec un travail, des enfants ou leur propre santé. Si vous restez en bonne santé physique et émotionnelle, vous pourrez mieux aider votre proche, et votre relation s'en portera mieux.</p>
+
+<h2>Les signes que c'est trop</h2>
+<ul>
+<li>Vous dormez mal ou êtes tout le temps fatigué.</li>
+<li>Vous êtes plus vite irritable, ou vous pleurez plus souvent.</li>
+<li>Vous ne voyez plus vos amis et n'avez plus envie de rien.</li>
+<li>Vous ignorez vos propres symptômes : maux de tête, mal de dos, tristesse.</li>
+<li>Vous pensez : « Si j'arrête, tout s'écroule. »</li>
+</ul>
+<p>Vous vous reconnaissez ? Il est temps de demander de l'aide. Pas plus tard : maintenant.</p>
+
+<h2>Ce qui aide</h2>
+<ol>
+<li><strong>Parlez-en</strong> avec la famille, des amis ou d'autres aidants. Un Alzheimer Café ou un groupe de parole peut apporter beaucoup de soutien.</li>
+<li><strong>Partagez la charge.</strong> Faites un planning avec la famille, aussi pour cuisiner, faire les courses et le ménage. Demandez concrètement : « Peux-tu venir mardi de 14 à 17 heures ? »</li>
+<li><strong>Faites régulièrement une pause</strong> : centre de jour ou court séjour pour votre proche, ou quelqu'un qui prend le relais quelques heures.</li>
+<li><strong>Les petits moments comptent</strong> : une promenade, de la musique, un appel ou un appel vidéo avec un ami à heure fixe, des exercices de relaxation.</li>
+<li><strong>Prenez soin de votre corps</strong> : repas réguliers, mouvement, un rythme de sommeil régulier quand c'est possible.</li>
+<li><strong>Consultez votre propre médecin</strong> si vous avez des symptômes. Dites que vous êtes aidant : cela aide à obtenir le bon soutien.</li>
+<li><strong>Profitez ensemble</strong> de ce qui est encore possible : vieilles photos, musique, tenir une main.</li>
+</ol>
+
+<h2>Le deuil alors que l'autre est encore là</h2>
+<p>La démence change une personne pas à pas. Beaucoup d'aidants vivent un deuil bien avant l'adieu : pour les conversations qui ne sont plus possibles, pour le père ou la mère qu'on a connu. C'est normal et cela a sa place. Après le décès aussi, le soutien reste important, et la Ligue Alzheimer reste à votre écoute.</p>
+""",
+            "doctor": "<p>Consultez votre <strong>propre médecin</strong> si vous dormez mal, êtes triste ou continuez à ignorer des plaintes physiques. Vous avez des idées de vous faire du mal ? Appelez le <strong>Centre de Prévention du Suicide</strong> au <a href=\"tel:080032123\">0800&nbsp;32&nbsp;123</a> ou, en cas de danger immédiat, le <a href=\"tel:112\">112</a>.</p>",
+            "app": "<p>Dear Larbi a une partie <strong>pour vous</strong>, l'aidant : demander de l'aide à la famille avec un message tout prêt, un plan de secours si vous ne pouvez plus, et du soutien aussi après la perte. Dans <strong>Famille</strong>, vous voyez qui fait quoi, pour que tout ne repose pas sur vous.</p>",
+        },
+    },
+]
