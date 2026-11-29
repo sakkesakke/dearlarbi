@@ -142,6 +142,10 @@ def translate(soup, lang, dicts):
         key = el["data-i18n"]
         if key in d:
             el.string = d[key]
+    for el in soup.find_all(attrs={"data-i18n-alt": True}):
+        key = el["data-i18n-alt"]
+        if key in d:
+            el["alt"] = d[key]
     for el in soup.find_all(attrs={"data-i18n-aria": True}):
         key = el["data-i18n-aria"]
         if key in d:

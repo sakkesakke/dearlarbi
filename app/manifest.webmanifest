@@ -1,0 +1,24 @@
+{
+  "id": "/app/",
+  "name": "Dear Larbi",
+  "short_name": "Dear Larbi",
+  "description": "Samen zorgen bij dementie, voor de patiënt én de familie.",
+  "lang": "nl",
+  "start_url": "/app/#vandaag",
+  "scope": "/app/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f4ee",
+  "theme_color": "#22407a",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    { "src": "/assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/brand/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Vandaag", "url": "/app/#vandaag", "icons": [{ "src": "/assets/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Medicijnen", "url": "/app/#medicatie", "icons": [{ "src": "/assets/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Wat nu?", "url": "/app/#watnu", "icons": [{ "src": "/assets/brand/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

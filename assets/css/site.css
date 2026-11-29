@@ -190,6 +190,19 @@ html[lang="ar"] .letter-card .salute { font-family: "Naskh", serif; font-style: 
 .feature.who p { color: #c9d6f2; }
 .feature.who .ico { background: rgb(255 255 255 / .12); color: #fff; }
 
+/* ---------- Get the app ---------- */
+.download { background: var(--blue-soft); }
+.dl-grid { display: grid; gap: 2rem; align-items: center; margin-bottom: 2.5rem; }
+@media (min-width: 860px) { .dl-grid { grid-template-columns: 1fr auto; gap: 4rem; } }
+.qr { margin: 0; display: grid; justify-items: center; gap: .75rem; text-align: center; max-width: 240px; justify-self: center; }
+.qr img { width: 174px; height: 174px; border-radius: 16px; background: #fff; padding: 10px; box-shadow: var(--shadow); box-sizing: content-box; }
+.qr figcaption { font-size: var(--step--1); color: var(--ink-2); }
+.devices { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.device { background: var(--card); border-radius: var(--radius); padding: 1.5rem 1.5rem 1.25rem; border: 1px solid var(--line); }
+.device h3 { margin-bottom: .6rem; }
+.device ol { margin: 0; padding-inline-start: 1.3rem; color: var(--ink-2); font-size: var(--step--1); display: grid; gap: .45rem; }
+.device li::marker { color: var(--blue-ink); font-weight: 700; }
+
 /* ---------- Audience split ---------- */
 .split { display: grid; gap: 1rem; }
 @media (min-width: 800px) { .split { grid-template-columns: repeat(3, 1fr); } }

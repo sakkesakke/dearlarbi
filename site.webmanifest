@@ -2,13 +2,28 @@
   "name": "Dear Larbi",
   "short_name": "Dear Larbi",
   "description": "Dementia care, together.",
-  "start_url": "/",
+  "start_url": "/app/#vandaag",
   "display": "standalone",
   "background_color": "#f7f4ee",
-  "theme_color": "#3f6fc4",
+  "theme_color": "#22407a",
   "icons": [
-    { "src": "/assets/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/assets/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "/assets/brand/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
-  ]
+    {
+      "src": "/assets/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/brand/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "/",
+  "scope": "/"
 }

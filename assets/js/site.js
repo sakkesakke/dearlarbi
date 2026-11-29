@@ -9,7 +9,7 @@
   const I18N = window.DL_I18N || {};
 
   const EN_MESSAGES = {
-    "join.ok": "Thank you. We'll write as soon as your place is ready.",
+    "join.ok": "Thank you. We'll let you know when there's news.",
     "join.err.email": "Please enter a valid email address.",
     "join.err.consent": "Please tick the box to continue.",
     "join.err.busy": "It's busy right now. Please try again in a minute.",
