@@ -81,6 +81,12 @@ T["ar"] = {
 OG = {"en": "en_GB", "nl": "nl_BE", "fr": "fr_BE", "ar": "ar_MA"}
 
 
+AR_PRELOAD = "".join(
+    f'  <link rel="preload" href="/assets/fonts/noto-naskh-arabic-arabic-{w}-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
+    for w in ("400", "700")
+)
+
+
 def home(lang):
     return "/" if lang == "en" else f"/{lang}/"
 
@@ -121,7 +127,7 @@ def head(lang, title, desc, canonical, alternates, ld):
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+{AR_PRELOAD if lang in RTL else ""}  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="/assets/js/i18n.js" defer></script>

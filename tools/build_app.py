@@ -18,6 +18,14 @@ def swap(text, old, new, count=1):
 
 
 s = src
+
+# Accessibility fixes for the web build (WCAG AA contrast, heading order). Layout and behaviour unchanged.
+A11Y_CSS = (
+    "<style>header p,.clock .time{opacity:1}"
+    ".chip{background:rgba(0,0,0,.2)}</style>\n"
+)
+s = swap(s, "</head>", A11Y_CSS + "</head>")
+s = swap(s, '<h3 id="hDay" data-notr>', '<h3 id="hDay" data-notr aria-level="2">')
 s = swap(s, '<link rel="artifact-thumbnail" href="thumb.png">\n', "")
 s = swap(s, '<link rel="preconnect" href="https://fonts.googleapis.com">\n', "")
 s = swap(
