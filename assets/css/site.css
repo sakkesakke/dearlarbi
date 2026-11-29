@@ -264,6 +264,8 @@ details p { color: var(--ink-2); padding-bottom: 1.2rem; }
 .foot a { color: var(--ink); }
 .memory { font-style: italic; font-family: var(--font-display); color: var(--ink); }
 html[lang="ar"] .memory { font-family: "Naskh", serif; font-style: normal; }
+.owner { margin: 2rem 0 0; color: var(--ink); font-weight: 700; }
+.owner + .fine { margin-top: 1rem; }
 .fine { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); font-size: .9rem; }
 
 /* ---------- Simple page (privacy) ---------- */

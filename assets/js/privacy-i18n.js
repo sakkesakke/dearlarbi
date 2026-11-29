@@ -17,7 +17,7 @@
       "pv.h6": "De app",
       "pv.p6": "De app Dear Larbi verwerkt gezondheidsgegevens. Ze heeft een eigen privacyverklaring, die je ziet voor je begint. Gezondheidsgegevens worden alleen gedeeld met de familieleden die je uitnodigt, en nooit verkocht of voor reclame gebruikt.",
       "pv.h7": "Wie we zijn",
-      "pv.p7": "Dear Larbi, België. Contact: hello@dearlarbi.com.",
+      "pv.p7": "Dear Larbi is gemaakt door en eigendom van Said Amghar, België. Contact: hello@dearlarbi.com.",
       "pv.updated": "Laatst bijgewerkt: 29 november 2026.",
       "pv.back": "Terug naar Dear Larbi"
     },
@@ -37,7 +37,7 @@
       "pv.h6": "L'application",
       "pv.p6": "L'application Dear Larbi traite des données de santé. Elle a sa propre politique de confidentialité, présentée avant de commencer. Les données de santé ne sont partagées qu'avec les membres de la famille que vous invitez, et ne sont jamais vendues ni utilisées pour la publicité.",
       "pv.h7": "Qui sommes-nous",
-      "pv.p7": "Dear Larbi, Belgique. Contact : hello@dearlarbi.com.",
+      "pv.p7": "Dear Larbi est créé et détenu par Said Amghar, Belgique. Contact : hello@dearlarbi.com.",
       "pv.updated": "Dernière mise à jour : 29 novembre 2026.",
       "pv.back": "Retour à Dear Larbi"
     },
@@ -57,7 +57,7 @@
       "pv.h6": "التطبيق",
       "pv.p6": "يعالج تطبيق Dear Larbi معلومات صحية، وله إشعار خصوصية خاص تراه قبل البدء. لا تُشارك المعلومات الصحية إلا مع أفراد العائلة الذين تدعوهم، ولا تُباع ولا تُستخدم للإعلانات أبدًا.",
       "pv.h7": "من نحن",
-      "pv.p7": "Dear Larbi، بلجيكا. للتواصل: hello@dearlarbi.com.",
+      "pv.p7": "Dear Larbi من إنشاء Said Amghar وملكيته، بلجيكا. للتواصل: hello@dearlarbi.com.",
       "pv.updated": "آخر تحديث: 29 نوفمبر 2026.",
       "pv.back": "العودة إلى Dear Larbi"
     }

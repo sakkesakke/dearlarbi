@@ -67,8 +67,8 @@ window.DL_I18N = {
     "faq.3.q": "Wie kan onze gegevens zien?", "faq.3.a": "Alleen de familieleden die je uitnodigt. Gezondheidsgegevens worden nooit verkocht of voor reclame gebruikt.",
     "faq.4.q": "Werkt het voor elke vorm van dementie?", "faq.4.a": "Ja. Je kiest de vorm: alzheimer, vasculair, Lewy body, frontotemporaal, parkinsondementie of gemengd. Tips, waarschuwingen en de alarmkaart passen zich aan.",
     "faq.5.q": "Wanneer kunnen we beginnen?", "faq.5.a": "We openen nu voor een eerste groep families. Schrijf je in voor vroege toegang en we mailen je zodra je plaats klaar is.",
-    "foot.memory": "In liefdevolle herinnering aan Larbi, en voor elke familie die deze weg gaat.", "foot.privacy": "Privacy",
-    "foot.fine": "Dear Larbi biedt informatie en steun, geen medisch advies. Raadpleeg altijd een arts of apotheker over gezondheid en medicijnen. © 2026 Dear Larbi."
+    "foot.memory": "In liefdevolle herinnering aan Larbi, en voor elke familie die deze weg gaat.", "foot.owner": "Dear Larbi is gemaakt door en eigendom van Said Amghar.", "foot.privacy": "Privacy",
+    "foot.fine": "Dear Larbi biedt informatie en steun, geen medisch advies. Raadpleeg altijd een arts of apotheker over gezondheid en medicijnen. © 2026 Said Amghar."
   },
 
   fr: {
@@ -130,8 +130,8 @@ window.DL_I18N = {
     "faq.3.q": "Qui peut voir nos informations ?", "faq.3.a": "Seuls les membres de la famille que vous invitez. Les données de santé ne sont jamais vendues ni utilisées pour la publicité.",
     "faq.4.q": "Est-ce adapté à toutes les formes de démence ?", "faq.4.a": "Oui. Vous choisissez la forme : Alzheimer, vasculaire, corps de Lewy, frontotemporale, démence parkinsonienne ou mixte. Conseils, avertissements et carte d'urgence s'adaptent.",
     "faq.5.q": "Quand pouvons-nous commencer ?", "faq.5.a": "Nous ouvrons maintenant à un premier groupe de familles. Inscrivez-vous à l'accès anticipé et nous vous écrirons dès que votre place sera prête.",
-    "foot.memory": "En mémoire affectueuse de Larbi, et pour chaque famille qui suit ce chemin.", "foot.privacy": "Confidentialité",
-    "foot.fine": "Dear Larbi offre information et soutien, pas d'avis médical. Consultez toujours un médecin ou un pharmacien pour la santé et les médicaments. © 2026 Dear Larbi."
+    "foot.memory": "En mémoire affectueuse de Larbi, et pour chaque famille qui suit ce chemin.", "foot.owner": "Dear Larbi est créé et détenu par Said Amghar.", "foot.privacy": "Confidentialité",
+    "foot.fine": "Dear Larbi offre information et soutien, pas d'avis médical. Consultez toujours un médecin ou un pharmacien pour la santé et les médicaments. © 2026 Said Amghar."
   },
 
   ar: {
@@ -193,7 +193,7 @@ window.DL_I18N = {
     "faq.3.q": "من يمكنه رؤية معلوماتنا؟", "faq.3.a": "أفراد العائلة الذين تدعوهم فقط. لا تُباع المعلومات الصحية ولا تُستخدم للإعلانات أبدًا.",
     "faq.4.q": "هل يناسب كل أنواع الخرف؟", "faq.4.a": "نعم. تختار النوع: ألزهايمر، أو الوعائي، أو أجسام ليوي، أو الجبهي الصدغي، أو خرف باركنسون، أو المختلط. وتتكيف النصائح والتحذيرات وبطاقة الطوارئ.",
     "faq.5.q": "متى يمكننا البدء؟", "faq.5.a": "نفتح الآن لمجموعة أولى من العائلات. سجّل في قائمة الانضمام المبكر وسنراسلك حين يجهز مكانك.",
-    "foot.memory": "في ذكرى العربي الغالية، ولكل عائلة تسير في هذا الطريق.", "foot.privacy": "الخصوصية",
-    "foot.fine": "يقدّم Dear Larbi معلومات ودعمًا، لا نصيحة طبية. استشر دائمًا طبيبًا أو صيدليًا بشأن الصحة والأدوية. © 2026 Dear Larbi."
+    "foot.memory": "في ذكرى العربي الغالية، ولكل عائلة تسير في هذا الطريق.", "foot.owner": "Dear Larbi من إنشاء Said Amghar وملكيته.", "foot.privacy": "الخصوصية",
+    "foot.fine": "يقدّم Dear Larbi معلومات ودعمًا، لا نصيحة طبية. استشر دائمًا طبيبًا أو صيدليًا بشأن الصحة والأدوية. © 2026 Said Amghar."
   }
 };
