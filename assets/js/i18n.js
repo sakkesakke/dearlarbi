@@ -90,7 +90,14 @@ window.DL_I18N = {
     "dl.pc.t": "Computer",
     "dl.pc.1": "Open dearlarbi.com/app in Chrome of Edge.",
     "dl.pc.2": "Klik op het installatie-icoon rechts in de adresbalk.",
-    "dl.pc.3": "Dear Larbi opent als een gewoon programma."
+    "dl.pc.3": "Dear Larbi opent als een gewoon programma.",
+    "guides.eyebrow": "Praktische gidsen",
+    "guides.title": "Duidelijke antwoorden voor moeilijke momenten.",
+    "guides.lead": "Korte gidsen op basis van betrouwbare bronnen, over de vragen die families elke dag stellen.",
+    "guides.nl": "In het Nederlands",
+    "guides.fr": "In het Frans",
+    "guides.allnl": "Alle Nederlandse gidsen",
+    "guides.allfr": "Alle Franse gidsen"
   },
 
   fr: {
@@ -175,7 +182,14 @@ window.DL_I18N = {
     "dl.pc.t": "Ordinateur",
     "dl.pc.1": "Ouvrez dearlarbi.com/app dans Chrome ou Edge.",
     "dl.pc.2": "Cliquez sur l'icône d'installation à droite de la barre d'adresse.",
-    "dl.pc.3": "Dear Larbi s'ouvre comme un programme normal."
+    "dl.pc.3": "Dear Larbi s'ouvre comme un programme normal.",
+    "guides.eyebrow": "Guides pratiques",
+    "guides.title": "Des réponses claires pour les moments difficiles.",
+    "guides.lead": "De courts guides fondés sur des sources fiables, sur les questions que les familles se posent chaque jour.",
+    "guides.nl": "En néerlandais",
+    "guides.fr": "En français",
+    "guides.allnl": "Tous les guides en néerlandais",
+    "guides.allfr": "Tous les guides en français"
   },
 
   ar: {
@@ -260,6 +274,13 @@ window.DL_I18N = {
     "dl.pc.t": "الحاسوب",
     "dl.pc.1": "افتح dearlarbi.com/app في Chrome أو Edge.",
     "dl.pc.2": "انقر على أيقونة التثبيت في طرف شريط العنوان.",
-    "dl.pc.3": "يُفتح Dear Larbi مثل أي برنامج عادي."
+    "dl.pc.3": "يُفتح Dear Larbi مثل أي برنامج عادي.",
+    "guides.eyebrow": "أدلة عملية",
+    "guides.title": "إجابات واضحة للحظات الصعبة.",
+    "guides.lead": "أدلة قصيرة مبنية على مصادر موثوقة، حول الأسئلة التي تطرحها العائلات كل يوم.",
+    "guides.nl": "بالهولندية",
+    "guides.fr": "بالفرنسية",
+    "guides.allnl": "كل الأدلة بالهولندية",
+    "guides.allfr": "كل الأدلة بالفرنسية"
   }
 };

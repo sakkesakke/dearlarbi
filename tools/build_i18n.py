@@ -195,6 +195,19 @@ def build():
                 lines.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url_for(page, l)}"/>')
             lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url_for(page, "en")}"/>')
             lines.append("  </url>")
+    try:
+        import sys
+        sys.path.insert(0, str(ROOT / "tools"))
+        from build_articles import sitemap_entries
+        for loc, alts in sitemap_entries():
+            lines.append("  <url>")
+            lines.append(f"    <loc>{loc}</loc>")
+            lines.append(f"    <lastmod>{TODAY}</lastmod>")
+            for l, h in alts:
+                lines.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{h}"/>')
+            lines.append("  </url>")
+    except ImportError:
+        pass
     lines.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("built:", [str(p.relative_to(ROOT)) for p in sorted(ROOT.glob("*/*.html")) if p.parent.name in LANGS])

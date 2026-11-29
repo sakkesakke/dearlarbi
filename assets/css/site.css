@@ -285,6 +285,43 @@ html[lang="ar"] .memory { font-family: "Naskh", serif; font-style: normal; }
 .prose { max-width: 760px; padding-block: 3rem var(--section); }
 .prose h2 { font-size: var(--step-1); margin-top: 2em; }
 
+/* ---------- Guides ---------- */
+.guide { max-width: 780px; padding-block: 2rem var(--section); }
+.crumbs { font-size: var(--step--1); color: var(--ink-2); margin-bottom: 1.5rem; }
+.crumbs a { color: var(--ink-2); }
+.guide-head { margin-bottom: 2rem; }
+.guide-head h1 { font-size: var(--step-2); }
+.guide-head .meta { font-size: var(--step--1); color: var(--ink-2); margin: 0; }
+.quick { background: var(--blue-soft); border-radius: var(--radius); padding: 1.5rem 1.6rem .6rem; margin-bottom: 2.5rem; }
+.quick h2 { font-size: var(--step-1); margin-bottom: .6rem; }
+.quick ul { margin: 0 0 1rem; padding-inline-start: 1.2rem; display: grid; gap: .45rem; }
+.quick li::marker { color: var(--blue-ink); }
+.guide-body h2 { font-size: var(--step-1); margin-top: 2.2rem; }
+.guide-body ul, .guide-body ol { padding-inline-start: 1.3rem; display: grid; gap: .55rem; margin: 0 0 1.2rem; }
+.guide-body li { max-width: 66ch; }
+.box { border-radius: var(--radius); padding: 1.4rem 1.6rem .6rem; margin-top: 2rem; }
+.box h2 { font-size: var(--step-1); margin-bottom: .5rem; }
+.box-doctor { background: #fff6d9; color: #2a2100; border: 1px solid #f0dc9a; }
+.box-doctor a { color: #5c4600; }
+.box-app { background: var(--card); border: 1px solid var(--line); }
+.box-help { background: var(--paper-2); }
+@media (prefers-color-scheme: dark) { .box-doctor { background: #3a3110; color: #fff3cc; border-color: #5c4a12; } .box-doctor a { color: #ffe08a; } }
+.sources { margin-top: 2.5rem; }
+.sources h2, .related h2 { font-size: var(--step-1); }
+.sources ul { padding-inline-start: 1.2rem; font-size: var(--step--1); display: grid; gap: .4rem; }
+.related { margin-top: 2.5rem; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.related ul { padding-inline-start: 1.2rem; display: grid; gap: .5rem; }
+.guide-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.guide-card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem 1.5rem; }
+.guide-card h2 { font-size: var(--step-1); margin-bottom: .4rem; }
+.guide-card h2 a { color: var(--ink); text-decoration: none; }
+.guide-card h2 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
+.guide-card:hover { border-color: var(--blue); }
+.guide-card p { color: var(--ink-2); font-size: var(--step--1); margin-bottom: .6rem; }
+.guide-card .more { font-weight: 700; color: var(--blue-ink); font-size: var(--step--1); }
+.guides-home { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+.guides-home a { font-weight: 700; }
+
 /* ---------- Motion ---------- */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
 .reveal.in { opacity: 1; transform: none; }
