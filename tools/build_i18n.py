@@ -23,13 +23,13 @@ TODAY = "2026-11-29"
 META = {
     "index": {
         "en": ("Dear Larbi — free dementia care app for families",
-               "Free app for people living with dementia and their families: day clock, medication tracker, care diary and clear steps for hard moments. For Alzheimer's, Lewy body and every form of dementia."),
-        "nl": ("Dear Larbi — gratis dementie-app voor families en mantelzorgers",
-               "Gratis app bij dementie: dagklok, medicatie bijhouden, zorgdagboek en duidelijke stappen bij onrust of hallucinaties. Voor alzheimer, Lewy body en elke vorm van dementie."),
-        "fr": ("Dear Larbi — application gratuite pour la démence et les aidants",
-               "Application gratuite pour les personnes atteintes de démence et leurs aidants : horloge du jour, médicaments, journal de soins et conseils face à l'agitation. Alzheimer, corps de Lewy et toutes les formes."),
+               "Free app for people with dementia and their families: day clock, medication tracker, care diary and clear steps for hard moments. For every form of dementia."),
+        "nl": ("Dear Larbi — gratis dementie-app voor mantelzorgers",
+               "Gratis app bij dementie: dagklok, medicatie, zorgdagboek en duidelijke stappen bij onrust of hallucinaties. Voor alzheimer, Lewy body en elke vorm."),
+        "fr": ("Dear Larbi — appli gratuite pour la démence et les aidants",
+               "Application gratuite pour la démence et les aidants : horloge du jour, médicaments, journal de soins et conseils face à l'agitation. Toutes les formes."),
         "ar": ("Dear Larbi — تطبيق مجاني لرعاية مرضى الخرف وعائلاتهم",
-               "تطبيق مجاني للمصابين بالخرف ومقدّمي الرعاية: ساعة اليوم، ومتابعة الأدوية، ومذكرات الرعاية، وخطوات واضحة عند القلق أو الهلوسة. لألزهايمر وأجسام ليوي وكل أنواع الخرف."),
+               "تطبيق مجاني للمصابين بالخرف ومقدّمي الرعاية: ساعة اليوم، ومتابعة الأدوية، ومذكرات الرعاية، وخطوات واضحة عند القلق أو الهلوسة. لكل أنواع الخرف."),
     },
     "privacy": {
         "en": ("Privacy — Dear Larbi", "How Dear Larbi handles your data: no cookies, no trackers, your email stored in the EU and only with your consent."),
