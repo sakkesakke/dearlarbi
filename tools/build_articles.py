@@ -8,7 +8,7 @@ import html
 import json
 from pathlib import Path
 
-from articles_content import ARTICLES, HELP, SRC
+from articles_content import ARTICLES, HELP, SEO, SRC
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://dearlarbi.com"
@@ -231,7 +231,8 @@ def article_page(a, lang):
     </article>
   </main>
 """
-    return head(lang, f"{c['title']} | Dear Larbi", c["desc"], canonical, alternates, ld) + header(lang, lang_links_for(a)) + body + footer(lang)
+    seo_title, seo_desc = SEO.get(c["slug"], (f"{c['title']} | Dear Larbi", c["desc"]))
+    return head(lang, seo_title, seo_desc, canonical, alternates, ld) + header(lang, lang_links_for(a)) + body + footer(lang)
 
 
 def index_page(lang):
