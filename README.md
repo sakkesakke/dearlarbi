@@ -20,6 +20,8 @@ CNAME                 Custom domain for GitHub Pages
 
 No framework. English is the source in `index.html` and `privacy.html`; translations live in `assets/js/i18n.js` and `assets/js/privacy-i18n.js`.
 
+Every text change is made in all four languages (EN, NL, FR, AR); see `CLAUDE.md`. Guides: run `python3 tools/build_articles.py` first (EN `/guides/`, NL `/nl/gids/`, FR `/fr/guide/`, AR `/ar/guides/`).
+
 After changing text, run `python3 tools/build_i18n.py` to regenerate the crawlable language pages (`/nl/`, `/fr/`, `/ar/`), titles, hreflang, structured data and `sitemap.xml`, then push.
 
 ## Principles

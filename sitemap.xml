@@ -73,129 +73,327 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/privacy.html"/>
   </url>
   <url>
-    <loc>https://dearlarbi.com/nl/gids/</loc>
+    <loc>https://dearlarbi.com/guides/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/nl/gids/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/hallucinations-demence-corps-de-lewy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-hallucinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/hallucinations-demence-corps-de-lewy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-hallucinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/hallucinations-demence-corps-de-lewy.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/hallucinations-demence-corps-de-lewy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-hallucinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/lewy-body-dementia-hallucinations.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hallucinaties-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/hallucinations-demence-corps-de-lewy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-hallucinations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/lewy-body-dementia-medication.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/medicaments-demence-corps-de-lewy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-medication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/medicaments-demence-corps-de-lewy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-medication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/medicaments-demence-corps-de-lewy.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/medicaments-demence-corps-de-lewy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-medication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/lewy-body-dementia-medication.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/medicijnen-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/medicaments-demence-corps-de-lewy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-medication.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-medication.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/dementia-agitation-aggression.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/agitation-demence.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-agitation-aggression.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/agitation-demence.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-agitation-aggression.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/agitation-demence.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/agitation-demence.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-agitation-aggression.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/dementia-agitation-aggression.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/onrust-agitatie-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/agitation-demence.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-agitation-aggression.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-agitation-aggression.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/dementia-refuses-to-wash.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-refuse-se-laver.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-refuses-to-wash.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-refuse-se-laver.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-refuses-to-wash.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/demence-refuse-se-laver.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-refuse-se-laver.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-refuses-to-wash.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/dementia-refuses-to-wash.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/dementie-weigert-wassen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-refuse-se-laver.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-refuses-to-wash.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-refuses-to-wash.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/what-is-lewy-body-dementia.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-a-corps-de-lewy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/what-is-lewy-body-dementia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-a-corps-de-lewy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/what-is-lewy-body-dementia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/demence-a-corps-de-lewy.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-a-corps-de-lewy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/what-is-lewy-body-dementia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/what-is-lewy-body-dementia.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/wat-is-lewy-body-dementie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/demence-a-corps-de-lewy.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/what-is-lewy-body-dementia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/what-is-lewy-body-dementia.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/delier-herkennen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/delirium-reconnaitre.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-delirium-sudden-confusion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/delier-herkennen.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/delier-herkennen.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/delirium-reconnaitre.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/delier-herkennen.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-delirium-sudden-confusion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/delirium-reconnaitre.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/delier-herkennen.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/delirium-reconnaitre.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/delier-herkennen.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-delirium-sudden-confusion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/dementia-delirium-sudden-confusion.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/delier-herkennen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/delirium-reconnaitre.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-delirium-sudden-confusion.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/dementia-help-belgium.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/aide-demence-belgique.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-help-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/aide-demence-belgique.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-help-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/aide-demence-belgique.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/aide-demence-belgique.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-help-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/dementia-help-belgium.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/hulp-bij-dementie-belgie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/aide-demence-belgique.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/dementia-help-belgium.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/dementia-help-belgium.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/guides/carer-looking-after-yourself.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/prendre-soin-de-soi-aidant.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/carer-looking-after-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/prendre-soin-de-soi-aidant.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/carer-looking-after-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
   </url>
   <url>
     <loc>https://dearlarbi.com/fr/guide/prendre-soin-de-soi-aidant.html</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/prendre-soin-de-soi-aidant.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/carer-looking-after-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/guides/carer-looking-after-yourself.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/gids/zorgen-voor-jezelf-mantelzorger.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/guide/prendre-soin-de-soi-aidant.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/carer-looking-after-yourself.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/carer-looking-after-yourself.html"/>
   </url>
 </urlset>

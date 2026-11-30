@@ -97,7 +97,11 @@ window.DL_I18N = {
     "guides.nl": "In het Nederlands",
     "guides.fr": "In het Frans",
     "guides.allnl": "Alle Nederlandse gidsen",
-    "guides.allfr": "Alle Franse gidsen"
+    "guides.allfr": "Alle Franse gidsen",
+    "guides.en": "In het Engels",
+    "guides.ar": "In het Arabisch",
+    "guides.allen": "Alle Engelse gidsen",
+    "guides.allar": "Alle Arabische gidsen"
   },
 
   fr: {
@@ -189,7 +193,11 @@ window.DL_I18N = {
     "guides.nl": "En néerlandais",
     "guides.fr": "En français",
     "guides.allnl": "Tous les guides en néerlandais",
-    "guides.allfr": "Tous les guides en français"
+    "guides.allfr": "Tous les guides en français",
+    "guides.en": "En anglais",
+    "guides.ar": "En arabe",
+    "guides.allen": "Tous les guides en anglais",
+    "guides.allar": "Tous les guides en arabe"
   },
 
   ar: {
@@ -281,6 +289,10 @@ window.DL_I18N = {
     "guides.nl": "بالهولندية",
     "guides.fr": "بالفرنسية",
     "guides.allnl": "كل الأدلة بالهولندية",
-    "guides.allfr": "كل الأدلة بالفرنسية"
+    "guides.allfr": "كل الأدلة بالفرنسية",
+    "guides.en": "بالإنجليزية",
+    "guides.ar": "بالعربية",
+    "guides.allen": "كل الأدلة بالإنجليزية",
+    "guides.allar": "كل الأدلة بالعربية"
   }
 };

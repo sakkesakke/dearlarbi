@@ -125,6 +125,13 @@ def set_head(soup, page, lang, dicts, depth):
     add("link", rel="alternate", hreflang="x-default", href=url_for(page, "en"))
     for l in reversed(LANGS):
         add("link", rel="alternate", hreflang=l, href=url_for(page, l))
+    if lang in RTL:
+        # Arabic text uses Noto Naskh: load it early so the page does not shift when it arrives.
+        pre = head.find("link", rel="preload")
+        for w in ("700", "400"):
+            t = soup.new_tag("link", attrs={"rel": "preload", "href": f"{'../' * depth}assets/fonts/noto-naskh-arabic-arabic-{w}-normal.woff2",
+                                            "as": "font", "type": "font/woff2", "crossorigin": "", "data-gen": ""})
+            pre.insert_before(t) if pre else can.insert_after(t)
 
 
 def set_switcher(soup, page):

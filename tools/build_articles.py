@@ -9,12 +9,20 @@ import json
 from pathlib import Path
 
 from articles_content import ARTICLES, HELP, SEO, SRC
+from articles_content_en_ar import EN_AR, HELP_EN_AR
+
+# Every guide exists in all four site languages.
+for _a in ARTICLES:
+    _a.update(EN_AR[_a["id"]])
+HELP.update(HELP_EN_AR)
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://dearlarbi.com"
 DATE = "2026-11-29"
-LANGS = ("nl", "fr")
-DIR = {"nl": "gids", "fr": "guide"}
+LANGS = ("en", "nl", "fr", "ar")
+DIR = {"en": "guides", "nl": "gids", "fr": "guide", "ar": "guides"}
+RTL = {"ar"}
+NAMES = {"en": "English", "nl": "Nederlands", "fr": "Français", "ar": "العربية"}
 
 T = {
     "nl": {
@@ -28,7 +36,7 @@ T = {
         "owner": "Dear Larbi is gemaakt door en eigendom van Said Amghar.",
         "fine": "Dear Larbi biedt informatie en steun, geen medisch advies. Raadpleeg altijd een arts of apotheker over gezondheid en medicijnen. © 2026 Said Amghar.",
         "privacy": "Privacy", "skip": "Naar de inhoud", "lang": "Taal", "memory": "In liefdevolle herinnering aan Larbi, en voor elke familie die deze weg gaat.",
-        "other": "Ook in het Frans",
+        "also": "Ook in",
     },
     "fr": {
         "guides": "Guides", "guides_title": "Guides pratiques sur la démence",
@@ -41,14 +49,50 @@ T = {
         "owner": "Dear Larbi est créé et détenu par Said Amghar.",
         "fine": "Dear Larbi offre information et soutien, pas d'avis médical. Consultez toujours un médecin ou un pharmacien pour la santé et les médicaments. © 2026 Said Amghar.",
         "privacy": "Confidentialité", "skip": "Aller au contenu", "lang": "Langue", "memory": "En mémoire affectueuse de Larbi, et pour chaque famille qui suit ce chemin.",
-        "other": "Aussi en néerlandais",
+        "also": "Aussi en",
     },
 }
-OG = {"nl": "nl_BE", "fr": "fr_BE"}
+T["en"] = {
+    "guides": "Guides", "guides_title": "Practical dementia guides",
+    "guides_lead": "Short, clear answers to questions families ask every day. Based on reliable sources, in plain language.",
+    "home": "Home", "quick": "In short", "doctor": "When should you call the doctor?", "app": "How Dear Larbi helps",
+    "open": "Open the free app", "sources": "Sources", "updated": "Updated 29 November 2026",
+    "related": "Read also", "help": "Help and someone to listen", "read": "Read the guide",
+    "disclaimer": "This information does not replace advice from a doctor, pharmacist or nurse. Never start, stop or change a medicine yourself.",
+    "story": "Larbi's story", "appnav": "The app", "helpnav": "Help now", "openShort": "Open the app",
+    "owner": "Dear Larbi is made and owned by Said Amghar.",
+    "fine": "Dear Larbi offers information and support, not medical advice. Always ask a doctor or pharmacist about health and medicines. © 2026 Said Amghar.",
+    "privacy": "Privacy", "skip": "Skip to content", "lang": "Language", "memory": "In loving memory of Larbi, and for every family on this road.",
+    "also": "Also in",
+}
+T["ar"] = {
+    "guides": "الأدلة", "guides_title": "أدلة عملية حول الخرف",
+    "guides_lead": "إجابات قصيرة وواضحة عن الأسئلة التي تطرحها العائلات كل يوم. مبنية على مصادر موثوقة، وبلغة بسيطة.",
+    "home": "الرئيسية", "quick": "باختصار", "doctor": "متى تتصل بالطبيب؟", "app": "كيف يساعدك Dear Larbi",
+    "open": "افتح التطبيق المجاني", "sources": "المصادر", "updated": "آخر تحديث: 29 نوفمبر 2026",
+    "related": "اقرأ أيضًا", "help": "المساعدة ومن يستمع إليك", "read": "اقرأ الدليل",
+    "disclaimer": "لا تغني هذه المعلومات عن نصيحة الطبيب أو الصيدلي أو الممرض. لا تبدأ دواءً ولا توقفه ولا تغيّره بنفسك أبدًا.",
+    "story": "قصة العربي", "appnav": "التطبيق", "helpnav": "مساعدة فورية", "openShort": "افتح التطبيق",
+    "owner": "Dear Larbi من إنشاء سعيد أمغار وملكه.",
+    "fine": "يقدّم Dear Larbi معلومات ودعمًا، لا نصيحة طبية. استشر دائمًا طبيبًا أو صيدليًا في ما يخص الصحة والأدوية. © 2026 Said Amghar.",
+    "privacy": "الخصوصية", "skip": "انتقل إلى المحتوى", "lang": "اللغة", "memory": "في ذكرى العربي بكل محبة، ولكل عائلة تسير في هذا الطريق.",
+    "also": "متوفر أيضًا بـ",
+}
+OG = {"en": "en_GB", "nl": "nl_BE", "fr": "fr_BE", "ar": "ar_MA"}
+
+
+AR_PRELOAD = "".join(
+    f'  <link rel="preload" href="/assets/fonts/noto-naskh-arabic-arabic-{w}-normal.woff2" as="font" type="font/woff2" crossorigin>\n'
+    for w in ("400", "700")
+)
+
+
+def home(lang):
+    return "/" if lang == "en" else f"/{lang}/"
 
 
 def url(lang, slug=None):
-    base = f"{SITE}/{lang}/{DIR[lang]}/"
+    base = f"{SITE}{home(lang)}{DIR[lang]}/"
     return base + (f"{slug}.html" if slug else "")
 
 
@@ -59,7 +103,7 @@ def esc(s):
 def head(lang, title, desc, canonical, alternates, ld):
     alt = "\n".join(f'  <link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alternates)
     return f"""<!DOCTYPE html>
-<html lang="{lang}" dir="ltr">
+<html lang="{lang}" dir="{'rtl' if lang in RTL else 'ltr'}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -83,7 +127,7 @@ def head(lang, title, desc, canonical, alternates, ld):
   <link rel="icon" href="/assets/brand/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+{AR_PRELOAD if lang in RTL else ""}  <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
   <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
   <script src="/assets/js/i18n.js" defer></script>
@@ -102,15 +146,15 @@ def header(lang, lang_links):
     return f"""  <a class="skip" href="#main">{t['skip']}</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="/{lang}/" aria-label="Dear Larbi, {t['home']}">
+      <a class="brand" href="{home(lang)}" aria-label="Dear Larbi, {t['home']}">
         <img class="logo-light" src="/assets/brand/logo.svg" alt="Dear Larbi" width="226" height="40">
         <img class="logo-dark" src="/assets/brand/logo-white.svg" alt="" width="226" height="40">
       </a>
       <nav class="nav" aria-label="Main">
-        <a href="/{lang}/#story">{t['story']}</a>
-        <a href="/{lang}/#app">{t['appnav']}</a>
-        <a href="/{lang}/{DIR[lang]}/">{t['guides']}</a>
-        <a href="/{lang}/#help">{t['helpnav']}</a>
+        <a href="{home(lang)}#story">{t['story']}</a>
+        <a href="{home(lang)}#app">{t['appnav']}</a>
+        <a href="{home(lang)}{DIR[lang]}/">{t['guides']}</a>
+        <a href="{home(lang)}#help">{t['helpnav']}</a>
       </nav>
       <div class="bar-end">
         <div class="lang">
@@ -134,13 +178,13 @@ def footer(lang):
           <p class="memory">{t['memory']}</p>
         </div>
         <ul>
-          <li><a href="/{lang}/#story">{t['story']}</a></li>
-          <li><a href="/{lang}/{DIR[lang]}/">{t['guides']}</a></li>
+          <li><a href="{home(lang)}#story">{t['story']}</a></li>
+          <li><a href="{home(lang)}{DIR[lang]}/">{t['guides']}</a></li>
           <li><a href="/app/">{t['appnav']}</a></li>
         </ul>
         <ul>
           <li><a href="mailto:hello@dearlarbi.com">hello@dearlarbi.com</a></li>
-          <li><a href="/{lang}/privacy.html">{t['privacy']}</a></li>
+          <li><a href="{home(lang)}privacy.html">{t['privacy']}</a></li>
         </ul>
       </div>
       <p class="owner">{t['owner']}</p>
@@ -153,18 +197,20 @@ def footer(lang):
 
 
 def lang_links_for(article=None):
-    """Language switcher targets: the matching guide in nl/fr, the home page in en/ar."""
-    nl = f"/nl/{DIR['nl']}/" + (f"{article['nl']['slug']}.html" if article else "")
-    fr = f"/fr/{DIR['fr']}/" + (f"{article['fr']['slug']}.html" if article else "")
-    return [("en", "English", "/"), ("nl", "Nederlands", nl), ("fr", "Français", fr), ("ar", "العربية", "/ar/")]
+    """Language switcher targets: the matching guide (or guides index) in every language."""
+    return [(l, NAMES[l], home(l) + DIR[l] + "/" + (f"{article[l]['slug']}.html" if article else "")) for l in LANGS]
+
+
+def alternates_for(article=None):
+    alts = [(l, url(l, article[l]["slug"] if article else None)) for l in LANGS]
+    return alts + [("x-default", alts[0][1])]
 
 
 def article_page(a, lang):
     c = a[lang]
     t = T[lang]
-    other = "fr" if lang == "nl" else "nl"
     canonical = url(lang, c["slug"])
-    alternates = [("nl", url("nl", a["nl"]["slug"])), ("fr", url("fr", a["fr"]["slug"])), ("x-default", url("nl", a["nl"]["slug"]))]
+    alternates = alternates_for(a)
     ld = {
         "@context": "https://schema.org",
         "@graph": [
@@ -181,25 +227,28 @@ def article_page(a, lang):
             {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Dear Larbi", "item": f"{SITE}/{lang}/"},
+                    {"@type": "ListItem", "position": 1, "name": "Dear Larbi", "item": f"{SITE}{home(lang)}"},
                     {"@type": "ListItem", "position": 2, "name": t["guides"], "item": url(lang)},
                     {"@type": "ListItem", "position": 3, "name": c["short"], "item": canonical},
                 ],
             },
         ],
     }
+    also = ", ".join(
+        f'<a href="{url(l, a[l]["slug"])}" hreflang="{l}" lang="{l}">{NAMES[l]}</a>' for l in LANGS if l != lang
+    )
     quick = "".join(f"<li>{esc(q)}</li>" for q in c["quick"])
     sources = "".join(f'<li><a href="{s[1]}" rel="noopener">{esc(s[0])}</a></li>' for s in (SRC[k] for k in a["sources"]))
     related = "".join(
         f'<li><a href="{b[lang]["slug"]}.html">{esc(b[lang]["title"])}</a></li>' for b in ARTICLES if b is not a
     )
     body = f"""  <main id="main" class="wrap guide">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">Dear Larbi</a> <span aria-hidden="true">›</span> <a href="./">{t['guides']}</a></nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{home(lang)}">Dear Larbi</a> <span aria-hidden="true">›</span> <a href="./">{t['guides']}</a></nav>
     <article>
       <header class="guide-head">
         <h1>{esc(c['title'])}</h1>
         <p class="lead">{esc(c['lead'])}</p>
-        <p class="meta">{t['updated']} · <a href="{url(other, a[other]['slug'])}" hreflang="{other}" lang="{other}">{T[lang]['other']}</a></p>
+        <p class="meta">{t['updated']} · {t['also']}: {also}</p>
       </header>
       <section class="quick" aria-labelledby="quick-t">
         <h2 id="quick-t">{t['quick']}</h2>
@@ -231,14 +280,14 @@ def article_page(a, lang):
     </article>
   </main>
 """
-    seo_title, seo_desc = SEO.get(c["slug"], (f"{c['title']} | Dear Larbi", c["desc"]))
+    seo_title, seo_desc = SEO.get(c["slug"], (c.get("seo_title", f"{c['title']} | Dear Larbi"), c.get("seo_desc", c["desc"])))
     return head(lang, seo_title, seo_desc, canonical, alternates, ld) + header(lang, lang_links_for(a)) + body + footer(lang)
 
 
 def index_page(lang):
     t = T[lang]
     canonical = url(lang)
-    alternates = [("nl", url("nl")), ("fr", url("fr")), ("x-default", url("nl"))]
+    alternates = alternates_for()
     ld = {
         "@context": "https://schema.org",
         "@type": "CollectionPage", "name": t["guides_title"], "description": t["guides_lead"], "inLanguage": lang, "url": canonical,
@@ -249,7 +298,7 @@ def index_page(lang):
         for a in ARTICLES
     )
     body = f"""  <main id="main" class="wrap guide">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/{lang}/">Dear Larbi</a> <span aria-hidden="true">›</span> {t['guides']}</nav>
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="{home(lang)}">Dear Larbi</a> <span aria-hidden="true">›</span> {t['guides']}</nav>
     <header class="guide-head">
       <h1>{t['guides_title']}</h1>
       <p class="lead">{t['guides_lead']}</p>
@@ -267,21 +316,49 @@ def index_page(lang):
 def sitemap_entries():
     """(loc, [(hreflang, href), ...]) for build_i18n.py's sitemap."""
     out = []
-    pairs = [(url("nl"), url("fr"))] + [(url("nl", a["nl"]["slug"]), url("fr", a["fr"]["slug"])) for a in ARTICLES]
-    for nl, fr in pairs:
-        alts = [("nl", nl), ("fr", fr), ("x-default", nl)]
-        out += [(nl, alts), (fr, alts)]
+    for a in [None] + ARTICLES:
+        alts = alternates_for(a)
+        out += [(href, alts) for l, href in alts if l != "x-default"]
     return out
+
+
+HOME_LABELS = {
+    "en": ("In English", "All English guides"), "nl": ("In Dutch", "All Dutch guides"),
+    "fr": ("In French", "All French guides"), "ar": ("In Arabic", "All Arabic guides"),
+}
+
+
+def home_guides_block():
+    """Guide lists for the home page (index.html, between the guides:start/end markers)."""
+    cols = []
+    for l in LANGS:
+        rtl = ' dir="rtl"' if l in RTL else ""
+        items = "".join(
+            f'<li><a href="{home(l)}{DIR[l]}/{a[l]["slug"]}.html" hreflang="{l}" lang="{l}"{rtl}>{esc(a[l]["title"])}</a></li>' for a in ARTICLES
+        )
+        h, all_ = HOME_LABELS[l]
+        cols.append(f'<div><h3 data-i18n="guides.{l}">{h}</h3><ul class="guides-home">{items}</ul><p><a data-i18n="guides.all{l}" href="{home(l)}{DIR[l]}/">{all_}</a></p></div>')
+    return "<!-- guides:start -->\n" + "\n".join(cols) + "\n<!-- guides:end -->"
+
+
+def write_home_block():
+    import re
+    p = ROOT / "index.html"
+    s = p.read_text(encoding="utf-8")
+    s2 = re.sub(r"<!-- guides:start -->.*?<!-- guides:end -->", lambda m: home_guides_block(), s, flags=re.S)
+    assert s2 != s or home_guides_block() in s, "guides markers missing in index.html"
+    p.write_text(s2, encoding="utf-8")
 
 
 def build():
     for lang in LANGS:
-        d = ROOT / lang / DIR[lang]
+        d = ROOT / home(lang).strip("/") / DIR[lang]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(index_page(lang), encoding="utf-8")
         for a in ARTICLES:
             (d / f"{a[lang]['slug']}.html").write_text(article_page(a, lang), encoding="utf-8")
-    print("guides built:", sorted(str(p.relative_to(ROOT)) for p in ROOT.glob("*/g*/*.html")))
+    write_home_block()
+    print("guides built:", sorted(str(p.relative_to(ROOT)) for p in [*ROOT.glob("*/g*/*.html"), *ROOT.glob("guides/*.html")]))
 
 
 if __name__ == "__main__":
