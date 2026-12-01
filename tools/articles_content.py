@@ -903,3 +903,412 @@ SEO = {
     "prendre-soin-de-soi-aidant": ("Aidant et démence : prendre soin de soi | Dear Larbi",
         "Accompagner une personne atteinte de démence est épuisant. Pourquoi prendre soin de soi n'est pas un luxe, les signes d'épuisement et comment souffler."),
 }
+
+
+# ---------------------------------------------------------------- guides 9-11: sleep, eating & drinking, walking about
+SRC.update({
+    "alz_sleep": ("Alzheimer's Association — Sleep issues and sundowning", "https://www.alz.org/help-support/caregiving/stages-behaviors/sleep-issues-sundowning"),
+    "as_sleep": ("Alzheimer's Society — Sleep problems and treatments for people with dementia", "https://www.alzheimers.org.uk/get-support/daily-living/staying-healthy-sleep"),
+    "mayo_sleep": ("Mayo Clinic — Alzheimer's: managing sleep problems", "https://www.mayoclinic.org/healthy-lifestyle/caregivers/in-depth/alzheimers/art-20047832"),
+    "duk_eat": ("Dementia UK — Eating and drinking", "https://www.dementiauk.org/information-and-support/health-advice/eating-and-drinking/"),
+    "alz_eat": ("Alzheimer's Association — Food and eating", "https://www.alz.org/help-support/caregiving/daily-care/food-eating"),
+    "as_eat": ("Alzheimer's Society — Eating and drinking", "https://www.alzheimers.org.uk/eating"),
+    "alz_wander": ("Alzheimer's Association — Wandering and dementia", "https://www.alz.org/help-support/caregiving/safety/wandering"),
+    "asc_walk": ("Alzheimer Society of Canada — Disorientation and losing one's way", "https://alzheimer.ca/en/help-information/im-caring-person-living-dementia/understanding-symptoms/disorientation-losing-ones"),
+    "as_walk": ("Alzheimer's Society — Walking and dementia (factsheet 501, PDF)", "https://www.alzheimers.org.uk/media/16676"),
+})
+
+ARTICLES += [
+    # ------------------------------------------------------------------ 9
+    {
+        "id": "sleep",
+        "sources": ["alz_sleep", "as_sleep", "mayo_sleep"],
+        "nl": {
+            "slug": "dementie-slaapproblemen-nacht",
+            "title": "Slaapproblemen bij dementie: wat helpt 's nachts?",
+            "short": "Slaapt slecht of is 's nachts wakker",
+            "desc": "Je naaste met dementie slaapt slecht, is 's nachts wakker of wordt onrustig als het donker wordt? Mogelijke oorzaken en tips die helpen, zonder meteen naar slaappillen te grijpen.",
+            "lead": "Onrustige nachten putten jullie allebei uit. Vaak zit er een oorzaak achter die je kunt aanpakken, en een vast ritme overdag helpt al veel.",
+            "quick": [
+                "Zoek eerst een oorzaak: pijn, moeten plassen, dorst, honger, kou of warmte, een infectie of een medicijn.",
+                "Houd een vast ritme: opstaan, eten en slapengaan op dezelfde uren.",
+                "Ga overdag naar buiten in het daglicht en blijf in beweging.",
+                "Beperk dutjes overdag en vermijd koffie, cola en alcohol in de namiddag en avond.",
+                "Is je naaste 's nachts wakker en ongerust? Blijf rustig, ga niet in discussie en kijk wat hij of zij nodig heeft.",
+            ],
+            "body": '''
+<h2>Waarom slaapt iemand met dementie slecht?</h2>
+<p>Dementie verstoort de interne klok. Daardoor slaapt iemand vaak overdag en ligt hij 's nachts wakker. Veel slapen overdag komt vooral voor bij Lewy body dementie, parkinsondementie en in de latere fases van alzheimer. Andere oorzaken:</p>
+<ul>
+<li><strong>Lichamelijke klachten</strong>: pijn, verstopping, een blaasontsteking, vaak moeten plassen, ademhalingsproblemen.</li>
+<li><strong>Slaapstoornissen</strong>: slaapapneu (luid snurken met ademstops), rusteloze benen, of dromen uitbeelden: slaan, schoppen of roepen in de slaap.</li>
+<li><strong>Medicijnen</strong>: sommige dementiemedicijnen, zoals donepezil, rivastigmine en galantamine, kunnen de slaap verstoren.</li>
+<li><strong>Angst en somberheid.</strong></li>
+<li><strong>Schemer en schaduwen</strong>: bij weinig licht ziet iemand dingen verkeerd. Dat geeft angst en verwarring.</li>
+<li><strong>Uitputting</strong> na een drukke of verwarrende dag.</li>
+</ul>
+
+<h2>Onrustig als het donker wordt</h2>
+<p>Veel mensen met dementie worden onrustiger, angstiger of verwarder in de late namiddag en de avond. Dat heet ook wel "sundowning". Wat helpt:</p>
+<ul>
+<li>Plan afspraken, uitstapjes en wassen in de ochtend of vroege namiddag, wanneer je naaste het helderst is.</li>
+<li>Doe de lichten aan voor het donker wordt.</li>
+<li>Maak de avond rustig: minder tv, lawaai en drukte. Rustige muziek, foto's bekijken of een korte wandeling samen helpen vaak.</li>
+<li>Geef 's middags een stevige maaltijd en 's avonds een lichtere.</li>
+<li>Noteer wat er gebeurde vlak voor de onrust begon. Zo vind je wat het uitlokt.</li>
+</ul>
+
+<h2>Tips voor een betere nacht</h2>
+<ol>
+<li><strong>Vast ritme</strong>: elke dag op hetzelfde uur opstaan, eten en naar bed.</li>
+<li><strong>Daglicht en beweging</strong>: elke dag naar buiten, liefst 's ochtends.</li>
+<li><strong>Korte dutjes</strong>: hoogstens één of twee korte dutjes, liefst rond de middag.</li>
+<li><strong>Geen cafeïne en alcohol</strong> in de namiddag en avond: koffie, zwarte thee, cola. Ook roken houdt wakker.</li>
+<li><strong>Naar het toilet voor het slapengaan</strong>, en niet te veel drinken vlak voor bed. Overdag wel genoeg drinken.</li>
+<li><strong>Een veilige, herkenbare slaapkamer</strong>: een aangename temperatuur, nachtlampjes op de weg naar het toilet, en een klok die toont of het dag of nacht is.</li>
+</ol>
+
+<h2>Als je naaste 's nachts wakker en ongerust is</h2>
+<ul>
+<li>Ga er rustig naartoe en kijk of er iets nodig is: het toilet, drinken, pijn, het te koud of te warm hebben.</li>
+<li>Zeg vriendelijk dat het nacht is en dat alles in orde is. Ga niet in discussie.</li>
+<li>Houd iemand niet vast en sluit niemand op. Laat rondlopen als het veilig is, en loop eventueel mee.</li>
+</ul>
+
+<h2>En slaappillen?</h2>
+<p>Slaappillen helpen bij dementie weinig en geven sneller bijwerkingen: duizeligheid, meer verwardheid en meer kans om te vallen, ook de volgende dag. Daarom komen aanpassingen in het dagritme altijd eerst. Soms schrijft de arts kort iets voor als niets anders helpt. Begin of stop nooit zelf met medicijnen, en vraag ook op welk uur de medicijnen het best genomen worden. Bij Lewy body dementie zijn sommige middelen tegen onrust gevaarlijk: lees onze gids over <a href="medicijnen-lewy-body-dementie.html">medicijnen bij Lewy body dementie</a>.</p>
+
+<h2>Zorg ook voor je eigen slaap</h2>
+<p>Gebroken nachten houdt niemand lang vol. Vraag of iemand anders af en toe een nacht kan overnemen, of vraag naar nachtopvang of kortverblijf. Lees ook onze gids over <a href="zorgen-voor-jezelf-mantelzorger.html">zorgen voor jezelf als mantelzorger</a>.</p>
+''',
+            "doctor": "<p>Ga naar de huisarts als de slaapproblemen <strong>enkele weken</strong> duren of je naaste er zieker van wordt, bij <strong>luid snurken met ademstops</strong>, bij rusteloze benen, of als iemand in de slaap <strong>slaat, schopt of roept</strong>. Plots veel verwarder of suffer dan anders: denk aan een delier en bel <strong>dezelfde dag</strong>.</p>",
+            "app": "<p>In het <strong>dagboek</strong> van Dear Larbi vink je met één tik \"Onrustige nacht\" aan. Na een paar weken zie je patronen die je aan de arts kunt tonen. Onder <strong>\"Wat nu?\"</strong> vind je stappen bij onrust in de avond en bij slaan of roepen in de slaap. En op het scherm <strong>Vandaag</strong> toont de grote klok duidelijk of het ochtend, middag, avond of nacht is.</p>",
+        },
+        "fr": {
+            "slug": "demence-troubles-du-sommeil",
+            "title": "Troubles du sommeil et démence : que faire la nuit ?",
+            "short": "Dort mal ou est éveillé la nuit",
+            "desc": "Votre proche atteint de démence dort mal, se réveille la nuit ou s'agite à la tombée du jour ? Les causes possibles et des conseils qui aident, sans recourir d'emblée aux somnifères.",
+            "lead": "Les nuits agitées vous épuisent tous les deux. Souvent, une cause peut être traitée, et un rythme régulier pendant la journée aide déjà beaucoup.",
+            "quick": [
+                "Cherchez d'abord une cause : douleur, envie d'uriner, soif, faim, froid ou chaleur, une infection ou un médicament.",
+                "Gardez un rythme régulier : lever, repas et coucher aux mêmes heures.",
+                "Sortez à la lumière du jour et bougez pendant la journée.",
+                "Limitez les siestes et évitez café, cola et alcool l'après-midi et le soir.",
+                "Votre proche est éveillé et inquiet la nuit ? Restez calme, ne discutez pas et voyez ce dont il ou elle a besoin.",
+            ],
+            "body": '''
+<h2>Pourquoi une personne atteinte de démence dort-elle mal ?</h2>
+<p>La démence dérègle l'horloge interne. La personne dort alors souvent le jour et reste éveillée la nuit. La somnolence de jour est fréquente surtout dans la démence à corps de Lewy, la démence parkinsonienne et aux stades avancés de la maladie d'Alzheimer. Autres causes :</p>
+<ul>
+<li><strong>Des troubles physiques</strong> : douleur, constipation, infection urinaire, envies fréquentes d'uriner, problèmes respiratoires.</li>
+<li><strong>Des troubles du sommeil</strong> : apnée du sommeil (ronflement fort avec pauses respiratoires), jambes sans repos, ou rêves vécus physiquement : frapper, donner des coups ou crier en dormant.</li>
+<li><strong>Des médicaments</strong> : certains médicaments de la démence, comme le donépézil, la rivastigmine et la galantamine, peuvent perturber le sommeil.</li>
+<li><strong>L'anxiété et la tristesse.</strong></li>
+<li><strong>La pénombre et les ombres</strong> : avec peu de lumière, la personne voit mal les choses, ce qui provoque peur et confusion.</li>
+<li><strong>L'épuisement</strong> après une journée chargée ou déroutante.</li>
+</ul>
+
+<h2>Agité à la tombée du jour</h2>
+<p>Beaucoup de personnes atteintes de démence deviennent plus agitées, anxieuses ou confuses en fin d'après-midi et le soir. On parle aussi de « syndrome crépusculaire ». Ce qui aide :</p>
+<ul>
+<li>Prévoyez rendez-vous, sorties et toilette le matin ou en début d'après-midi, quand votre proche est le plus éveillé.</li>
+<li>Allumez les lumières avant qu'il fasse sombre.</li>
+<li>Gardez une soirée calme : moins de télévision, de bruit et d'agitation. Une musique douce, regarder des photos ou une courte promenade ensemble aident souvent.</li>
+<li>Servez un repas consistant à midi et plus léger le soir.</li>
+<li>Notez ce qui s'est passé juste avant l'agitation. Vous trouverez ainsi ce qui la déclenche.</li>
+</ul>
+
+<h2>Conseils pour une meilleure nuit</h2>
+<ol>
+<li><strong>Un rythme fixe</strong> : se lever, manger et se coucher chaque jour à la même heure.</li>
+<li><strong>Lumière du jour et mouvement</strong> : sortir chaque jour, de préférence le matin.</li>
+<li><strong>Des siestes courtes</strong> : une ou deux courtes siestes au maximum, de préférence vers midi.</li>
+<li><strong>Pas de caféine ni d'alcool</strong> l'après-midi et le soir : café, thé noir, cola. Le tabac aussi empêche de dormir.</li>
+<li><strong>Passer aux toilettes avant le coucher</strong>, et ne pas trop boire juste avant d'aller au lit. Boire suffisamment pendant la journée.</li>
+<li><strong>Une chambre sûre et familière</strong> : une température agréable, des veilleuses sur le chemin des toilettes et une horloge qui indique s'il fait jour ou nuit.</li>
+</ol>
+
+<h2>Si votre proche est éveillé et inquiet la nuit</h2>
+<ul>
+<li>Approchez-vous calmement et voyez s'il manque quelque chose : les toilettes, à boire, une douleur, avoir trop froid ou trop chaud.</li>
+<li>Dites gentiment qu'il fait nuit et que tout va bien. Ne discutez pas.</li>
+<li>Ne retenez pas la personne et ne l'enfermez pas. Laissez-la marcher si c'est sans danger, et accompagnez-la au besoin.</li>
+</ul>
+
+<h2>Et les somnifères ?</h2>
+<p>Les somnifères aident peu en cas de démence et provoquent plus facilement des effets indésirables : vertiges, plus de confusion et plus de risque de chute, même le lendemain. C'est pourquoi les changements du rythme de vie passent toujours en premier. Parfois, le médecin prescrit un traitement de courte durée si rien d'autre ne marche. Ne commencez ni n'arrêtez jamais un médicament vous-même, et demandez aussi à quelle heure les médicaments se prennent le mieux. Dans la démence à corps de Lewy, certains calmants sont dangereux : lisez notre guide sur les <a href="medicaments-demence-corps-de-lewy.html">médicaments et la démence à corps de Lewy</a>.</p>
+
+<h2>Prenez soin de votre propre sommeil</h2>
+<p>Personne ne tient longtemps avec des nuits hachées. Demandez si quelqu'un peut parfois prendre le relais une nuit, ou renseignez-vous sur l'accueil de nuit ou le court séjour. Lisez aussi notre guide pour <a href="prendre-soin-de-soi-aidant.html">prendre soin de soi quand on est aidant</a>.</p>
+''',
+            "doctor": "<p>Consultez le médecin traitant si les troubles du sommeil durent <strong>plusieurs semaines</strong> ou rendent votre proche plus malade, en cas de <strong>ronflement fort avec pauses respiratoires</strong>, de jambes sans repos, ou si la personne <strong>frappe, donne des coups ou crie</strong> en dormant. Soudain beaucoup plus confus ou somnolent que d'habitude : pensez au delirium et appelez <strong>le jour même</strong>.</p>",
+            "app": "<p>Dans le <strong>journal</strong> de Dear Larbi, vous notez une nuit agitée en un geste. Après quelques semaines, vous voyez des tendances à montrer au médecin. Dans <strong>« Que faire ? »</strong>, vous trouvez les étapes en cas d'agitation le soir et de coups ou de cris pendant le sommeil. Et sur l'écran <strong>Aujourd'hui</strong>, la grande horloge indique clairement s'il fait matin, après-midi, soir ou nuit.</p>",
+        },
+    },
+    # ------------------------------------------------------------------ 10
+    {
+        "id": "eating",
+        "sources": ["duk_eat", "alz_eat", "as_eat"],
+        "nl": {
+            "slug": "dementie-eten-drinken",
+            "title": "Dementie en eten en drinken: te weinig, vergeten of verslikken",
+            "short": "Eet of drinkt te weinig",
+            "desc": "Je naaste met dementie eet of drinkt te weinig, vergeet te eten of verslikt zich? Mogelijke oorzaken en praktische tips voor rustige maaltijden en genoeg drinken.",
+            "lead": "Eten en drinken worden met dementie vaak moeilijker. Met kleine aanpassingen aan tafel en wat extra aandacht voor drinken voorkom je veel problemen.",
+            "quick": [
+                "Zet drinken altijd in zicht en bied het regelmatig aan: mensen met dementie voelen minder goed dat ze dorst hebben.",
+                "Geef kleine porties, één of twee dingen tegelijk, op een effen bord dat afsteekt tegen het eten.",
+                "Eet samen in een rustige ruimte, zonder tv, en neem de tijd.",
+                "Vingervoedsel helpt als eten met bestek niet meer lukt.",
+                "Verslikt je naaste zich vaak of valt hij of zij af? Spreek met de huisarts.",
+            ],
+            "body": '''
+<h2>Waarom eet of drinkt iemand met dementie minder?</h2>
+<ul>
+<li><strong>Vergeten</strong>: niet meer weten dat het etenstijd is, of denken dat hij al gegeten heeft.</li>
+<li><strong>Honger en dorst niet meer voelen</strong>, of niet merken wanneer hij genoeg heeft.</li>
+<li><strong>Eten niet herkennen</strong>, of niet weten hoe te beginnen of hoe het bestek werkt.</li>
+<li><strong>Minder smaak en reuk</strong>: eten smaakt minder lekker. Vaak groeit de zin in zoet en zout.</li>
+<li><strong>Pijn in de mond</strong>: een slecht passend gebit, een zere tand of zere tandvlees.</li>
+<li><strong>Moeheid, angst, onrust</strong> of een te drukke omgeving.</li>
+<li><strong>Een plotse verandering</strong> kan wijzen op een infectie, pijn, verstopping of een nieuw medicijn.</li>
+</ul>
+
+<h2>Tips aan tafel</h2>
+<ol>
+<li><strong>Rust</strong>: tv en radio uit, weinig spullen op tafel, alleen het bestek dat nodig is.</li>
+<li><strong>Kleine porties</strong>: liever meerdere kleine maaltijden en tussendoortjes dan drie grote borden.</li>
+<li><strong>Eén of twee dingen tegelijk</strong> op het bord. Te veel keuze verwart.</li>
+<li><strong>Contrast</strong>: een effen bord zonder motief, in een kleur die afsteekt tegen het eten en de tafel. Zorg voor goed licht en vertel wat er op het bord ligt.</li>
+<li><strong>Eet samen</strong>. Je naaste doet vaak na wat jij doet.</li>
+<li><strong>Neem de tijd</strong>: haast niet en geef geen commentaar op hoe iemand eet. Morsen is niet erg.</li>
+<li><strong>Vingervoedsel</strong>: hapjes die je met de hand eet, zoals stukjes fruit of groenten, boterhammen in reepjes of kleine stukjes vlees.</li>
+<li><strong>Controleer de temperatuur</strong>: je naaste voelt niet altijd dat iets te heet is.</li>
+<li><strong>Laat zelf doen wat lukt</strong>: een kom in plaats van een bord, een bord met rand, bestek met dikke handvatten, een antislipmat.</li>
+<li><strong>Kies het juiste moment</strong>: niet als je naaste moe of overstuur is. Een klein hapje vooraf kan de eetlust wekken.</li>
+</ol>
+
+<h2>Genoeg drinken</h2>
+<p>Mensen met dementie merken dorst vaak niet op. Te weinig drinken kan leiden tot verstopping, een blaasontsteking en plotse verwardheid. Wat helpt:</p>
+<ul>
+<li>Mik op ongeveer <strong>zes tot acht glazen per dag</strong>, tenzij de arts iets anders zegt.</li>
+<li>Zet drinken altijd in zicht en binnen handbereik, en bied het regelmatig aan.</li>
+<li>Kleine bekers, een beker met handvatten of een beker met deksel zijn makkelijker.</li>
+<li>Ook soep, fruit, yoghurt en smoothies leveren vocht.</li>
+</ul>
+
+<h2>Verslikken</h2>
+<p>Hoest je naaste vaak tijdens het eten of drinken, of verslikt hij zich? Laat dat nakijken: vraag de huisarts om een verwijzing naar een logopedist. Die kijkt welke voeding en houding veilig zijn, bijvoorbeeld zachter eten of ingedikte dranken. Verander niet zelf naar gepureerd eten zonder advies. Tot dan:</p>
+<ul>
+<li>Laat rechtop zitten bij het eten, met het hoofd licht voorover.</li>
+<li>Snijd eten in kleine stukjes en vermijd harde, moeilijk te kauwen dingen.</li>
+<li>Kijk na de maaltijd of er geen eten in de mond achterblijft.</li>
+</ul>
+
+<h2>In de laatste fase</h2>
+<p>In de laatste fase van dementie eten en drinken mensen vanzelf minder. Sondevoeding of een infuus helpt dan meestal niet en kan onrust geven. Dan gaat het om comfort en genieten van kleine hapjes en slokjes. Bespreek dit op tijd met de arts.</p>
+''',
+            "doctor": "<p>Spreek met de huisarts als je naaste <strong>afvalt</strong>, zich <strong>vaak verslikt</strong> of hoest bij het eten, pijn heeft in de mond, of als een nieuw medicijn de eetlust verandert. De arts kan doorverwijzen naar een diëtist, logopedist of tandarts. Bel <strong>dezelfde dag</strong> als je naaste plots veel minder drinkt en daarbij verward, suf of koortsig is.</p>",
+            "app": "<p>In het <strong>dagboek</strong> van Dear Larbi tel je met één tik de glazen bij <strong>Drinken vandaag</strong>, en vink je \"Weinig gegeten of gedronken\" aan. Zo zie je snel of het minder wordt. Onder <strong>\"Wat nu?\"</strong> vind je stappen bij verslikken en bij te veel of alleen zoet eten.</p>",
+        },
+        "fr": {
+            "slug": "demence-manger-boire",
+            "title": "Démence, manger et boire : trop peu, oubli ou fausses routes",
+            "short": "Mange ou boit trop peu",
+            "desc": "Votre proche atteint de démence mange ou boit trop peu, oublie de manger ou fait des fausses routes ? Les causes possibles et des conseils pratiques pour des repas calmes et assez boire.",
+            "lead": "Manger et boire deviennent souvent plus difficiles avec la démence. Avec de petites adaptations à table et un peu plus d'attention à la boisson, vous évitez bien des problèmes.",
+            "quick": [
+                "Laissez toujours une boisson en vue et proposez-la souvent : les personnes atteintes de démence sentent moins bien la soif.",
+                "Servez de petites portions, un ou deux aliments à la fois, dans une assiette unie qui contraste avec la nourriture.",
+                "Mangez ensemble dans un endroit calme, sans télévision, et prenez votre temps.",
+                "Les aliments à manger avec les doigts aident quand les couverts deviennent difficiles.",
+                "Votre proche fait souvent des fausses routes ou maigrit ? Parlez-en au médecin traitant.",
+            ],
+            "body": '''
+<h2>Pourquoi une personne atteinte de démence mange-t-elle ou boit-elle moins ?</h2>
+<ul>
+<li><strong>L'oubli</strong> : ne plus savoir que c'est l'heure du repas, ou croire avoir déjà mangé.</li>
+<li><strong>Ne plus sentir la faim ni la soif</strong>, ou ne pas remarquer quand on a assez mangé.</li>
+<li><strong>Ne pas reconnaître la nourriture</strong>, ou ne plus savoir comment commencer ni utiliser les couverts.</li>
+<li><strong>Moins de goût et d'odorat</strong> : les plats semblent moins bons. Souvent, l'envie de sucré et de salé augmente.</li>
+<li><strong>Une douleur dans la bouche</strong> : un dentier mal ajusté, une dent ou des gencives douloureuses.</li>
+<li><strong>La fatigue, l'anxiété, l'agitation</strong> ou un environnement trop bruyant.</li>
+<li><strong>Un changement soudain</strong> peut signaler une infection, une douleur, une constipation ou un nouveau médicament.</li>
+</ul>
+
+<h2>Conseils à table</h2>
+<ol>
+<li><strong>Le calme</strong> : télévision et radio éteintes, peu d'objets sur la table, seulement les couverts nécessaires.</li>
+<li><strong>De petites portions</strong> : plutôt plusieurs petits repas et collations que trois grandes assiettes.</li>
+<li><strong>Un ou deux aliments à la fois</strong> dans l'assiette. Trop de choix déroute.</li>
+<li><strong>Le contraste</strong> : une assiette unie, sans motif, d'une couleur qui ressort par rapport à la nourriture et à la table. Prévoyez un bon éclairage et dites ce qu'il y a dans l'assiette.</li>
+<li><strong>Mangez ensemble</strong>. Votre proche imite souvent ce que vous faites.</li>
+<li><strong>Prenez le temps</strong> : ne pressez pas et ne commentez pas la façon de manger. Ce n'est pas grave de renverser.</li>
+<li><strong>Manger avec les doigts</strong> : des bouchées faciles à prendre, comme des morceaux de fruits ou de légumes, des tartines en lamelles ou de petits morceaux de viande.</li>
+<li><strong>Vérifiez la température</strong> : votre proche ne sent pas toujours qu'un plat est trop chaud.</li>
+<li><strong>Laissez faire ce qui est possible</strong> : un bol au lieu d'une assiette, une assiette à rebord, des couverts à gros manche, un set antidérapant.</li>
+<li><strong>Choisissez le bon moment</strong> : pas quand votre proche est fatigué ou bouleversé. Une petite bouchée avant le repas peut ouvrir l'appétit.</li>
+</ol>
+
+<h2>Boire suffisamment</h2>
+<p>Les personnes atteintes de démence remarquent souvent mal la soif. Boire trop peu peut entraîner constipation, infection urinaire et confusion soudaine. Ce qui aide :</p>
+<ul>
+<li>Visez environ <strong>six à huit verres par jour</strong>, sauf avis contraire du médecin.</li>
+<li>Laissez toujours une boisson en vue et à portée de main, et proposez-la régulièrement.</li>
+<li>De petits verres, une tasse à deux anses ou une tasse à couvercle sont plus faciles.</li>
+<li>La soupe, les fruits, le yaourt et les smoothies apportent aussi de l'eau.</li>
+</ul>
+
+<h2>Les fausses routes</h2>
+<p>Votre proche tousse souvent en mangeant ou en buvant, ou avale de travers ? Faites-le vérifier : demandez au médecin traitant d'orienter vers un logopède ou orthophoniste. Il verra quels aliments et quelle position sont sûrs, par exemple des repas plus mous ou des boissons épaissies. Ne passez pas de vous-même aux repas mixés sans avis. En attendant :</p>
+<ul>
+<li>Faites manger la personne bien assise, la tête légèrement penchée en avant.</li>
+<li>Coupez les aliments en petits morceaux et évitez ce qui est dur ou difficile à mâcher.</li>
+<li>Après le repas, vérifiez qu'il ne reste pas de nourriture dans la bouche.</li>
+</ul>
+
+<h2>En fin de vie</h2>
+<p>Au dernier stade de la démence, on mange et on boit naturellement moins. Une sonde ou une perfusion n'aide alors généralement pas et peut causer de l'inconfort. Ce qui compte, c'est le confort et le plaisir de petites bouchées et gorgées. Parlez-en à temps avec le médecin.</p>
+''',
+            "doctor": "<p>Parlez-en au médecin traitant si votre proche <strong>maigrit</strong>, fait <strong>souvent des fausses routes</strong> ou tousse en mangeant, a mal dans la bouche, ou si un nouveau médicament change l'appétit. Le médecin peut orienter vers un diététicien, un logopède ou un dentiste. Appelez <strong>le jour même</strong> si votre proche boit soudain beaucoup moins et devient confus, somnolent ou fiévreux.</p>",
+            "app": "<p>Dans le <strong>journal</strong> de Dear Larbi, vous comptez d'un geste les verres bus dans la journée, et vous notez quand votre proche a peu mangé ou bu. Vous voyez vite si cela diminue. Dans <strong>« Que faire ? »</strong>, vous trouvez les étapes en cas de fausses routes et quand la personne mange trop ou seulement sucré.</p>",
+        },
+    },
+    # ------------------------------------------------------------------ 11
+    {
+        "id": "walking",
+        "sources": ["alz_wander", "asc_walk", "as_walk"],
+        "nl": {
+            "slug": "dementie-dwalen-weglopen",
+            "title": "Dwalen en weglopen bij dementie: veilig blijven en wat te doen bij vermissing",
+            "short": "Dwaalt of loopt weg",
+            "desc": "Je naaste met dementie dwaalt rond of loopt weg? Waarom dat gebeurt, hoe je het veiliger maakt zonder op te sluiten, en wat je meteen doet als iemand vermist is.",
+            "lead": "Rondlopen is op zich niet erg: het is beweging en vaak heeft het een reden. Maar verdwalen is gevaarlijk. Bereid je voor, dan kun je snel handelen.",
+            "quick": [
+                "Zoek de reden: pijn, toilet, honger, dorst, verveling, onrust, of iemand of iets zoeken.",
+                "Zorg overdag voor beweging en zinvolle bezigheden, vooral op het uur dat het meestal gebeurt.",
+                "Sluit je naaste nooit alleen op. Gebruik liever nachtlampjes, een deuralarm of een bel aan de deur.",
+                "Leg een recente foto klaar en een lijst van plaatsen waar hij of zij naartoe kan gaan.",
+                "Vermist? Zoek meteen in en rond het huis. Niet gevonden binnen 15 minuten: bel het noodnummer en zeg dat het om iemand met dementie gaat.",
+            ],
+            "body": '''
+<h2>Waarom loopt iemand met dementie rond of weg?</h2>
+<p>Het woord "dwalen" doet denken aan doelloos rondlopen, maar vaak is er een reden, ook al is die niet meteen duidelijk. Bijvoorbeeld:</p>
+<ul>
+<li><strong>Een behoefte</strong>: pijn, naar het toilet moeten, honger, dorst, het te warm of te koud hebben.</li>
+<li><strong>Onrust, angst of verveling</strong>, of te weinig beweging.</li>
+<li><strong>Iets of iemand zoeken</strong>, of denken naar het werk te moeten of voor iemand te moeten zorgen.</li>
+<li><strong>"Naar huis" willen</strong>, ook als je naaste thuis is. Vaak gaat het om het veilige gevoel van vroeger.</li>
+<li><strong>Dag en nacht door elkaar halen</strong>: 's nachts opstaan en denken dat het ochtend is.</li>
+<li><strong>Een nieuwe of drukke omgeving</strong>: na een verhuizing of op een drukke plek raakt iemand sneller de weg kwijt.</li>
+</ul>
+<p>Iedereen met dementie kan verdwalen, in elke fase. Signalen: later dan gewoonlijk terugkomen van een wandeling of rit, de weg niet meer vinden naar bekende plaatsen, ijsberen, of zenuwachtig worden op drukke plaatsen.</p>
+
+<h2>Veiliger maken, zonder op te sluiten</h2>
+<ol>
+<li><strong>Beweging en bezigheid overdag</strong>: samen wandelen, helpen in huis of tuin. Plan iets op het uur dat de onrust meestal komt, bijvoorbeeld de vroege avond.</li>
+<li><strong>Basisbehoeften</strong>: zorg voor eten, drinken en toiletbezoek. Drink wat minder vlak voor het slapengaan.</li>
+<li><strong>Ga mee in het gevoel</strong>: wil je naaste "naar huis" of naar het werk? Praat erover, stel gerust en bied iets anders aan. Tegenspreken maakt het vaak erger.</li>
+<li><strong>Uit het zicht</strong>: jas, handtas, hoed en sleutels die aan vertrekken doen denken.</li>
+<li><strong>Thuis</strong>: nachtlampjes, een deuralarm of een bel aan de deur, een extra slot hoog of laag op de buitendeur. <strong>Sluit je naaste nooit alleen op</strong>: dat is gevaarlijk bij brand of een val.</li>
+<li><strong>Rijdt je naaste niet meer met de auto?</strong> Berg de autosleutels op.</li>
+<li><strong>Vertel het aan buren en vertrouwde winkeliers</strong> en geef je telefoonnummer, zodat ze je kunnen bellen. Vraag liefst eerst toestemming aan je naaste.</li>
+<li><strong>Een gps-tracker of een telefoon die de locatie deelt</strong> kan helpen. Bespreek het samen: vrijheid en veiligheid tellen allebei.</li>
+</ol>
+
+<h2>Leg vooraf klaar</h2>
+<ul>
+<li>Een <strong>recente, duidelijke foto</strong>.</li>
+<li>Een <strong>lijst van plaatsen</strong> waar je naaste naartoe kan gaan: een vroegere woning of werkplek, familie, de kerk of moskee, een favoriete winkel of café.</li>
+<li>De <strong>gevaarlijke plekken</strong> in de buurt: water, drukke wegen, bushaltes, bos.</li>
+<li><strong>Naam en jouw telefoonnummer</strong> bij zich: in de jas, de handtas of op een armband.</li>
+</ul>
+
+<h2>Je naaste is vermist: wat nu?</h2>
+<ol>
+<li><strong>Begin meteen te zoeken</strong>: in huis, tuin, garage en auto, en direct rond het huis. De meeste mensen worden dicht bij huis teruggevonden.</li>
+<li><strong>Kijk op de plaatsen van je lijst</strong> en waar je naaste al eerder naartoe ging.</li>
+<li><strong>Niet gevonden binnen 15 minuten? Bel <a href="#help-t">het noodnummer</a></strong> of de politie. Zeg dat het om iemand met dementie gaat. Geef de foto en een beschrijving van de kleren.</li>
+<li><strong>Laat iemand thuisblijven</strong> voor het geval je naaste terugkomt, en houd je telefoon bij je.</li>
+<li><strong>Bij het terugvinden</strong>: blijf rustig en vriendelijk en verwijt niets. Je naaste is vaak bang en moe. Geef drinken en kijk of er verwondingen zijn.</li>
+</ol>
+''',
+            "doctor": "<p>Spreek met de huisarts als het rondlopen <strong>plots begint of erger wordt</strong>: pijn, een infectie, een nieuw medicijn of slecht slapen kunnen erachter zitten. Bespreek ook 's nachts rondlopen, vallen of erge onrust. Plots veel verwarder dan anders: bel <strong>dezelfde dag</strong>.</p>",
+            "app": "<p>In Dear Larbi staat onder <strong>\"Wat nu?\" → \"Is weggelopen of vermist\"</strong> stap voor stap wat je meteen doet. De <strong>alarmkaart</strong> bundelt naam, diagnose, adres, medicijnen, arts en jouw telefoonnummer met een QR-code, zodat je ze snel aan de politie of hulpverleners kunt tonen. En in het <strong>dagboek</strong> zie je op welke momenten de onrust meestal komt.</p>",
+        },
+        "fr": {
+            "slug": "demence-errance-disparition",
+            "title": "Errance et démence : rester en sécurité et que faire en cas de disparition",
+            "short": "Erre ou part de la maison",
+            "desc": "Votre proche atteint de démence erre ou part de la maison ? Pourquoi cela arrive, comment sécuriser sans enfermer, et que faire tout de suite en cas de disparition.",
+            "lead": "Marcher n'est pas un problème en soi : c'est du mouvement, et souvent il y a une raison. Mais se perdre est dangereux. En vous préparant, vous pourrez agir vite.",
+            "quick": [
+                "Cherchez la raison : douleur, toilettes, faim, soif, ennui, agitation, ou chercher quelqu'un ou quelque chose.",
+                "Prévoyez du mouvement et des activités qui ont du sens pendant la journée, surtout à l'heure où cela arrive le plus.",
+                "N'enfermez jamais votre proche seul. Préférez des veilleuses, une alarme de porte ou une clochette sur la porte.",
+                "Gardez une photo récente et une liste des endroits où il ou elle pourrait aller.",
+                "Disparu ? Cherchez tout de suite dans et autour de la maison. Pas retrouvé en 15 minutes : appelez le numéro d'urgence et dites qu'il s'agit d'une personne atteinte de démence.",
+            ],
+            "body": '''
+<h2>Pourquoi une personne atteinte de démence marche-t-elle ou part-elle ?</h2>
+<p>Le mot « errance » fait penser à une marche sans but, mais il y a souvent une raison, même si elle n'est pas évidente. Par exemple :</p>
+<ul>
+<li><strong>Un besoin</strong> : douleur, envie d'aller aux toilettes, faim, soif, avoir trop chaud ou trop froid.</li>
+<li><strong>L'agitation, l'anxiété ou l'ennui</strong>, ou trop peu de mouvement.</li>
+<li><strong>Chercher quelque chose ou quelqu'un</strong>, ou croire devoir aller au travail ou s'occuper de quelqu'un.</li>
+<li><strong>Vouloir « rentrer à la maison »</strong>, même chez soi. Souvent, c'est le sentiment de sécurité d'autrefois qui est recherché.</li>
+<li><strong>Confondre le jour et la nuit</strong> : se lever la nuit en croyant que c'est le matin.</li>
+<li><strong>Un lieu nouveau ou animé</strong> : après un déménagement ou dans la foule, on se perd plus vite.</li>
+</ul>
+<p>Toute personne atteinte de démence peut se perdre, à tous les stades. Signes d'alerte : rentrer d'une promenade ou d'un trajet plus tard que d'habitude, ne plus trouver le chemin de lieux familiers, faire les cent pas, ou devenir nerveux dans les endroits bondés.</p>
+
+<h2>Sécuriser sans enfermer</h2>
+<ol>
+<li><strong>Du mouvement et des occupations en journée</strong> : marcher ensemble, aider à la maison ou au jardin. Prévoyez une activité à l'heure où l'agitation vient le plus souvent, par exemple en début de soirée.</li>
+<li><strong>Les besoins de base</strong> : veillez aux repas, à la boisson et aux toilettes. Buvez un peu moins juste avant le coucher.</li>
+<li><strong>Accueillez le ressenti</strong> : votre proche veut « rentrer à la maison » ou aller au travail ? Parlez-en, rassurez et proposez autre chose. Contredire aggrave souvent les choses.</li>
+<li><strong>Hors de vue</strong> : manteau, sac à main, chapeau et clés qui évoquent le départ.</li>
+<li><strong>À la maison</strong> : veilleuses, alarme de porte ou clochette, un verrou supplémentaire placé en haut ou en bas de la porte d'entrée. <strong>N'enfermez jamais votre proche seul</strong> : c'est dangereux en cas d'incendie ou de chute.</li>
+<li><strong>Votre proche ne conduit plus ?</strong> Rangez les clés de voiture.</li>
+<li><strong>Prévenez les voisins et les commerçants de confiance</strong> et laissez votre numéro, pour qu'ils puissent vous appeler. Demandez de préférence l'accord de votre proche avant.</li>
+<li><strong>Un traceur GPS ou un téléphone qui partage la position</strong> peut aider. Parlez-en ensemble : la liberté et la sécurité comptent toutes les deux.</li>
+</ol>
+
+<h2>À préparer à l'avance</h2>
+<ul>
+<li>Une <strong>photo récente et nette</strong>.</li>
+<li>Une <strong>liste des endroits</strong> où votre proche pourrait aller : un ancien logement ou lieu de travail, la famille, l'église ou la mosquée, un magasin ou un café préféré.</li>
+<li>Les <strong>endroits dangereux</strong> du quartier : eau, routes fréquentées, arrêts de bus, bois.</li>
+<li><strong>Son nom et votre numéro de téléphone</strong> sur lui ou elle : dans le manteau, le sac ou sur un bracelet.</li>
+</ul>
+
+<h2>Votre proche a disparu : que faire ?</h2>
+<ol>
+<li><strong>Commencez à chercher tout de suite</strong> : maison, jardin, garage et voiture, puis juste autour de la maison. La plupart des personnes sont retrouvées près de chez elles.</li>
+<li><strong>Allez voir les endroits de votre liste</strong> et ceux où votre proche est déjà allé.</li>
+<li><strong>Pas retrouvé en 15 minutes ? Appelez <a href="#help-t">le numéro d'urgence</a></strong> ou la police. Dites qu'il s'agit d'une personne atteinte de démence. Donnez la photo et une description des vêtements.</li>
+<li><strong>Qu'une personne reste à la maison</strong> au cas où votre proche reviendrait, et gardez votre téléphone sur vous.</li>
+<li><strong>Quand vous le retrouvez</strong> : restez calme et aimable, sans reproches. Votre proche a souvent peur et est fatigué. Donnez à boire et vérifiez s'il y a des blessures.</li>
+</ol>
+''',
+            "doctor": "<p>Parlez-en au médecin traitant si les déambulations <strong>commencent soudainement ou s'aggravent</strong> : une douleur, une infection, un nouveau médicament ou un mauvais sommeil peuvent en être la cause. Parlez aussi des marches nocturnes, des chutes ou d'une forte agitation. Soudain beaucoup plus confus que d'habitude : appelez <strong>le jour même</strong>.</p>",
+            "app": "<p>Dans Dear Larbi, <strong>« Que faire ? » → « Est parti ou a disparu »</strong> indique pas à pas ce qu'il faut faire tout de suite. La <strong>carte d'alerte</strong> réunit nom, diagnostic, adresse, médicaments, médecin et votre numéro avec un code QR, pour les montrer vite à la police ou aux secours. Et le <strong>journal</strong> montre à quels moments l'agitation vient le plus souvent.</p>",
+        },
+    },
+]
+
+SEO.update({
+    "dementie-slaapproblemen-nacht": ("Slaapproblemen bij dementie: wat helpt? | Dear Larbi",
+        "Slaapt je naaste met dementie slecht of is hij 's nachts wakker? Mogelijke oorzaken en tips die helpen, zonder meteen naar slaappillen te grijpen."),
+    "dementie-eten-drinken": ("Dementie: te weinig eten en drinken | Dear Larbi",
+        "Eet of drinkt je naaste met dementie te weinig of verslikt hij zich? Oorzaken en praktische tips voor rustige maaltijden en genoeg drinken."),
+    "dementie-dwalen-weglopen": ("Dwalen en weglopen bij dementie | Dear Larbi",
+        "Je naaste met dementie dwaalt of loopt weg? Waarom het gebeurt, hoe je het veiliger maakt zonder op te sluiten en wat je doet bij vermissing."),
+    "demence-troubles-du-sommeil": ("Démence et troubles du sommeil | Dear Larbi",
+        "Votre proche atteint de démence dort mal ou s'éveille la nuit ? Les causes possibles et des conseils qui aident, sans somnifères d'emblée."),
+    "demence-manger-boire": ("Démence : manger et boire trop peu | Dear Larbi",
+        "Votre proche mange ou boit trop peu, ou fait des fausses routes ? Les causes et des conseils pratiques pour des repas calmes et assez boire."),
+    "demence-errance-disparition": ("Errance et démence : que faire ? | Dear Larbi",
+        "Votre proche erre ou part de la maison ? Pourquoi, comment sécuriser sans enfermer, et que faire tout de suite en cas de disparition."),
+})

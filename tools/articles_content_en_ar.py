@@ -850,3 +850,388 @@ EN_AR = {
         },
     },
 }
+
+
+# ---------------------------------------------------------------- guides 9-11: sleep, eating & drinking, walking about
+EN_AR.update({
+    "sleep": {
+        "en": {
+            "slug": "dementia-sleep-problems-night",
+            "title": "Sleep problems in dementia: what helps at night?",
+            "short": "Sleeps badly or is awake at night",
+            "desc": "Is your loved one with dementia sleeping badly, awake at night or restless when it gets dark? Possible causes and tips that help, without reaching for sleeping pills first.",
+            "seo_title": "Dementia sleep problems: what helps? | Dear Larbi",
+            "seo_desc": "Does your loved one with dementia sleep badly or wake at night? Possible causes and tips that help, without reaching for sleeping pills first.",
+            "lead": "Restless nights wear you both out. Often there is a cause you can do something about, and a steady rhythm during the day already helps a lot.",
+            "quick": [
+                "Look for a cause first: pain, needing to pee, thirst, hunger, cold or heat, an infection or a medicine.",
+                "Keep a steady rhythm: getting up, meals and bedtime at the same times.",
+                "Go outside in daylight during the day and keep moving.",
+                "Limit daytime naps and avoid coffee, cola and alcohol in the afternoon and evening.",
+                "Awake and worried at night? Stay calm, don't argue and check what they need.",
+            ],
+            "body": '''
+<h2>Why does someone with dementia sleep badly?</h2>
+<p>Dementia upsets the body clock. As a result, a person often sleeps during the day and lies awake at night. Sleeping a lot during the day is especially common in dementia with Lewy bodies, Parkinson's disease dementia and the later stages of Alzheimer's. Other causes:</p>
+<ul>
+<li><strong>Physical problems</strong>: pain, constipation, a urine infection, needing to pee often, breathing problems.</li>
+<li><strong>Sleep disorders</strong>: sleep apnoea (loud snoring with pauses in breathing), restless legs, or acting out dreams: hitting, kicking or shouting while asleep.</li>
+<li><strong>Medicines</strong>: some dementia medicines, such as donepezil, rivastigmine and galantamine, can disturb sleep.</li>
+<li><strong>Anxiety and low mood.</strong></li>
+<li><strong>Dusk and shadows</strong>: in poor light a person may misread what they see, which causes fear and confusion.</li>
+<li><strong>Exhaustion</strong> after a busy or confusing day.</li>
+</ul>
+
+<h2>Restless when it gets dark</h2>
+<p>Many people with dementia become more restless, anxious or confused in the late afternoon and evening. This is often called "sundowning". What helps:</p>
+<ul>
+<li>Plan appointments, outings and washing for the morning or early afternoon, when your loved one is most alert.</li>
+<li>Turn the lights on before it gets dark.</li>
+<li>Keep the evening calm: less TV, noise and bustle. Calm music, looking at photos or a short walk together often help.</li>
+<li>Serve a bigger meal at midday and a lighter one in the evening.</li>
+<li>Note what happened just before the restlessness started. That way you find what sets it off.</li>
+</ul>
+
+<h2>Tips for a better night</h2>
+<ol>
+<li><strong>A steady rhythm</strong>: get up, eat and go to bed at the same times every day.</li>
+<li><strong>Daylight and movement</strong>: go outside every day, ideally in the morning.</li>
+<li><strong>Short naps</strong>: one or two short naps at most, ideally around midday.</li>
+<li><strong>No caffeine or alcohol</strong> in the afternoon and evening: coffee, black tea, cola. Smoking also keeps people awake.</li>
+<li><strong>A trip to the toilet before bed</strong>, and not too much to drink right before bedtime. Do drink enough during the day.</li>
+<li><strong>A safe, familiar bedroom</strong>: a pleasant temperature, night lights on the way to the toilet, and a clock that shows whether it is day or night.</li>
+</ol>
+
+<h2>If your loved one is awake and worried at night</h2>
+<ul>
+<li>Go to them calmly and check whether they need something: the toilet, a drink, pain, being too cold or too warm.</li>
+<li>Kindly say that it is night and that everything is all right. Don't argue.</li>
+<li>Don't hold them back or lock them in. Let them walk about if it is safe, and walk with them if needed.</li>
+</ul>
+
+<h2>What about sleeping pills?</h2>
+<p>Sleeping pills help little in dementia and are more likely to cause side effects: dizziness, more confusion and a higher risk of falls, even the next day. That is why changes to the daily routine always come first. Sometimes the doctor prescribes something for a short time when nothing else works. Never start or stop medicines yourself, and also ask what time of day the medicines are best taken. In Lewy body dementia some medicines for agitation are dangerous: read our guide on <a href="lewy-body-dementia-medication.html">medicines in Lewy body dementia</a>.</p>
+
+<h2>Look after your own sleep too</h2>
+<p>Nobody can keep going on broken nights for long. Ask whether someone else can take over a night now and then, or ask about night care or a short respite stay. Also read our guide on <a href="carer-looking-after-yourself.html">looking after yourself as a carer</a>.</p>
+''',
+            "doctor": "<p>See the GP if the sleep problems last <strong>several weeks</strong> or are making your loved one more unwell, with <strong>loud snoring and pauses in breathing</strong>, restless legs, or if they <strong>hit, kick or shout</strong> while asleep. Suddenly much more confused or drowsy than usual: think of delirium and call <strong>the same day</strong>.</p>",
+            "app": "<p>In the Dear Larbi <strong>Diary</strong> you note a restless night with one tap. After a few weeks you see patterns you can show the doctor. Under <strong>\"What now?\"</strong> you find steps for restlessness in the evening and for hitting or shouting during sleep. And on the <strong>Today</strong> screen the large clock clearly shows whether it is morning, afternoon, evening or night.</p>",
+        },
+        "ar": {
+            "slug": "dementia-sleep-problems-night",
+            "title": "مشاكل النوم في الخرف: ما الذي يساعد ليلًا؟",
+            "short": "ينام بشكل سيئ أو يستيقظ ليلًا",
+            "desc": "هل ينام قريبك المصاب بالخرف بشكل سيئ، أو يستيقظ ليلًا، أو يقلق عند حلول الظلام؟ الأسباب المحتملة ونصائح تساعد، دون اللجوء إلى الحبوب المنوّمة أولًا.",
+            "seo_title": "مشاكل النوم في الخرف: ما الذي يساعد؟ | Dear Larbi",
+            "seo_desc": "هل ينام قريبك المصاب بالخرف بشكل سيئ أو يستيقظ ليلًا؟ الأسباب المحتملة ونصائح تساعد، دون اللجوء إلى الحبوب المنوّمة أولًا.",
+            "lead": "الليالي المضطربة تُرهقكما معًا. كثيرًا ما يكون وراءها سبب يمكن علاجه، والإيقاع الثابت خلال النهار يساعد كثيرًا.",
+            "quick": [
+                "ابحث أولًا عن سبب: ألم، أو الحاجة إلى التبوّل، أو عطش، أو جوع، أو برد أو حر، أو عدوى، أو دواء.",
+                "حافظ على إيقاع ثابت: الاستيقاظ والوجبات والنوم في الأوقات نفسها.",
+                "اخرجا في ضوء النهار وتحرّكا خلال اليوم.",
+                "قلّل القيلولة وتجنّب القهوة والكولا والكحول بعد الظهر وفي المساء.",
+                "هل هو مستيقظ وقلق في الليل؟ ابقَ هادئًا، ولا تجادل، وانظر ماذا يحتاج.",
+            ],
+            "body": '''
+<h2>لماذا ينام المصاب بالخرف بشكل سيئ؟</h2>
+<p>الخرف يُربك الساعة الداخلية للجسم. لذلك كثيرًا ما ينام الشخص في النهار ويبقى مستيقظًا في الليل. والنوم الكثير في النهار شائع خاصة في الخرف بأجسام ليوي، وخرف مرض باركنسون، والمراحل المتأخرة من مرض ألزهايمر. أسباب أخرى:</p>
+<ul>
+<li><strong>مشاكل جسدية</strong>: ألم، إمساك، التهاب المسالك البولية، الحاجة المتكررة إلى التبوّل، مشاكل في التنفس.</li>
+<li><strong>اضطرابات النوم</strong>: انقطاع النفس أثناء النوم (شخير قوي مع توقف في التنفس)، أو متلازمة تململ الساقين، أو تمثيل الأحلام: الضرب أو الركل أو الصراخ أثناء النوم.</li>
+<li><strong>أدوية</strong>: بعض أدوية الخرف، مثل دونيبيزيل وريفاستيغمين وغالانتامين، قد تُخلّ بالنوم.</li>
+<li><strong>القلق والحزن.</strong></li>
+<li><strong>الغسق والظلال</strong>: في الضوء الخافت قد يسيء الشخص فهم ما يراه، فيشعر بالخوف والارتباك.</li>
+<li><strong>الإرهاق</strong> بعد يوم مزدحم أو مُربك.</li>
+</ul>
+
+<h2>القلق عند حلول الظلام</h2>
+<p>كثير من المصابين بالخرف يصبحون أكثر قلقًا أو خوفًا أو ارتباكًا في آخر النهار وفي المساء. ويسمّى ذلك أحيانًا «متلازمة الغروب». ما الذي يساعد:</p>
+<ul>
+<li>اجعل المواعيد والنزهات والاغتسال في الصباح أو في أول بعد الظهر، حين يكون قريبك في أوج انتباهه.</li>
+<li>أشعل الأضواء قبل أن يحلّ الظلام.</li>
+<li>اجعل المساء هادئًا: تلفاز أقل، وضجيج أقل، وحركة أقل. الموسيقى الهادئة، أو مشاهدة الصور، أو نزهة قصيرة معًا، كثيرًا ما تساعد.</li>
+<li>قدّم وجبة رئيسية في الظهر ووجبة أخف في المساء.</li>
+<li>دوّن ما حدث قبل أن يبدأ القلق مباشرة. هكذا تجد ما يثيره.</li>
+</ul>
+
+<h2>نصائح لليلة أفضل</h2>
+<ol>
+<li><strong>إيقاع ثابت</strong>: الاستيقاظ والأكل والنوم في الوقت نفسه كل يوم.</li>
+<li><strong>ضوء النهار والحركة</strong>: الخروج كل يوم، ويُفضّل في الصباح.</li>
+<li><strong>قيلولة قصيرة</strong>: قيلولة أو اثنتان قصيرتان على الأكثر، ويُفضّل قرب الظهر.</li>
+<li><strong>لا كافيين ولا كحول</strong> بعد الظهر وفي المساء: القهوة، والشاي الأسود، والكولا. والتدخين أيضًا يُبقي الشخص مستيقظًا.</li>
+<li><strong>الذهاب إلى المرحاض قبل النوم</strong>، وعدم الإكثار من الشرب قبل النوم مباشرة. لكن يجب الشرب بما يكفي خلال النهار.</li>
+<li><strong>غرفة نوم آمنة ومألوفة</strong>: درجة حرارة مريحة، وأضواء ليلية في الطريق إلى المرحاض، وساعة تُبيّن هل هو نهار أم ليل.</li>
+</ol>
+
+<h2>إذا كان قريبك مستيقظًا وقلقًا في الليل</h2>
+<ul>
+<li>اقترب منه بهدوء وانظر هل يحتاج شيئًا: المرحاض، أو الشرب، أو ألم، أو يشعر ببرد أو حر.</li>
+<li>قل له بلطف إن الوقت ليل وإن كل شيء على ما يرام. لا تجادله.</li>
+<li>لا تمسكه بالقوة ولا تحبسه. دعه يمشي إذا كان ذلك آمنًا، وامشِ معه إن لزم.</li>
+</ul>
+
+<h2>وماذا عن الحبوب المنوّمة؟</h2>
+<p>الحبوب المنوّمة لا تفيد كثيرًا في الخرف، وتسبّب الآثار الجانبية بسهولة أكبر: دوخة، وارتباكًا أكثر، وخطرًا أكبر للسقوط، حتى في اليوم التالي. لذلك تأتي تعديلات الروتين اليومي دائمًا أولًا. وأحيانًا يصف الطبيب شيئًا لمدة قصيرة إذا لم ينجح غير ذلك. لا تبدأ دواءً ولا توقفه بنفسك أبدًا، واسأل أيضًا عن أفضل وقت في اليوم لتناول الأدوية. وفي الخرف بأجسام ليوي بعض أدوية التهدئة خطيرة: اقرأ دليلنا عن <a href="lewy-body-dementia-medication.html">الأدوية في الخرف بأجسام ليوي</a>.</p>
+
+<h2>اعتنِ بنومك أنت أيضًا</h2>
+<p>لا أحد يصمد طويلًا مع ليالٍ متقطعة. اسأل إن كان أحد آخر يستطيع أن يتولّى ليلة من حين لآخر، أو اسأل عن الرعاية الليلية أو الإقامة القصيرة. واقرأ أيضًا دليلنا عن <a href="carer-looking-after-yourself.html">الاعتناء بنفسك بصفتك مقدّم رعاية</a>.</p>
+''',
+            "doctor": "<p>اذهب إلى طبيب الأسرة إذا استمرت مشاكل النوم <strong>عدة أسابيع</strong> أو جعلت قريبك أكثر مرضًا، أو عند <strong>الشخير القوي مع توقف التنفس</strong>، أو تململ الساقين، أو إذا كان <strong>يضرب أو يركل أو يصرخ</strong> أثناء النوم. إذا صار فجأة أكثر ارتباكًا أو نعاسًا من المعتاد: فكّر في الهذيان واتصل <strong>في اليوم نفسه</strong>.</p>",
+            "app": "<p>في <strong>اليوميات</strong> في Dear Larbi تسجّل الليلة المضطربة بلمسة واحدة. وبعد بضعة أسابيع ترى أنماطًا يمكنك أن تعرضها على الطبيب. وتحت <strong>«ماذا أفعل؟»</strong> تجد الخطوات عند القلق في المساء وعند الضرب أو الصراخ أثناء النوم. وفي شاشة <strong>اليوم</strong> تُبيّن الساعة الكبيرة بوضوح هل هو صباح أم ظهر أم مساء أم ليل.</p>",
+        },
+    },
+    "eating": {
+        "en": {
+            "slug": "dementia-eating-drinking",
+            "title": "Dementia and eating and drinking: too little, forgetting or choking",
+            "short": "Eats or drinks too little",
+            "desc": "Is your loved one with dementia eating or drinking too little, forgetting to eat or choking? Possible causes and practical tips for calm meals and drinking enough.",
+            "seo_title": "Dementia: not eating or drinking enough | Dear Larbi",
+            "seo_desc": "Is your loved one with dementia eating or drinking too little, or choking? Causes and practical tips for calm meals and drinking enough.",
+            "lead": "Eating and drinking often get harder with dementia. Small changes at the table and a little extra attention to drinks prevent many problems.",
+            "quick": [
+                "Always keep a drink in sight and offer it often: people with dementia notice thirst less.",
+                "Serve small portions, one or two foods at a time, on a plain plate that stands out from the food.",
+                "Eat together in a quiet room, without the TV, and take your time.",
+                "Finger foods help when eating with cutlery becomes hard.",
+                "Choking often or losing weight? Talk to the GP.",
+            ],
+            "body": '''
+<h2>Why does someone with dementia eat or drink less?</h2>
+<ul>
+<li><strong>Forgetting</strong>: not knowing it is mealtime, or thinking they have already eaten.</li>
+<li><strong>Not feeling hunger or thirst</strong>, or not noticing when they are full.</li>
+<li><strong>Not recognising food</strong>, or not knowing how to start or how to use cutlery.</li>
+<li><strong>Less taste and smell</strong>: food tastes less good. Often the liking for sweet and salty things grows.</li>
+<li><strong>Pain in the mouth</strong>: badly fitting dentures, a sore tooth or sore gums.</li>
+<li><strong>Tiredness, anxiety, restlessness</strong> or surroundings that are too busy.</li>
+<li><strong>A sudden change</strong> can point to an infection, pain, constipation or a new medicine.</li>
+</ul>
+
+<h2>Tips at the table</h2>
+<ol>
+<li><strong>Calm</strong>: TV and radio off, few things on the table, only the cutlery that is needed.</li>
+<li><strong>Small portions</strong>: several small meals and snacks rather than three big plates.</li>
+<li><strong>One or two foods at a time</strong> on the plate. Too much choice confuses.</li>
+<li><strong>Contrast</strong>: a plain plate without a pattern, in a colour that stands out from the food and the table. Make sure there is good light and say what is on the plate.</li>
+<li><strong>Eat together</strong>. Your loved one often copies what you do.</li>
+<li><strong>Take your time</strong>: don't rush and don't comment on how they eat. Spilling doesn't matter.</li>
+<li><strong>Finger foods</strong>: bites you eat with your hands, such as pieces of fruit or vegetables, sandwiches cut into strips or small pieces of meat.</li>
+<li><strong>Check the temperature</strong>: your loved one may not notice that something is too hot.</li>
+<li><strong>Let them do what they can</strong>: a bowl instead of a plate, a plate with a rim, cutlery with thick handles, a non-slip mat.</li>
+<li><strong>Choose the right moment</strong>: not when your loved one is tired or upset. A small snack beforehand can wake up the appetite.</li>
+</ol>
+
+<h2>Drinking enough</h2>
+<p>People with dementia often don't notice thirst. Drinking too little can lead to constipation, a urine infection and sudden confusion. What helps:</p>
+<ul>
+<li>Aim for roughly <strong>six to eight glasses a day</strong>, unless the doctor says otherwise.</li>
+<li>Always keep a drink in sight and within reach, and offer it regularly.</li>
+<li>Small cups, a cup with two handles or a cup with a lid are easier.</li>
+<li>Soup, fruit, yoghurt and smoothies also provide fluid.</li>
+</ul>
+
+<h2>Choking</h2>
+<p>Does your loved one often cough while eating or drinking, or choke? Have it checked: ask the GP for a referral to a speech and language therapist. They will see which food and position are safe, for example softer food or thickened drinks. Don't switch to pureed food yourself without advice. Until then:</p>
+<ul>
+<li>Have them sit upright while eating, with the head slightly forward.</li>
+<li>Cut food into small pieces and avoid hard things that are difficult to chew.</li>
+<li>After the meal, check that no food is left in the mouth.</li>
+</ul>
+
+<h2>In the last stage</h2>
+<p>In the last stage of dementia people naturally eat and drink less. A feeding tube or a drip then usually doesn't help and can cause distress. What matters then is comfort and enjoying small bites and sips. Talk about this with the doctor in good time.</p>
+''',
+            "doctor": "<p>Talk to the GP if your loved one is <strong>losing weight</strong>, <strong>often chokes</strong> or coughs when eating, has pain in the mouth, or if a new medicine changes their appetite. The GP can refer to a dietitian, speech and language therapist or dentist. Call <strong>the same day</strong> if your loved one suddenly drinks much less and is also confused, drowsy or feverish.</p>",
+            "app": "<p>In the Dear Larbi <strong>Diary</strong> you count the glasses drunk each day with one tap, and note when your loved one ate or drank little. So you quickly see if it is going down. Under <strong>\"What now?\"</strong> you find steps for choking and for eating too much or only sweet things.</p>",
+        },
+        "ar": {
+            "slug": "dementia-eating-drinking",
+            "title": "الخرف والأكل والشرب: قليل جدًا، أو نسيان، أو اختناق بالطعام",
+            "short": "يأكل أو يشرب قليلًا جدًا",
+            "desc": "هل يأكل قريبك المصاب بالخرف أو يشرب قليلًا جدًا، أو ينسى الأكل، أو يختنق بالطعام؟ الأسباب المحتملة ونصائح عملية لوجبات هادئة وشرب كافٍ.",
+            "seo_title": "الخرف: قلة الأكل والشرب | Dear Larbi",
+            "seo_desc": "هل يأكل قريبك المصاب بالخرف أو يشرب قليلًا جدًا، أو يختنق بالطعام؟ الأسباب ونصائح عملية لوجبات هادئة وشرب كافٍ.",
+            "lead": "يصبح الأكل والشرب في الغالب أصعب مع الخرف. تعديلات صغيرة على المائدة واهتمام إضافي بالشرب يمنعان مشاكل كثيرة.",
+            "quick": [
+                "ضع المشروب دائمًا أمام عينيه وقدّمه كثيرًا: المصابون بالخرف يشعرون بالعطش أقل.",
+                "قدّم حصصًا صغيرة، صنفًا أو صنفين في كل مرة، في طبق سادة يبرز فيه الطعام.",
+                "كُلا معًا في مكان هادئ، بلا تلفاز، وخذا وقتكما.",
+                "الطعام الذي يؤكل باليد يساعد حين يصبح استعمال أدوات الأكل صعبًا.",
+                "هل يختنق بالطعام كثيرًا أو ينقص وزنه؟ تحدّث مع طبيب الأسرة.",
+            ],
+            "body": '''
+<h2>لماذا يأكل المصاب بالخرف أو يشرب أقل؟</h2>
+<ul>
+<li><strong>النسيان</strong>: لا يعرف أن وقت الأكل قد حان، أو يظن أنه أكل.</li>
+<li><strong>لا يشعر بالجوع أو العطش</strong>، أو لا ينتبه حين يشبع.</li>
+<li><strong>لا يتعرّف على الطعام</strong>، أو لا يعرف كيف يبدأ أو كيف يستعمل أدوات الأكل.</li>
+<li><strong>ضعف الذوق والشم</strong>: يصبح طعم الأكل أقل لذّة. وكثيرًا ما تزداد الرغبة في الحلو والمالح.</li>
+<li><strong>ألم في الفم</strong>: طقم أسنان غير مناسب، أو سن أو لثة تؤلم.</li>
+<li><strong>التعب، أو القلق، أو التوتر</strong>، أو مكان مزدحم أكثر من اللازم.</li>
+<li><strong>التغيّر المفاجئ</strong> قد يدل على عدوى، أو ألم، أو إمساك، أو دواء جديد.</li>
+</ul>
+
+<h2>نصائح على المائدة</h2>
+<ol>
+<li><strong>الهدوء</strong>: أطفئ التلفاز والراديو، وقلّل الأشياء على المائدة، وضع فقط أدوات الأكل اللازمة.</li>
+<li><strong>حصص صغيرة</strong>: عدة وجبات صغيرة ولقيمات بينها أفضل من ثلاثة أطباق كبيرة.</li>
+<li><strong>صنف أو صنفان في كل مرة</strong> في الطبق. كثرة الخيارات تُربك.</li>
+<li><strong>التباين</strong>: طبق سادة بلا نقوش، بلون يبرز فيه الطعام عن الطبق وعن المائدة. احرص على إضاءة جيدة وقل ما في الطبق.</li>
+<li><strong>كُلا معًا</strong>. كثيرًا ما يقلّد قريبك ما تفعله.</li>
+<li><strong>خذ وقتك</strong>: لا تستعجله ولا تعلّق على طريقة أكله. لا بأس إن انسكب شيء.</li>
+<li><strong>طعام يؤكل باليد</strong>: لقيمات سهلة الإمساك، مثل قطع الفاكهة أو الخضار، أو شرائح الخبز، أو قطع صغيرة من اللحم.</li>
+<li><strong>تحقّق من الحرارة</strong>: قد لا يشعر قريبك بأن الطعام ساخن جدًا.</li>
+<li><strong>دعه يفعل ما يستطيع</strong>: وعاء بدل الطبق، أو طبق بحافة، أو أدوات أكل بمقابض سميكة، أو مفرش مانع للانزلاق.</li>
+<li><strong>اختر الوقت المناسب</strong>: ليس حين يكون متعبًا أو منزعجًا. لقمة صغيرة قبل الوجبة قد تفتح الشهية.</li>
+</ol>
+
+<h2>الشرب بما يكفي</h2>
+<p>كثيرًا ما لا ينتبه المصابون بالخرف إلى العطش. وقلة الشرب قد تؤدي إلى الإمساك، والتهاب المسالك البولية، والارتباك المفاجئ. ما الذي يساعد:</p>
+<ul>
+<li>اجعل الهدف <strong>ستة إلى ثمانية أكواب في اليوم</strong> تقريبًا، ما لم يقل الطبيب غير ذلك.</li>
+<li>ضع المشروب دائمًا أمام عينيه وفي متناول يده، وقدّمه بانتظام.</li>
+<li>الأكواب الصغيرة، أو الكوب بمقبضين، أو الكوب بغطاء، أسهل.</li>
+<li>الحساء والفاكهة واللبن الزبادي والعصائر الممزوجة تمنح السوائل أيضًا.</li>
+</ul>
+
+<h2>الاختناق بالطعام</h2>
+<p>هل يسعل قريبك كثيرًا أثناء الأكل أو الشرب، أو يختنق بالطعام؟ اطلب فحص ذلك: اطلب من طبيب الأسرة تحويله إلى أخصائي النطق والبلع. سيرى أي طعام وأي جلسة آمنان، مثل طعام أطرى أو مشروبات مُكثّفة. لا تنتقل بنفسك إلى الطعام المهروس دون استشارة. وحتى ذلك الحين:</p>
+<ul>
+<li>اجعله يجلس مستقيمًا أثناء الأكل، والرأس منحنٍ قليلًا إلى الأمام.</li>
+<li>قطّع الطعام قطعًا صغيرة وتجنّب الأشياء الصلبة الصعبة المضغ.</li>
+<li>بعد الوجبة، تأكد من عدم بقاء طعام في الفم.</li>
+</ul>
+
+<h2>في المرحلة الأخيرة</h2>
+<p>في المرحلة الأخيرة من الخرف يأكل الناس ويشربون أقل بشكل طبيعي. والتغذية بالأنبوب أو بالمحلول الوريدي لا تفيد عادة حينها، وقد تسبّب الانزعاج. المهم حينها هو الراحة والاستمتاع بلقيمات ورشفات صغيرة. تحدّث عن ذلك مع الطبيب في وقت مبكر.</p>
+''',
+            "doctor": "<p>تحدّث مع طبيب الأسرة إذا كان قريبك <strong>يفقد وزنه</strong>، أو <strong>يختنق كثيرًا</strong> أو يسعل أثناء الأكل، أو يتألم في فمه، أو إذا غيّر دواء جديد شهيته. يمكن للطبيب أن يحوّله إلى أخصائي تغذية أو أخصائي النطق والبلع أو طبيب أسنان. اتصل <strong>في اليوم نفسه</strong> إذا صار قريبك فجأة يشرب أقل بكثير وكان مرتبكًا أو ناعسًا أو محمومًا.</p>",
+            "app": "<p>في <strong>اليوميات</strong> في Dear Larbi تعدّ الأكواب التي شربها كل يوم بلمسة واحدة، وتسجّل حين يأكل قريبك أو يشرب قليلًا. هكذا ترى بسرعة إن كان ذلك يقلّ. وتحت <strong>«ماذا أفعل؟»</strong> تجد الخطوات عند الاختناق بالطعام وعند الإفراط في الأكل أو أكل الحلو فقط.</p>",
+        },
+    },
+    "walking": {
+        "en": {
+            "slug": "dementia-wandering-going-missing",
+            "title": "Wandering in dementia: staying safe and what to do if someone goes missing",
+            "short": "Wanders or walks off",
+            "desc": "Does your loved one with dementia wander or walk off? Why it happens, how to make it safer without locking them in, and what to do straight away if they go missing.",
+            "seo_title": "Dementia wandering and going missing | Dear Larbi",
+            "seo_desc": "Does your loved one with dementia wander or walk off? Why it happens, how to make it safer without locking them in, and what to do if they go missing.",
+            "lead": "Walking about is not a problem in itself: it is exercise, and there is often a reason for it. But getting lost is dangerous. Prepare now, so you can act fast.",
+            "quick": [
+                "Look for the reason: pain, the toilet, hunger, thirst, boredom, restlessness, or looking for someone or something.",
+                "Plan exercise and meaningful activities during the day, especially at the time it usually happens.",
+                "Never lock your loved one in alone. Use night lights, a door alarm or a bell on the door instead.",
+                "Keep a recent photo ready and a list of places they might go.",
+                "Missing? Search in and around the house at once. Not found within 15 minutes: call the emergency number and say the person has dementia.",
+            ],
+            "body": '''
+<h2>Why does someone with dementia walk about or walk off?</h2>
+<p>The word "wandering" suggests walking without a purpose, but there is often a reason, even if it isn't obvious. For example:</p>
+<ul>
+<li><strong>A need</strong>: pain, needing the toilet, hunger, thirst, being too warm or too cold.</li>
+<li><strong>Restlessness, anxiety or boredom</strong>, or too little exercise.</li>
+<li><strong>Looking for something or someone</strong>, or believing they have to go to work or look after someone.</li>
+<li><strong>Wanting to "go home"</strong>, even when they are at home. Often it is the safe feeling of the past they are looking for.</li>
+<li><strong>Mixing up day and night</strong>: getting up at night and thinking it is morning.</li>
+<li><strong>New or busy surroundings</strong>: after a move or in a crowd, people get lost more easily.</li>
+</ul>
+<p>Anyone with dementia can get lost, at any stage. Warning signs: coming back later than usual from a walk or drive, no longer finding the way to familiar places, pacing, or getting nervous in crowded places.</p>
+
+<h2>Making it safer without locking them in</h2>
+<ol>
+<li><strong>Exercise and activity during the day</strong>: walk together, help in the house or garden. Plan something for the time the restlessness usually comes, for example early evening.</li>
+<li><strong>Basic needs</strong>: make sure of food, drinks and toilet visits. Drink a little less just before bedtime.</li>
+<li><strong>Go along with the feeling</strong>: does your loved one want to "go home" or go to work? Talk about it, reassure them and offer something else. Contradicting often makes it worse.</li>
+<li><strong>Out of sight</strong>: coat, handbag, hat and keys that remind them of going out.</li>
+<li><strong>At home</strong>: night lights, a door alarm or a bell on the door, an extra lock placed high or low on the front door. <strong>Never lock your loved one in alone</strong>: that is dangerous in a fire or a fall.</li>
+<li><strong>No longer driving?</strong> Put the car keys away.</li>
+<li><strong>Tell neighbours and trusted shopkeepers</strong> and give them your phone number, so they can call you. Ideally ask your loved one's permission first.</li>
+<li><strong>A GPS tracker or a phone that shares its location</strong> can help. Talk it through together: freedom and safety both matter.</li>
+</ol>
+
+<h2>Have these ready</h2>
+<ul>
+<li>A <strong>recent, clear photo</strong>.</li>
+<li>A <strong>list of places</strong> your loved one might go: a former home or workplace, family, their church or mosque, a favourite shop or café.</li>
+<li>The <strong>dangerous spots</strong> nearby: water, busy roads, bus stops, woods.</li>
+<li><strong>Their name and your phone number</strong> on them: in their coat, their bag or on a bracelet.</li>
+</ul>
+
+<h2>Your loved one is missing: what now?</h2>
+<ol>
+<li><strong>Start searching at once</strong>: house, garden, garage and car, then just around the house. Most people are found close to home.</li>
+<li><strong>Check the places on your list</strong> and where your loved one has gone before.</li>
+<li><strong>Not found within 15 minutes? Call <a href="#help-t">the emergency number</a></strong> or the police. Say the person has dementia. Give the photo and a description of their clothes.</li>
+<li><strong>Have someone stay at home</strong> in case your loved one comes back, and keep your phone with you.</li>
+<li><strong>When you find them</strong>: stay calm and kind, and don't blame them. Your loved one is often scared and tired. Give them a drink and check for injuries.</li>
+</ol>
+''',
+            "doctor": "<p>Talk to the GP if the walking about <strong>starts suddenly or gets worse</strong>: pain, an infection, a new medicine or poor sleep may be behind it. Also discuss walking about at night, falls or severe restlessness. Suddenly much more confused than usual: call <strong>the same day</strong>.</p>",
+            "app": "<p>In Dear Larbi, <strong>\"What now?\" → \"Has wandered off or is missing\"</strong> shows step by step what to do straight away. The <strong>medical alert card</strong> brings together name, diagnosis, address, medicines, doctor and your phone number with a QR code, so you can quickly show them to the police or emergency services. And the <strong>Diary</strong> shows at which times the restlessness usually comes.</p>",
+        },
+        "ar": {
+            "slug": "dementia-wandering-going-missing",
+            "title": "التجوّل في الخرف: البقاء في أمان وماذا تفعل إذا ضاع الشخص",
+            "short": "يتجوّل أو يخرج ويضيع",
+            "desc": "هل يتجوّل قريبك المصاب بالخرف أو يخرج من البيت؟ لماذا يحدث ذلك، وكيف تجعل الأمر أكثر أمانًا دون أن تحبسه، وماذا تفعل فورًا إذا ضاع.",
+            "seo_title": "التجوّل في الخرف وضياع الشخص | Dear Larbi",
+            "seo_desc": "هل يتجوّل قريبك المصاب بالخرف أو يخرج من البيت؟ لماذا يحدث ذلك، وكيف تجعل الأمر أكثر أمانًا دون أن تحبسه، وماذا تفعل إذا ضاع.",
+            "lead": "المشي في حد ذاته ليس مشكلة: إنه حركة، وكثيرًا ما يكون له سبب. لكن الضياع خطير. استعدّ من الآن، لتتصرّف بسرعة.",
+            "quick": [
+                "ابحث عن السبب: ألم، أو المرحاض، أو جوع، أو عطش، أو ملل، أو قلق، أو البحث عن شخص أو شيء.",
+                "خطّط للحركة وأنشطة ذات معنى خلال النهار، خاصة في الوقت الذي يحدث فيه ذلك عادة.",
+                "لا تحبس قريبك وحده أبدًا. استعمل بدل ذلك أضواء ليلية، أو جرس إنذار على الباب، أو جرسًا معلّقًا عليه.",
+                "جهّز صورة حديثة وقائمة بالأماكن التي قد يذهب إليها.",
+                "ضاع؟ ابحث فورًا داخل البيت وحوله. إذا لم تجده خلال 15 دقيقة: اتصل برقم الطوارئ وقل إنه مصاب بالخرف.",
+            ],
+            "body": '''
+<h2>لماذا يتجوّل المصاب بالخرف أو يخرج من البيت؟</h2>
+<p>كلمة «التجوّل» توحي بالمشي بلا هدف، لكن كثيرًا ما يكون هناك سبب، حتى لو لم يكن واضحًا. مثلًا:</p>
+<ul>
+<li><strong>حاجة ما</strong>: ألم، أو الحاجة إلى المرحاض، أو جوع، أو عطش، أو الشعور بحر أو برد.</li>
+<li><strong>القلق أو الخوف أو الملل</strong>، أو قلة الحركة.</li>
+<li><strong>البحث عن شيء أو شخص</strong>، أو الاعتقاد أن عليه الذهاب إلى العمل أو رعاية أحد.</li>
+<li><strong>الرغبة في «العودة إلى البيت»</strong>، حتى وهو في بيته. وكثيرًا ما يبحث عن الشعور بالأمان الذي عرفه في الماضي.</li>
+<li><strong>الخلط بين النهار والليل</strong>: يقوم في الليل ظانًا أنه الصباح.</li>
+<li><strong>مكان جديد أو مزدحم</strong>: بعد الانتقال إلى بيت جديد أو وسط الزحام، يضيع الشخص بسهولة أكبر.</li>
+</ul>
+<p>كل مصاب بالخرف قد يضيع، في أي مرحلة. علامات التنبيه: العودة من نزهة أو مشوار بالسيارة متأخرًا عن المعتاد، أو عدم إيجاد الطريق إلى أماكن مألوفة، أو الذهاب والإياب دون توقف، أو التوتر في الأماكن المزدحمة.</p>
+
+<h2>جعل الأمر أكثر أمانًا دون حبس</h2>
+<ol>
+<li><strong>الحركة والانشغال خلال النهار</strong>: امشيا معًا، أو دعه يساعد في البيت أو الحديقة. خطّط لنشاط في الوقت الذي يأتي فيه القلق عادة، مثل أول المساء.</li>
+<li><strong>الحاجات الأساسية</strong>: تأكد من الأكل والشرب والذهاب إلى المرحاض. وليشرب أقل قليلًا قبل النوم مباشرة.</li>
+<li><strong>جارِ الشعور</strong>: هل يريد قريبك «العودة إلى البيت» أو الذهاب إلى العمل؟ تحدّث معه عن ذلك، وطمئنه، واقترح شيئًا آخر. المعارضة كثيرًا ما تزيد الأمر سوءًا.</li>
+<li><strong>بعيدًا عن النظر</strong>: المعطف وحقيبة اليد والقبعة والمفاتيح التي تذكّره بالخروج.</li>
+<li><strong>في البيت</strong>: أضواء ليلية، أو جرس إنذار على الباب، أو جرس معلّق عليه، أو قفل إضافي في أعلى باب المدخل أو أسفله. <strong>لا تحبس قريبك وحده أبدًا</strong>: فهذا خطير عند حريق أو سقوط.</li>
+<li><strong>لم يعد يقود السيارة؟</strong> ضع مفاتيح السيارة بعيدًا.</li>
+<li><strong>أخبر الجيران وأصحاب المحلات الذين تثق بهم</strong> وأعطهم رقم هاتفك، ليتصلوا بك. ويُفضّل أن تستأذن قريبك أولًا.</li>
+<li><strong>جهاز تتبّع GPS أو هاتف يشارك موقعه</strong> قد يساعد. ناقشا الأمر معًا: الحرية والأمان كلاهما مهم.</li>
+</ol>
+
+<h2>جهّز مسبقًا</h2>
+<ul>
+<li><strong>صورة حديثة وواضحة</strong>.</li>
+<li><strong>قائمة بالأماكن</strong> التي قد يذهب إليها قريبك: بيت أو مكان عمل سابق، الأقارب، الكنيسة أو المسجد، محل أو مقهى يحبه.</li>
+<li><strong>الأماكن الخطرة</strong> في الحي: الماء، والطرق المزدحمة، ومحطات الحافلات، والغابات.</li>
+<li><strong>اسمه ورقم هاتفك</strong> معه: في معطفه أو حقيبته أو على سوار.</li>
+</ul>
+
+<h2>قريبك ضاع: ماذا تفعل؟</h2>
+<ol>
+<li><strong>ابدأ البحث فورًا</strong>: البيت والحديقة والمرآب والسيارة، ثم حول البيت مباشرة. معظم الناس يُعثر عليهم قريبًا من البيت.</li>
+<li><strong>تفقّد الأماكن التي في قائمتك</strong> والأماكن التي ذهب إليها قريبك من قبل.</li>
+<li><strong>لم تجده خلال 15 دقيقة؟ اتصل ب<a href="#help-t">رقم الطوارئ</a></strong> أو بالشرطة. قل إنه مصاب بالخرف. أعطهم الصورة ووصفًا لملابسه.</li>
+<li><strong>ليبقَ أحد في البيت</strong> في حال عاد قريبك، واحتفظ بهاتفك معك.</li>
+<li><strong>حين تجده</strong>: ابقَ هادئًا ولطيفًا ولا تلُمه. كثيرًا ما يكون خائفًا ومتعبًا. أعطه شيئًا يشربه وتأكد من عدم وجود إصابات.</li>
+</ol>
+''',
+            "doctor": "<p>تحدّث مع طبيب الأسرة إذا <strong>بدأ التجوّل فجأة أو ازداد</strong>: قد يكون وراءه ألم، أو عدوى، أو دواء جديد، أو قلة النوم. وتحدّث معه أيضًا عن المشي في الليل، أو السقوط، أو القلق الشديد. إذا صار فجأة أكثر ارتباكًا من المعتاد: اتصل <strong>في اليوم نفسه</strong>.</p>",
+            "app": "<p>في Dear Larbi يبيّن لك قسم <strong>«ماذا أفعل؟» ← «خرج وضاع أو مفقود»</strong> خطوة بخطوة ما تفعله فورًا. وتجمع <strong>بطاقة التنبيه الطبية</strong> الاسم والتشخيص والعنوان والأدوية والطبيب ورقم هاتفك مع رمز QR، لتعرضها بسرعة على الشرطة أو فرق الإسعاف. وتُظهر <strong>اليوميات</strong> في أي أوقات يأتي القلق عادة.</p>",
+        },
+    },
+})
