@@ -5,10 +5,6 @@ Rule for this project: every guide exists in all four site languages (EN, NL, FR
 Each language block may carry "seo_title" / "seo_desc" (~60 / ~155 characters) for search snippets.
 """
 
-HELP_EN_AR = {
-    "en": "<p>Need someone to talk to? In Belgium you can call the free <strong>Dementia Line of Alzheimer Liga Vlaanderen: <a href=\"tel:080088100\">0800&nbsp;88&nbsp;100</a></strong> (Dutch) or the <strong>Ligue Alzheimer: <a href=\"tel:080015225\">0800&nbsp;15&nbsp;225</a></strong> (French). In the Dear Larbi app you will find helplines for more than 80 countries. In an emergency: <a href=\"tel:112\">112</a>.</p>",
-    "ar": "<p>هل تحتاج إلى من يستمع إليك؟ في بلجيكا يمكنك الاتصال مجانًا بـ<strong>خط الخرف التابع لـ Alzheimer Liga Vlaanderen: <a href=\"tel:080088100\"><bdi>0800&nbsp;88&nbsp;100</bdi></a></strong> (بالهولندية) أو بـ<strong>Ligue Alzheimer: <a href=\"tel:080015225\"><bdi>0800&nbsp;15&nbsp;225</bdi></a></strong> (بالفرنسية). وفي تطبيق Dear Larbi تجد خطوط المساعدة لأكثر من 80 بلدًا. في حالة الطوارئ: <a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
-}
 
 EN_AR = {
     # ------------------------------------------------------------------ 1
@@ -98,7 +94,7 @@ EN_AR = {
 <p>صف للطبيب ما تراه: متى يحدث، وكم مرة، وهل يسبب الخوف. يستطيع الطبيب أن يتحقق مما إذا كان دواء ما يزيد الهلوسة سوءًا. فأدوية اضطرابات الحركة (مثل ليفودوبا) قد تفعل ذلك أحيانًا. كما أن بعض أدوية الخرف (مثبطات الكولينستراز مثل دونيبيزيل أو ريفاستيغمين) تساعد بعض المرضى على تخفيف الهلوسة أيضًا.</p>
 <p><strong>مهم:</strong> الأدوية المضادة للذهان قد تسبب آثارًا جانبية شديدة جدًا في الخرف بأجسام ليوي. اقرأ <a href=\"lewy-body-dementia-medication.html\">مقالنا عن الأدوية في الخرف بأجسام ليوي</a>.</p>
 """,
-            "doctor": "<p>اتصل بطبيب الأسرة <strong>في اليوم نفسه</strong> إذا بدأت الهلوسة <strong>فجأة</strong> أو ازدادت سوءًا فجأة، خاصة مع زيادة الارتباك أو النعاس أو الحمى أو قلة الشرب. فقد يكون ذلك علامة على <strong>الهذيان</strong> (ارتباك مفاجئ سببه مثلًا عدوى أو جفاف أو إمساك أو ألم أو دواء). وهذا أمر عاجل. عند الخطر: اتصل بـ<a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
+            "doctor": "<p>اتصل بطبيب الأسرة <strong>في اليوم نفسه</strong> إذا بدأت الهلوسة <strong>فجأة</strong> أو ازدادت سوءًا فجأة، خاصة مع زيادة الارتباك أو النعاس أو الحمى أو قلة الشرب. فقد يكون ذلك علامة على <strong>الهذيان</strong> (ارتباك مفاجئ سببه مثلًا عدوى أو جفاف أو إمساك أو ألم أو دواء). وهذا أمر عاجل. عند الخطر: اتصل بـ<a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>.</p>",
             "app": "<p>في Dear Larbi يرشدك قسم <strong>«ماذا أفعل؟»</strong> خطوة بخطوة إلى ما تفعله عند الهلوسة. وفي <strong>اليوميات</strong> تسجّل ببضع لمسات متى يحدث ذلك، فتعطي الطبيب صورة واضحة. أما <strong>بطاقة التنبيه الطبية</strong> فتحذّر مقدّمي الرعاية من مضادات الذهان الخطرة في الخرف بأجسام ليوي.</p>",
         },
     },
@@ -187,7 +183,7 @@ EN_AR = {
 </ul>
 
 <h2>ما الذي تراقبه بعد دواء جديد؟</h2>
-<p>اتصل بالطبيب فورًا، أو بـ<a href=\"tel:112\"><bdi>112</bdi></a> عند الخطر، إذا أصبح قريبك فجأة بعد دواء جديد:</p>
+<p>اتصل بالطبيب فورًا، أو بـ<a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a> عند الخطر، إذا أصبح قريبك فجأة بعد دواء جديد:</p>
 <ul>
 <li>أكثر تيبّسًا بكثير، أو صار يمشي أسوأ بكثير، أو يسقط أكثر؛</li>
 <li>أكثر نعاسًا بكثير، أو على العكس أكثر ارتباكًا بكثير؛</li>
@@ -203,7 +199,7 @@ EN_AR = {
 </ul>
 <p>واطلب من الصيدلي أيضًا أن يراجع كل الأدوية معًا، بما فيها أدوية النوم أو الحساسية التي تُباع دون وصفة.</p>
 """,
-            "doctor": "<p>هل لاحظت بعد دواء جديد <strong>تيبّسًا أو نعاسًا أو ارتباكًا مفاجئًا، أو صعوبة في البلع، أو حمى</strong>؟ اتصل بالطبيب <strong>فورًا</strong>. عند الخطر: <a href=\"tel:112\"><bdi>112</bdi></a>. وخذ معك قائمة الأدوية.</p>",
+            "doctor": "<p>هل لاحظت بعد دواء جديد <strong>تيبّسًا أو نعاسًا أو ارتباكًا مفاجئًا، أو صعوبة في البلع، أو حمى</strong>؟ اتصل بالطبيب <strong>فورًا</strong>. عند الخطر: <a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>. وخذ معك قائمة الأدوية.</p>",
             "app": "<p>اختر «الخرف بأجسام ليوي» في Dear Larbi، فتعرض <strong>بطاقة التنبيه الطبية</strong> تلقائيًا تحذيرًا واضحًا من مضادات الذهان، مع التشخيص والأدوية وأرقام الاتصال ورمز QR. وفي قسم <strong>الأدوية</strong> تحتفظ العائلة كلها بالقائمة نفسها، فتستطيع أن تعرضها على كل طبيب.</p>",
         },
     },
@@ -314,7 +310,7 @@ EN_AR = {
 <p>لا يفكّر الطبيب في الأدوية المهدّئة إلا بعد فحص أسباب مثل الألم والعدوى والمحيط. ومضادات الذهان في الخرف مخصّصة للحالات الاستثنائية فقط، وخطرها أكبر في الخرف بأجسام ليوي وخرف باركنسون. اقرأ <a href=\"lewy-body-dementia-medication.html\">مقالنا عن الأدوية في الخرف بأجسام ليوي</a>.</p>
 <p>ولا تنسَ نفسك. فالهياج والعدوانية صعبان على من يعيشهما. ليس الأمر موجّهًا ضدك شخصيًا، وطلب المساعدة قوة لا ضعف.</p>
 """,
-            "doctor": "<p>اتصل بطبيب الأسرة <strong>في اليوم نفسه</strong> عند تغيّر <strong>مفاجئ</strong> في السلوك أو ارتباك، خاصة مع حمى أو ألم أو قلة الشرب أو عدم التبوّل أو النعاس. إذا كان قريبك أو كنت أنت في خطر: <a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
+            "doctor": "<p>اتصل بطبيب الأسرة <strong>في اليوم نفسه</strong> عند تغيّر <strong>مفاجئ</strong> في السلوك أو ارتباك، خاصة مع حمى أو ألم أو قلة الشرب أو عدم التبوّل أو النعاس. إذا كان قريبك أو كنت أنت في خطر: <a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>.</p>",
             "app": "<p>في Dear Larbi يتحقق قسم <strong>«ماذا أفعل؟»</strong> أولًا مما إذا كان الهياج قد يكون سببه ألم أو عدوى أو أدوية. وتُظهر <strong>اليوميات</strong> الأنماط على مدى أيام وأسابيع. وفي شاشة <strong>اليوم</strong> يستطيع قريبك أن يلمس بنفسه «أشعر بالقلق» ليفتح شاشة تهدئة تتنفس معه.</p>",
         },
     },
@@ -524,7 +520,7 @@ EN_AR = {
 <li><strong>التدهور المفاجئ</strong> ليس دائمًا «المرض»: قد يكون أيضًا <a href=\"dementia-delirium-sudden-confusion.html\">هذيانًا</a>.</li>
 </ul>
 """,
-            "doctor": "<p>اتصل بطبيب الأسرة إذا ساءت الأعراض <strong>فجأة</strong> بشكل كبير، أو بعد سقوط مع إصابة في الرأس، أو عند حمى مرتفعة، أو إذا صار قريبك يشرب أو يأكل أقل بكثير. عند فقدان الوعي أو ضيق التنفس الشديد أو السقوط الخطير: <a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
+            "doctor": "<p>اتصل بطبيب الأسرة إذا ساءت الأعراض <strong>فجأة</strong> بشكل كبير، أو بعد سقوط مع إصابة في الرأس، أو عند حمى مرتفعة، أو إذا صار قريبك يشرب أو يأكل أقل بكثير. عند فقدان الوعي أو ضيق التنفس الشديد أو السقوط الخطير: <a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>.</p>",
             "app": "<p>اختر «الخرف بأجسام ليوي» في Dear Larbi فيتكيّف كل شيء: النصائح، والتحذيرات، واليوميات (مع التقلّبات والهلوسة)، و<strong>بطاقة التنبيه الطبية</strong> مع تحذير من مضادات الذهان. وهكذا تكون لدى العائلة كلها المعلومات نفسها.</p>",
         },
     },
@@ -653,7 +649,7 @@ EN_AR = {
 <li>عند دخول المستشفى: خذ معك أشياء مألوفة، وكن حاضرًا قدر الإمكان، وأخبر الطاقم كيف يكون قريبك «في العادة».</li>
 </ul>
 """,
-            "doctor": "<p>الاشتباه في الهذيان يعني: طبيبًا <strong>في اليوم نفسه</strong>. هل يبدو قريبك <strong>مريضًا جدًا أو تدهورت حالته فجأة</strong> (حمى مرتفعة، ضيق في التنفس، لا يمكن إيقاظه)؟ اتصل بـ<a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
+            "doctor": "<p>الاشتباه في الهذيان يعني: طبيبًا <strong>في اليوم نفسه</strong>. هل يبدو قريبك <strong>مريضًا جدًا أو تدهورت حالته فجأة</strong> (حمى مرتفعة، ضيق في التنفس، لا يمكن إيقاظه)؟ اتصل بـ<a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>.</p>",
             "app": "<p>تُظهر <strong>اليوميات</strong> في Dear Larbi كيف يكون قريبك «في العادة»، فتلاحظ التغيّر المفاجئ أسرع وتعطي الطبيب معلومات واضحة. وتحت <strong>«ماذا أفعل؟»</strong> تجد الخطوات الخاصة بحالة «أكثر نعاسًا أو ارتباكًا بكثير من الأمس فجأة».</p>",
         },
     },
@@ -726,9 +722,9 @@ EN_AR = {
             "body": """
 <h2>1. من يستمع إليك، والمعلومات</h2>
 <ul>
-<li><strong>خط الخرف Dementielijn التابع لـ Alzheimer Liga Vlaanderen</strong> (بالهولندية): <a href=\"tel:080088100\"><bdi>0800&nbsp;88&nbsp;100</bdi></a> (مجاني). فريق من الخبراء وأشخاص عاشوا التجربة يستمع إلى أسئلتك وقصتك.</li>
-<li><strong>Ligue Alzheimer</strong> (بالفرنسية، في والونيا وبروكسل): <a href=\"tel:080015225\"><bdi>0800&nbsp;15&nbsp;225</bdi></a> (مجاني). معلومات واستماع وتوجيه إلى الأنشطة القريبة منك.</li>
-<li>عندما تحتاج ببساطة إلى من تتحدث إليه، ليلًا ونهارًا: <strong>Tele-Onthaal</strong> <a href=\"tel:106\"><bdi>106</bdi></a> (بالهولندية) أو <strong>Télé-Accueil</strong> <a href=\"tel:107\"><bdi>107</bdi></a> (بالفرنسية).</li>
+<li><strong>خط الخرف Dementielijn التابع لـ Alzheimer Liga Vlaanderen</strong> (بالهولندية): <a href=\"tel:080088100\"><bdi dir=\"ltr\">0800&nbsp;88&nbsp;100</bdi></a> (مجاني). فريق من الخبراء وأشخاص عاشوا التجربة يستمع إلى أسئلتك وقصتك.</li>
+<li><strong>Ligue Alzheimer</strong> (بالفرنسية، في والونيا وبروكسل): <a href=\"tel:080015225\"><bdi dir=\"ltr\">0800&nbsp;15&nbsp;225</bdi></a> (مجاني). معلومات واستماع وتوجيه إلى الأنشطة القريبة منك.</li>
+<li>عندما تحتاج ببساطة إلى من تتحدث إليه، ليلًا ونهارًا: <strong>Tele-Onthaal</strong> <a href=\"tel:106\"><bdi dir=\"ltr\">106</bdi></a> (بالهولندية) أو <strong>Télé-Accueil</strong> <a href=\"tel:107\"><bdi dir=\"ltr\">107</bdi></a> (بالفرنسية).</li>
 </ul>
 
 <h2>2. لقاء عائلات أخرى</h2>
@@ -754,7 +750,7 @@ EN_AR = {
 </ul>
 <p>قبول المساعدة ليس فشلًا. إنه ما يجعلك قادرًا على الصمود مدة أطول. اقرأ أيضًا <a href=\"carer-looking-after-yourself.html\">الاعتناء بنفسك كمقدّم رعاية</a>.</p>
 """,
-            "doctor": "<p>للأسئلة الطبية، <strong>طبيب الأسرة</strong> هو خطوتك الأولى. خارج أوقات العمل: <strong>مركز الحراسة الطبية</strong> عبر <a href=\"tel:1733\"><bdi>1733</bdi></a>. عند خطر على الحياة: <a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
+            "doctor": "<p>للأسئلة الطبية، <strong>طبيب الأسرة</strong> هو خطوتك الأولى. خارج أوقات العمل: <strong>مركز الحراسة الطبية</strong> عبر <a href=\"tel:1733\"><bdi dir=\"ltr\">1733</bdi></a>. عند خطر على الحياة: <a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>.</p>",
             "app": "<p>في Dear Larbi تجد خطوط المساعدة المهمة لبلدك دائمًا تحت <strong>المساعدة</strong>. وفي قسم <strong>العائلة</strong> تجمع أرقام طبيب الأسرة والتمريض المنزلي والرعاية النهارية حتى تكون عند الجميع. وبخاصية «اطلب المساعدة» ترسل إلى العائلة طلبًا محددًا.</p>",
         },
     },
@@ -803,7 +799,7 @@ EN_AR = {
 <h2>Grieving while the other person is still here</h2>
 <p>Dementia changes a person step by step. Many carers grieve long before the goodbye: for conversations that are no longer possible, for the father or mother you knew. That feeling is normal and has its place. After the death, support remains important too, and the dementia helplines are still there for you then.</p>
 """,
-            "doctor": "<p>See your <strong>own GP</strong> if you are sleeping badly, feeling low, or keep ignoring physical complaints. Are you having thoughts of harming yourself? In Belgium call the <strong>Zelfmoordlijn</strong> on <a href=\"tel:1813\">1813</a> (Dutch) or the <strong>Centre de Prévention du Suicide</strong> on <a href=\"tel:080032123\">0800&nbsp;32&nbsp;123</a> (French) or, in immediate danger, <a href=\"tel:112\">112</a>.</p>",
+            "doctor": "<p>See your <strong>own GP</strong> if you are sleeping badly, feeling low, or keep ignoring physical complaints. Are you having thoughts of harming yourself? Talk to someone now: in the UK and Ireland <strong>Samaritans</strong> on <a href=\"tel:116123\">116&nbsp;123</a>, in the US and Canada <a href=\"tel:988\">988</a>, in Australia <strong>Lifeline</strong> on <a href=\"tel:131114\">13&nbsp;11&nbsp;14</a>, in Belgium the <strong>Zelfmoordlijn</strong> on <a href=\"tel:1813\">1813</a> (Dutch) or the <strong>Centre de Prévention du Suicide</strong> on <a href=\"tel:080032123\">0800&nbsp;32&nbsp;123</a> (French). Elsewhere, find a free crisis line at <a href=\"https://findahelpline.com\" rel=\"noopener\">findahelpline.com</a>. In immediate danger: <a href=\"tel:112\">112</a>.</p>",
             "app": "<p>Dear Larbi has a section <strong>for you</strong> as a carer: asking the family for help with a ready-made message, an emergency plan for if you can't carry on, and support after the loss too. In <strong>Family</strong> you see who does what, so not everything falls on you.</p>",
         },
         "ar": {
@@ -849,7 +845,7 @@ EN_AR = {
 <h2>الحداد بينما الآخر ما زال حاضرًا</h2>
 <p>يغيّر الخرف الإنسان خطوة بخطوة. وكثير من مقدّمي الرعاية يحزنون قبل الوداع بزمن طويل: على أحاديث لم تعد ممكنة، وعلى الأب أو الأم الذي عرفوه. هذا الشعور طبيعي وله مكانه. وبعد الوفاة يبقى الدعم مهمًا أيضًا، وتبقى خطوط المساعدة الخاصة بالخرف إلى جانبك حينها كذلك.</p>
 """,
-            "doctor": "<p>اذهب إلى <strong>طبيبك أنت</strong> إذا كنت تنام بشكل سيئ، أو تشعر بالحزن، أو تواصل تجاهل شكاوى جسدية. هل تراودك أفكار بإيذاء نفسك؟ في بلجيكا اتصل بـ<strong>Zelfmoordlijn</strong> على <a href=\"tel:1813\"><bdi>1813</bdi></a> (بالهولندية) أو بـ<strong>Centre de Prévention du Suicide</strong> على <a href=\"tel:080032123\"><bdi>0800&nbsp;32&nbsp;123</bdi></a> (بالفرنسية)، أو عند الخطر المباشر بـ<a href=\"tel:112\"><bdi>112</bdi></a>.</p>",
+            "doctor": "<p>اذهب إلى <strong>طبيبك أنت</strong> إذا كنت تنام بشكل سيئ، أو تشعر بالحزن، أو تواصل تجاهل شكاوى جسدية. هل تراودك أفكار بإيذاء نفسك؟ تحدّث مع أحد الآن: في بلجيكا مع <strong>Zelfmoordlijn</strong> على <a href=\"tel:1813\"><bdi dir=\"ltr\">1813</bdi></a> (بالهولندية) أو <strong>Centre de Prévention du Suicide</strong> على <a href=\"tel:080032123\"><bdi dir=\"ltr\">0800&nbsp;32&nbsp;123</bdi></a> (بالفرنسية)، وفي فرنسا على <a href=\"tel:3114\"><bdi dir=\"ltr\">3114</bdi></a>، وفي هولندا على <a href=\"tel:08000113\"><bdi dir=\"ltr\">0800&#8209;0113</bdi></a>. وفي بلدان أخرى تجد خط مساعدة مجانيًا عبر <a href=\"https://findahelpline.com\" rel=\"noopener\">findahelpline.com</a>. عند الخطر المباشر: <a href=\"tel:112\"><bdi dir=\"ltr\">112</bdi></a>.</p>",
             "app": "<p>في Dear Larbi قسم <strong>خاص بك</strong> كمقدّم رعاية: طلب المساعدة من العائلة برسالة جاهزة، وخطة طوارئ إذا لم تعد قادرًا على الاستمرار، ودعم بعد الفقد أيضًا. وفي قسم <strong>العائلة</strong> ترى من يفعل ماذا، حتى لا يقع كل شيء عليك.</p>",
         },
     },

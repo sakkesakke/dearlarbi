@@ -17,14 +17,10 @@ SRC = {
     "da_del": ("Dementia Australia — Delirium", "https://www.dementia.org.au/living-dementia/mood-and-behaviour-changes/delirium"),
     "as_wash1": ("Alzheimer's Society — When a person with dementia doesn't want to change their clothes or wash", "https://www.alzheimers.org.uk/get-support/daily-living/washing-changing-refusal"),
     "as_wash2": ("Alzheimer's Society — How to support a person with dementia to wash, bathe and shower", "https://www.alzheimers.org.uk/get-support/daily-living/washing-bathing-showering-tips"),
-    "aa_bath": ("Alzheimer's Association — Bathing (tip sheet, PDF)", "https://www.alz.org/media/Documents/alzheimers-dementia-bathing-ts.pdf"),
+    "aa_bath": ("Alzheimer's Association — Bathing", "https://www.alz.org/help-support/caregiving/daily-care/bathing"),
     "asc_bath": ("Alzheimer Society of Canada — Bathing", "https://alzheimer.ca/en/Home/Living-with-dementia/Day-to-day-living/Personal-care/Bathing"),
 }
 
-HELP = {
-    "nl": "<p>Heb je nood aan een luisterend oor? In Vlaanderen kun je elke dag gratis bellen naar de <strong>Dementielijn van Alzheimer Liga Vlaanderen: <a href=\"tel:080088100\">0800&nbsp;88&nbsp;100</a></strong>. In Nederland: de DementieLijn van Alzheimer Nederland, <a href=\"tel:08005088\">0800&nbsp;5088</a>. Bij levensgevaar: <a href=\"tel:112\">112</a>.</p>",
-    "fr": "<p>Besoin d'écoute ? En Belgique francophone, la <strong>Ligue Alzheimer</strong> répond gratuitement au <a href=\"tel:080015225\">0800&nbsp;15&nbsp;225</a>. En cas de danger : <a href=\"tel:112\">112</a>.</p>",
-}
 
 ARTICLES = [
     # ------------------------------------------------------------------ 1
@@ -821,7 +817,7 @@ ARTICLES += [
 <h2>Rouw terwijl de ander er nog is</h2>
 <p>Dementie verandert iemand stap voor stap. Veel mantelzorgers rouwen al lang voor het afscheid: om gesprekken die niet meer lukken, om de vader of moeder die je kende. Dat gevoel is normaal en mag er zijn. Ook na het overlijden blijft steun belangrijk, en ook dan kun je bij de Dementielijn terecht.</p>
 """,
-            "doctor": "<p>Ga naar je <strong>eigen huisarts</strong> als je slecht slaapt, somber bent, of lichamelijke klachten blijft negeren. Heb je gedachten om jezelf iets aan te doen? Bel de <strong>Zelfmoordlijn</strong> op <a href=\"tel:1813\">1813</a> (Vlaanderen) of, bij direct gevaar, <a href=\"tel:112\">112</a>.</p>",
+            "doctor": "<p>Ga naar je <strong>eigen huisarts</strong> als je slecht slaapt, somber bent, of lichamelijke klachten blijft negeren. Heb je gedachten om jezelf iets aan te doen? Praat er meteen over: in België met de <strong>Zelfmoordlijn</strong> op <a href=\"tel:1813\">1813</a>, in Nederland met <strong>113 Zelfmoordpreventie</strong> op <a href=\"tel:08000113\">0800&#8209;0113</a> (gratis). In een ander land vind je een gratis crisislijn via <a href=\"https://findahelpline.com\" rel=\"noopener\">findahelpline.com</a>. Bij direct gevaar: <a href=\"tel:112\">112</a>.</p>",
             "app": "<p>Dear Larbi heeft een deel <strong>voor jou</strong> als mantelzorger: hulp vragen aan de familie met een kant-en-klaar bericht, een noodplan voor als jij uitvalt, en steun ook na het verlies. In <strong>Familie</strong> zie je wie wat doet, zodat niet alles op jou valt.</p>",
         },
         "fr": {
@@ -865,7 +861,7 @@ ARTICLES += [
 <h2>Le deuil alors que l'autre est encore là</h2>
 <p>La démence change une personne pas à pas. Beaucoup d'aidants vivent un deuil bien avant l'adieu : pour les conversations qui ne sont plus possibles, pour le père ou la mère qu'on a connu. C'est normal et cela a sa place. Après le décès aussi, le soutien reste important, et la Ligue Alzheimer reste à votre écoute.</p>
 """,
-            "doctor": "<p>Consultez votre <strong>propre médecin</strong> si vous dormez mal, êtes triste ou continuez à ignorer des plaintes physiques. Vous avez des idées de vous faire du mal ? Appelez le <strong>Centre de Prévention du Suicide</strong> au <a href=\"tel:080032123\">0800&nbsp;32&nbsp;123</a> ou, en cas de danger immédiat, le <a href=\"tel:112\">112</a>.</p>",
+            "doctor": "<p>Consultez votre <strong>propre médecin</strong> si vous dormez mal, êtes triste ou continuez à ignorer des plaintes physiques. Vous avez des idées de vous faire du mal ? Parlez-en tout de suite : en Belgique au <strong>Centre de Prévention du Suicide</strong> au <a href=\"tel:080032123\">0800&nbsp;32&nbsp;123</a>, en France au <a href=\"tel:3114\">3114</a>, en Suisse au <a href=\"tel:143\">143</a> (La Main Tendue), au Canada au <a href=\"tel:988\">988</a>. Dans un autre pays, trouvez une ligne d'écoute gratuite sur <a href=\"https://findahelpline.com\" rel=\"noopener\">findahelpline.com</a>. En cas de danger immédiat : le <a href=\"tel:112\">112</a>.</p>",
             "app": "<p>Dear Larbi a une partie <strong>pour vous</strong>, l'aidant : demander de l'aide à la famille avec un message tout prêt, un plan de secours si vous ne pouvez plus, et du soutien aussi après la perte. Dans <strong>Famille</strong>, vous voyez qui fait quoi, pour que tout ne repose pas sur vous.</p>",
         },
     },
