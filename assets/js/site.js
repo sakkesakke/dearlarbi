@@ -112,7 +112,7 @@
     const header = document.querySelector(".site-header");
     if (!header) return;
     const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
-    onScroll();
+    requestAnimationFrame(onScroll); // first read after the initial DOM writes, not in the middle of them
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
@@ -177,7 +177,7 @@
   }
   renderClock();
   watchHeader();
-  reveal();
+  requestAnimationFrame(reveal); // measure after the first layout, not in the middle of the clock render
   setupForm();
   setInterval(renderClock, 60_000);
 })();
