@@ -23,7 +23,18 @@ LOCAL_ONLY = {"belgium"}  # guides about one country keep that country's emergen
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://dearlarbi.com"
-DATE = "2026-11-29"
+DATE = "2026-12-01"
+MONTHS = {
+    "nl": "januari februari maart april mei juni juli augustus september oktober november december".split(),
+    "fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
+    "en": "January February March April May June July August September October November December".split(),
+    "ar": "يناير فبراير مارس أبريل مايو يونيو يوليو أغسطس سبتمبر أكتوبر نوفمبر ديسمبر".split(),
+}
+
+
+def long_date(lang):
+    y, m, d = (int(x) for x in DATE.split("-"))
+    return f"{'1er' if lang == 'fr' and d == 1 else d} {MONTHS[lang][m - 1]} {y}"
 LANGS = ("en", "nl", "fr", "ar")
 DIR = {"en": "guides", "nl": "gids", "fr": "guide", "ar": "guides"}
 RTL = {"ar"}
@@ -34,7 +45,7 @@ T = {
         "guides": "Gidsen", "guides_title": "Praktische gidsen bij dementie",
         "guides_lead": "Korte, duidelijke antwoorden op vragen die families elke dag stellen. Gebaseerd op betrouwbare bronnen, in gewone taal.",
         "home": "Home", "quick": "Kort antwoord", "doctor": "Wanneer bel je de arts?", "app": "Zo helpt Dear Larbi",
-        "open": "Open de gratis app", "sources": "Bronnen", "updated": "Bijgewerkt op 29 november 2026",
+        "open": "Open de gratis app", "sources": "Bronnen", "updated": "Bijgewerkt op {date}",
         "related": "Lees ook", "help": "Hulp en een luisterend oor", "read": "Lees de gids",
         "disclaimer": "Deze informatie vervangt geen advies van een arts, apotheker of verpleegkundige. Start, stop of wijzig nooit zelf een medicijn.",
         "story": "Larbi's verhaal", "appnav": "De app", "helpnav": "Hulp nu", "openShort": "Open de app",
@@ -47,7 +58,7 @@ T = {
         "guides": "Guides", "guides_title": "Guides pratiques sur la démence",
         "guides_lead": "Des réponses courtes et claires aux questions que les familles se posent chaque jour. Fondées sur des sources fiables, en mots simples.",
         "home": "Accueil", "quick": "En bref", "doctor": "Quand appeler le médecin ?", "app": "Comment Dear Larbi vous aide",
-        "open": "Ouvrir l'application gratuite", "sources": "Sources", "updated": "Mis à jour le 29 novembre 2026",
+        "open": "Ouvrir l'application gratuite", "sources": "Sources", "updated": "Mis à jour le {date}",
         "related": "À lire aussi", "help": "Aide et écoute", "read": "Lire le guide",
         "disclaimer": "Ces informations ne remplacent pas l'avis d'un médecin, d'un pharmacien ou d'un infirmier. Ne commencez, n'arrêtez et ne modifiez jamais un médicament vous-même.",
         "story": "L'histoire de Larbi", "appnav": "L'application", "helpnav": "Aide immédiate", "openShort": "Ouvrir l'app",
@@ -61,7 +72,7 @@ T["en"] = {
     "guides": "Guides", "guides_title": "Practical dementia guides",
     "guides_lead": "Short, clear answers to questions families ask every day. Based on reliable sources, in plain language.",
     "home": "Home", "quick": "In short", "doctor": "When should you call the doctor?", "app": "How Dear Larbi helps",
-    "open": "Open the free app", "sources": "Sources", "updated": "Updated 29 November 2026",
+    "open": "Open the free app", "sources": "Sources", "updated": "Updated {date}",
     "related": "Read also", "help": "Help and someone to listen", "read": "Read the guide",
     "disclaimer": "This information does not replace advice from a doctor, pharmacist or nurse. Never start, stop or change a medicine yourself.",
     "story": "Larbi's story", "appnav": "The app", "helpnav": "Help now", "openShort": "Open the app",
@@ -74,7 +85,7 @@ T["ar"] = {
     "guides": "الأدلة", "guides_title": "أدلة عملية حول الخرف",
     "guides_lead": "إجابات قصيرة وواضحة عن الأسئلة التي تطرحها العائلات كل يوم. مبنية على مصادر موثوقة، وبلغة بسيطة.",
     "home": "الرئيسية", "quick": "باختصار", "doctor": "متى تتصل بالطبيب؟", "app": "كيف يساعدك Dear Larbi",
-    "open": "افتح التطبيق المجاني", "sources": "المصادر", "updated": "آخر تحديث: 29 نوفمبر 2026",
+    "open": "افتح التطبيق المجاني", "sources": "المصادر", "updated": "آخر تحديث: {date}",
     "related": "اقرأ أيضًا", "help": "المساعدة ومن يستمع إليك", "read": "اقرأ الدليل",
     "disclaimer": "لا تغني هذه المعلومات عن نصيحة الطبيب أو الصيدلي أو الممرض. لا تبدأ دواءً ولا توقفه ولا تغيّره بنفسك أبدًا.",
     "story": "قصة العربي", "appnav": "التطبيق", "helpnav": "مساعدة فورية", "openShort": "افتح التطبيق",
@@ -256,7 +267,7 @@ def article_page(a, lang):
       <header class="guide-head">
         <h1>{esc(c['title'])}</h1>
         <p class="lead">{esc(c['lead'])}</p>
-        <p class="meta">{t['updated']} · {t['also']}: {also}</p>
+        <p class="meta">{t['updated'].format(date=long_date(lang))} · {t['also']}: {also}</p>
       </header>
       <section class="quick" aria-labelledby="quick-t">
         <h2 id="quick-t">{t['quick']}</h2>
