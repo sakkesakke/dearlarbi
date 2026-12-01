@@ -22,10 +22,17 @@ s = src
 # Accessibility fixes for the web build (WCAG AA contrast, heading order). Layout and behaviour unchanged.
 A11Y_CSS = (
     "<style>header p,.clock .time{opacity:1}"
-    ".chip{background:rgba(0,0,0,.2)}</style>\n"
+    ".chip{background:rgba(0,0,0,.2)}"
+    # Blue a touch darker in light mode (4.4 -> 4.9:1 on the soft cards); dark text on light-blue buttons in dark mode.
+    ":root{--blue:light-dark(#3a68b9,#7ea3ec)}"
+    "button:not(.ghost),.btn:not(.ghost),.scale label:has(input:checked){color:light-dark(#fff,#0f1626)}</style>\n"
 )
 s = swap(s, "</head>", A11Y_CSS + "</head>")
 s = swap(s, '<h3 id="hDay" data-notr>', '<h3 id="hDay" data-notr aria-level="2">')
+s = swap(s, "<h4>Wel doen</h4>", '<h4 aria-level="3">Wel doen</h4>')
+s = swap(s, "<h4>Niet doen</h4>", '<h4 aria-level="3">Niet doen</h4>')
+# The QR library adds an <img> without alt; the QR repeats the card text shown next to it.
+s = swap(s, "correctLevel:QRCode.CorrectLevel.L})}", "correctLevel:QRCode.CorrectLevel.L});el.querySelectorAll('img').forEach(i=>i.alt='')}")
 s = swap(s, '<link rel="artifact-thumbnail" href="thumb.png">\n', "")
 s = swap(s, '<link rel="preconnect" href="https://fonts.googleapis.com">\n', "")
 s = swap(

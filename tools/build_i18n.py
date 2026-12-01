@@ -32,8 +32,8 @@ META = {
                "تطبيق مجاني للمصابين بالخرف ومقدّمي الرعاية: ساعة اليوم، ومتابعة الأدوية، ومذكرات الرعاية، وخطوات واضحة عند القلق أو الهلوسة. لكل أنواع الخرف."),
     },
     "privacy": {
-        "en": ("Privacy — Dear Larbi", "How Dear Larbi handles your data: no cookies, no trackers, your email stored in the EU and only with your consent."),
-        "nl": ("Privacy — Dear Larbi", "Hoe Dear Larbi met je gegevens omgaat: geen cookies, geen trackers, je e-mailadres in de EU en alleen met je toestemming."),
+        "en": ("Privacy policy — Dear Larbi", "How Dear Larbi handles your data: no cookies, no trackers, your email stored in the EU and only with your consent."),
+        "nl": ("Privacyverklaring — Dear Larbi", "Hoe Dear Larbi met je gegevens omgaat: geen cookies, geen trackers, je e-mailadres in de EU en alleen met je toestemming."),
         "fr": ("Confidentialité — Dear Larbi", "Comment Dear Larbi traite vos données : pas de cookies, pas de traceurs, votre e-mail conservé dans l'UE et uniquement avec votre accord."),
         "ar": ("الخصوصية — Dear Larbi", "كيف يتعامل Dear Larbi مع بياناتك: لا ملفات تعريف ارتباط، ولا تتبع، وبريدك محفوظ في الاتحاد الأوروبي وبموافقتك فقط."),
     },
@@ -160,7 +160,7 @@ def translate(soup, lang, dicts):
 
 
 def rebase_paths(soup, prefix):
-    for tag, attr in (("link", "href"), ("script", "src"), ("img", "src"), ("a", "href")):
+    for tag, attr in (("link", "href"), ("script", "src"), ("img", "src"), ("source", "srcset"), ("a", "href")):
         for el in soup.find_all(tag):
             v = el.get(attr)
             if not v:

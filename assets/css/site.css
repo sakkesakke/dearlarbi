@@ -115,8 +115,6 @@ html[lang="ar"] .eyebrow { letter-spacing: 0; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
 .brand { display: inline-flex; align-items: center; text-decoration: none; }
 .brand img { height: 40px; width: auto; }
-.brand .logo-dark { display: none; }
-@media (prefers-color-scheme: dark) { .brand .logo-light { display: none; } .brand .logo-dark { display: block; } }
 .nav { display: none; gap: 1.6rem; }
 .nav a { color: var(--ink); text-decoration: none; font-weight: 700; font-size: var(--step--1); padding-block: .5rem; }
 .nav a:hover { color: var(--blue-ink); }

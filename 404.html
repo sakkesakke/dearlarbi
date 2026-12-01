@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; object-src 'none'">
   <title>Page not found — Dear Larbi</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#3f6fc4">
   <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/site.css">
 </head>
@@ -12,8 +14,13 @@
   <main class="wrap prose">
     <img src="/assets/brand/mark.svg" alt="" width="96" height="96">
     <h1>This page wandered off.</h1>
-    <p class="lead">Deze pagina bestaat niet · Cette page n'existe pas · هذه الصفحة غير موجودة</p>
-    <p><a class="btn btn-primary" href="/">Back to Dear Larbi</a></p>
+    <p class="lead"><span lang="nl">Deze pagina bestaat niet</span> · <span lang="fr">Cette page n'existe pas</span> · <span lang="ar" dir="rtl">هذه الصفحة غير موجودة</span></p>
+    <p class="cta-row">
+      <a class="btn btn-primary" href="/" hreflang="en" lang="en">Back to Dear Larbi</a>
+      <a class="btn btn-ghost" href="/nl/" hreflang="nl" lang="nl">Naar de startpagina</a>
+      <a class="btn btn-ghost" href="/fr/" hreflang="fr" lang="fr">Retour à l'accueil</a>
+      <a class="btn btn-ghost" href="/ar/" hreflang="ar" lang="ar" dir="rtl">العودة إلى الصفحة الرئيسية</a>
+    </p>
   </main>
 </body>
 </html>
