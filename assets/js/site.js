@@ -112,7 +112,7 @@
     const header = document.querySelector(".site-header");
     if (!header) return;
     const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
-    onScroll();
+    requestAnimationFrame(onScroll); // first read after the initial DOM writes, not in the middle of them
     window.addEventListener("scroll", onScroll, { passive: true });
   }
 
@@ -123,11 +123,9 @@
     const io = new IntersectionObserver((entries) => {
       for (const e of entries) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
     }, { rootMargin: "0px 0px -8% 0px" });
-    items.forEach((el) => {
-      if (el.getBoundingClientRect().top < window.innerHeight) return; // already visible: no flash
-      el.classList.add("reveal");
-      io.observe(el);
-    });
+    // Measure everything first, then change classes: avoids a forced layout per element.
+    const below = [...items].filter((el) => el.getBoundingClientRect().top >= window.innerHeight); // visible ones: no flash
+    below.forEach((el) => { el.classList.add("reveal"); io.observe(el); });
   }
 
   /* ---------- Early-access form ---------- */
@@ -179,7 +177,7 @@
   }
   renderClock();
   watchHeader();
-  reveal();
+  requestAnimationFrame(reveal); // measure after the first layout, not in the middle of the clock render
   setupForm();
   setInterval(renderClock, 60_000);
 })();

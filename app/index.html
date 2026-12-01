@@ -101,7 +101,7 @@ textarea{min-height:90px}
 .slide figcaption{margin-top:12px}
 .msg{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:12px;margin:8px 0;display:flex;gap:10px;align-items:center}.msg span{flex:1}
 </style>
-<style>header p,.clock .time{opacity:1}.chip{background:rgba(0,0,0,.2)}</style>
+<style>header p,.clock .time{opacity:1}.chip{background:rgba(0,0,0,.2)}:root{--blue:light-dark(#3a68b9,#7ea3ec)}button:not(.ghost),.btn:not(.ghost),.scale label:has(input:checked){color:light-dark(#fff,#0f1626)}</style>
 </head>
 <body>
 <header>
@@ -581,7 +581,7 @@ $('tools').innerHTML=TOOLS.map(([a,b])=>`<p><b>${a}</b><br>${b}</p>`).join('')+'
 $('qs').innerHTML=['Welke vorm van dementie is het precies, en hoe zeker is dat?','Welke medicijnen kunnen helpen, en welke moeten we vermijden?','Wat doen we bij een plotselinge verslechtering, en wie bellen we buiten kantoortijd?','Kunt u een zorgcoördinator of casemanager inschakelen?','Is er hulp bij bewegen, vallen, slikken en de nachtrust?','Mag hij of zij nog autorijden?','Wanneer is het goed om over wensen voor de laatste levensfase te praten?'].map(q=>`<li>${q}</li>`).join('');
 $('pro').innerHTML='<p>Een idee voor de toekomst: de basis blijft gratis, voor wie intensief zorgt komt er meer.</p><div class="plans">'+PRO.map(([h,l,p])=>`<div class="plan ${p?'pro':''}"><h4>${h}</h4>${p?'<span class="tag" style="margin:6px 0 0">in ontwikkeling</span>':''}<ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+'</div><p class="mut">AI-advies blijft een hulpmiddel: bij twijfel, spoed of medicijnen beslist altijd een arts.</p>'};
 const cardText=()=>`MEDISCHE ALARMKAART\n${S.name} heeft ${T[S.type].n.toUpperCase()}.\n${T[S.type].card}\n\nAdres: ${S.card.adres||'-'}\nBel: ${S.carer} ${S.phone}\nArts: ${S.card.arts||'-'}\nMedicijnen / overig: ${S.card.meds||S.meds.map(m=>m.n).join(', ')||'-'}`;
-const renderQR=()=>{const el=$('qr');if(!el)return;el.innerHTML='';try{if(typeof QRCode==='undefined'){el.textContent='QR-code laadt niet';return}new QRCode(el,{text:cardText(),width:170,height:170,correctLevel:QRCode.CorrectLevel.L})}catch(e){el.textContent='Te veel tekst voor een QR-code; maak de medicijnlijst korter.'}};
+const renderQR=()=>{const el=$('qr');if(!el)return;el.innerHTML='';try{if(typeof QRCode==='undefined'){el.textContent='QR-code laadt niet';return}new QRCode(el,{text:cardText(),width:170,height:170,correctLevel:QRCode.CorrectLevel.L});el.querySelectorAll('img').forEach(i=>i.alt='')}catch(e){el.textContent='Te veel tekst voor een QR-code; maak de medicijnlijst korter.'}};
 const renderCard=()=>{setTimeout(renderQR,0);$('cAdres').value=S.card.adres;$('cArts').value=S.card.arts;$('cMeds').value=S.card.meds;
 $('idcard').innerHTML=`<h4>Medische alarmkaart</h4><p><b>${esc(S.name)}</b> heeft <b>${esc(T[S.type].n.toLowerCase())}</b>.</p><p><b>Let op:</b> ${esc(T[S.type].card)}</p><p>Bel: ${esc(S.carer)} · ${esc(S.phone)}<br>Arts: ${esc(S.card.arts||'—')}<br>Adres: ${esc(S.card.adres||'—')}<br>Medicijnen: ${esc(S.card.meds||S.meds.map(m=>m.n).join(', ')||'—')}</p>`};
 $('saveCard').onclick=()=>{S.card={adres:$('cAdres').value.trim(),arts:$('cArts').value.trim(),meds:$('cMeds').value.trim()};save();renderCard();toast('Kaart bijgewerkt')};
@@ -680,7 +680,7 @@ const renderTech=()=>{$('tech').innerHTML=`<div class="grid">${TECH.map(([a,w,d,
 
 const renderGuide=()=>{renderTech();
 $('gidsNav').innerHTML=GUIDE.map(g=>`<a class="btn small ghost" href="#gids" data-go="g-${g[0]}">${g[1]}</a>`).join('')+'<a class="btn small ghost" href="#gids" data-go="g-tech">Technologie</a><a class="btn small ghost" href="#gids" data-go="g-land">Hulp in jouw land</a>';
-$('gids').innerHTML=GUIDE.map(([id,t,intro,yes,no,why])=>`<details id="g-${id}"><summary>${t}</summary><p>${intro}</p><div class="dd"><div class="yes"><h4>Wel doen</h4><ul>${yes.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="no"><h4>Niet doen</h4><ul>${no.map(x=>`<li>${x}</li>`).join('')}</ul></div></div><p class="why"><b>Waarom:</b> ${why}</p></details>`).join('');
+$('gids').innerHTML=GUIDE.map(([id,t,intro,yes,no,why])=>`<details id="g-${id}"><summary>${t}</summary><p>${intro}</p><div class="dd"><div class="yes"><h4 aria-level="3">Wel doen</h4><ul>${yes.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="no"><h4 aria-level="3">Niet doen</h4><ul>${no.map(x=>`<li>${x}</li>`).join('')}</ul></div></div><p class="why"><b>Waarom:</b> ${why}</p></details>`).join('');
 const L=LOCAL[S.ctry];
 $('localHelp').innerHTML=L?`<div class="grid">${L.map(([a,b])=>`<div class="tile"><b>${a}</b><br><span class="mut">${b}</span></div>`).join('')}</div>`:`<div class="card us"><b>Wij zijn de hulp.</b> Voor ${esc(C[S.ctry][0])} hebben we nog geen lokaal overzicht. Alles in deze app werkt overal: <a href="#watnu">Wat nu?</a>, deze gids, het dagboek, de alarmkaart en de muziek. Vraag bij je huisarts of gemeente naar dagopvang, thuiszorg en mantelzorgsteun. Noodnummer: <b class="tel">${esc(C[S.ctry][1])}</b>.</div>`;
 $('bronnen').innerHTML=SRC.map(([t,u])=>`<li><a href="${u}">${t}</a></li>`).join('')};

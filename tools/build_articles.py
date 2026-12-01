@@ -147,8 +147,7 @@ def header(lang, lang_links):
   <header class="site-header">
     <div class="wrap bar">
       <a class="brand" href="{home(lang)}" aria-label="Dear Larbi, {t['home']}">
-        <img class="logo-light" src="/assets/brand/logo.svg" alt="Dear Larbi" width="226" height="40">
-        <img class="logo-dark" src="/assets/brand/logo-white.svg" alt="" width="226" height="40">
+        <picture><source media="(prefers-color-scheme: dark)" srcset="/assets/brand/logo-white.svg"><img src="/assets/brand/logo.svg" alt="Dear Larbi" width="226" height="40"></picture>
       </a>
       <nav class="nav" aria-label="Main">
         <a href="{home(lang)}#story">{t['story']}</a>
@@ -174,7 +173,7 @@ def footer(lang):
     <div class="wrap">
       <div class="foot">
         <div>
-          <span class="brand"><img class="logo-light" src="/assets/brand/logo.svg" alt="Dear Larbi" width="203" height="36"><img class="logo-dark" src="/assets/brand/logo-white.svg" alt="" width="203" height="36"></span>
+          <span class="brand"><picture><source media="(prefers-color-scheme: dark)" srcset="/assets/brand/logo-white.svg"><img src="/assets/brand/logo.svg" alt="Dear Larbi" width="203" height="36"></picture></span>
           <p class="memory">{t['memory']}</p>
         </div>
         <ul>
