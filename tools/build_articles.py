@@ -8,13 +8,18 @@ import html
 import json
 from pathlib import Path
 
-from articles_content import ARTICLES, HELP, SEO, SRC
-from articles_content_en_ar import EN_AR, HELP_EN_AR
+from articles_content import ARTICLES, SEO, SRC
+from articles_content_en_ar import EN_AR
 
 # Every guide exists in all four site languages.
 for _a in ARTICLES:
     _a.update(EN_AR[_a["id"]])
-HELP.update(HELP_EN_AR)
+
+# Help box and emergency numbers per country, from the app's country table (see world_help.py).
+from world_help import help_boxes, localize_emergency, localize_quick
+
+HELP = help_boxes()
+LOCAL_ONLY = {"belgium"}  # guides about one country keep that country's emergency number
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://dearlarbi.com"
@@ -236,6 +241,10 @@ def article_page(a, lang):
     also = ", ".join(
         f'<a href="{url(l, a[l]["slug"])}" hreflang="{l}" lang="{l}">{NAMES[l]}</a>' for l in LANGS if l != lang
     )
+    world = a["id"] not in LOCAL_ONLY
+    if world:
+        c = {**c, "body": localize_emergency(c["body"], lang), "doctor": localize_emergency(c["doctor"], lang),
+             "quick": [localize_quick(q, lang) for q in c["quick"]]}
     quick = "".join(f"<li>{esc(q)}</li>" for q in c["quick"])
     sources = "".join(f'<li><a href="{s[1]}" rel="noopener">{esc(s[0])}</a></li>' for s in (SRC[k] for k in a["sources"]))
     related = "".join(
