@@ -49,7 +49,7 @@ T = {
         "related": "Lees ook", "help": "Hulp en een luisterend oor", "read": "Lees de gids",
         "disclaimer": "Deze informatie vervangt geen advies van een arts, apotheker of verpleegkundige. Start, stop of wijzig nooit zelf een medicijn.",
         "story": "Larbi's verhaal", "appnav": "De app", "helpnav": "Hulp nu", "openShort": "Open de app",
-        "owner": "Dear Larbi is gemaakt door en eigendom van Said Amghar.",
+        "owner": "Dear Larbi is gemaakt door en eigendom van", "owner_name": "Said Amghar", "owner_end": ".",
         "fine": "Dear Larbi biedt informatie en steun, geen medisch advies. Raadpleeg altijd een arts of apotheker over gezondheid en medicijnen. © 2026 Said Amghar.",
         "privacy": "Privacy", "skip": "Naar de inhoud", "lang": "Taal", "memory": "In liefdevolle herinnering aan Larbi, en voor elke familie die deze weg gaat.",
         "also": "Ook in",
@@ -62,7 +62,7 @@ T = {
         "related": "À lire aussi", "help": "Aide et écoute", "read": "Lire le guide",
         "disclaimer": "Ces informations ne remplacent pas l'avis d'un médecin, d'un pharmacien ou d'un infirmier. Ne commencez, n'arrêtez et ne modifiez jamais un médicament vous-même.",
         "story": "L'histoire de Larbi", "appnav": "L'application", "helpnav": "Aide immédiate", "openShort": "Ouvrir l'app",
-        "owner": "Dear Larbi est créé et détenu par Said Amghar.",
+        "owner": "Dear Larbi est créé et détenu par", "owner_name": "Said Amghar", "owner_end": ".",
         "fine": "Dear Larbi offre information et soutien, pas d'avis médical. Consultez toujours un médecin ou un pharmacien pour la santé et les médicaments. © 2026 Said Amghar.",
         "privacy": "Confidentialité", "skip": "Aller au contenu", "lang": "Langue", "memory": "En mémoire affectueuse de Larbi, et pour chaque famille qui suit ce chemin.",
         "also": "Aussi en",
@@ -76,7 +76,7 @@ T["en"] = {
     "related": "Read also", "help": "Help and someone to listen", "read": "Read the guide",
     "disclaimer": "This information does not replace advice from a doctor, pharmacist or nurse. Never start, stop or change a medicine yourself.",
     "story": "Larbi's story", "appnav": "The app", "helpnav": "Help now", "openShort": "Open the app",
-    "owner": "Dear Larbi is made and owned by Said Amghar.",
+    "owner": "Dear Larbi is made and owned by", "owner_name": "Said Amghar", "owner_end": ".",
     "fine": "Dear Larbi offers information and support, not medical advice. Always ask a doctor or pharmacist about health and medicines. © 2026 Said Amghar.",
     "privacy": "Privacy", "skip": "Skip to content", "lang": "Language", "memory": "In loving memory of Larbi, and for every family on this road.",
     "also": "Also in",
@@ -89,7 +89,7 @@ T["ar"] = {
     "related": "اقرأ أيضًا", "help": "المساعدة ومن يستمع إليك", "read": "اقرأ الدليل",
     "disclaimer": "لا تغني هذه المعلومات عن نصيحة الطبيب أو الصيدلي أو الممرض. لا تبدأ دواءً ولا توقفه ولا تغيّره بنفسك أبدًا.",
     "story": "قصة العربي", "appnav": "التطبيق", "helpnav": "مساعدة فورية", "openShort": "افتح التطبيق",
-    "owner": "Dear Larbi من إنشاء سعيد أمغار وملكه.",
+    "owner": "Dear Larbi من إنشاء", "owner_name": "سعيد أمغار", "owner_end": " وملكه.",
     "fine": "يقدّم Dear Larbi معلومات ودعمًا، لا نصيحة طبية. استشر دائمًا طبيبًا أو صيدليًا في ما يخص الصحة والأدوية. © 2026 Said Amghar.",
     "privacy": "الخصوصية", "skip": "انتقل إلى المحتوى", "lang": "اللغة", "memory": "في ذكرى العربي بكل محبة، ولكل عائلة تسير في هذا الطريق.",
     "also": "متوفر أيضًا بـ",
@@ -202,7 +202,7 @@ def footer(lang):
           <li><a href="{home(lang)}privacy.html">{t['privacy']}</a></li>
         </ul>
       </div>
-      <p class="owner">{t['owner']}</p>
+      <p class="owner">{t['owner']} <a href="https://www.linkedin.com/in/amghar-said-67a95a22/" rel="author noopener">{t['owner_name']}</a>{t['owner_end']}</p>
       <p class="fine">{t['fine']}</p>
     </div>
   </footer>
