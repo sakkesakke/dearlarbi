@@ -423,7 +423,7 @@ EN_AR = {
             "short": "What is Lewy body dementia?",
             "desc": "Lewy body dementia explained in plain language: the typical symptoms (hallucinations, fluctuations, movement, sleep), how it is diagnosed, what helps and what families should watch for.",
             "seo_title": "What is Lewy body dementia? | Dear Larbi",
-            "seo_desc": "Lewy body dementia in plain language: typical symptoms such as hallucinations and fluctuations, the diagnosis, what helps and what families should watch for.",
+            "seo_desc": "Lewy body dementia in plain language: typical symptoms such as hallucinations and fluctuations, the diagnosis, what helps and what to watch for.",
             "lead": "Your loved one has been diagnosed with Lewy body dementia, or the doctor suspects it. What does that mean? Here are the most important things to know, without jargon.",
             "quick": [
                 "Lewy body dementia is one of the most common forms of dementia.",
@@ -528,11 +528,11 @@ EN_AR = {
     "delirium": {
         "en": {
             "slug": "dementia-delirium-sudden-confusion",
-            "title": "Delirium in dementia: recognising sudden confusion",
+            "title": "Delirium in dementia: sudden confusion that comes and goes",
             "short": "Recognising delirium",
-            "desc": "Is your loved one with dementia suddenly much more confused, drowsy or restless? It may be delirium: serious but often treatable. How to recognise it, the causes and how to act quickly.",
-            "seo_title": "Delirium in dementia: sudden confusion | Dear Larbi",
-            "seo_desc": "Suddenly much more confused, drowsy or restless? It may be delirium: serious but often treatable. How to recognise it and how to act quickly.",
+            "desc": "Is your loved one with dementia suddenly much more confused, disoriented or drowsy, sometimes with confusion that comes and goes? It may be delirium: serious but often treatable. How to recognise it and act quickly.",
+            "seo_title": "Dementia confusion that comes and goes | Dear Larbi",
+            "seo_desc": "Sudden confusion and disorientation, or confusion that comes and goes? In dementia it may be delirium: serious but often treatable. How to act fast.",
             "lead": "Delirium looks like \"the dementia getting worse\", but it is something else: sudden confusion with a physical cause. Acting quickly makes the difference.",
             "quick": [
                 "Delirium is sudden, severe confusion: it develops over hours or days.",
@@ -556,6 +556,10 @@ EN_AR = {
 <li>Swings over the course of the day.</li>
 </ul>
 <p><strong>Take care in Lewy body dementia:</strong> fluctuations and hallucinations are already part of it, so delirium is even easier to miss. Take every sudden or unexpected change seriously.</p>
+
+<h2>Confusion that comes and goes</h2>
+<p>In delirium, the confusion is often not equally bad all day. It can <strong>come and go</strong>: in the morning your loved one seems almost themselves, in the evening or at night they are suddenly disoriented, restless or very drowsy. These swings are typical of delirium and are no reason to wait. What counts is the <strong>sudden change</strong> compared with the days or weeks before.</p>
+<p>In <a href="what-is-lewy-body-dementia.html">Lewy body dementia</a>, alertness also changes from hour to hour as part of the disease. If the swings are new or much worse than usual, still call the GP: only a doctor can rule out delirium.</p>
 
 <h2>What are the causes?</h2>
 <p>Almost anything can trigger delirium, and often there are several causes at once. The most common:</p>
@@ -591,11 +595,11 @@ EN_AR = {
         },
         "ar": {
             "slug": "dementia-delirium-sudden-confusion",
-            "title": "الهذيان والخرف: التعرّف على الارتباك المفاجئ",
+            "title": "الهذيان والخرف: ارتباك مفاجئ يأتي ويذهب",
             "short": "التعرّف على الهذيان",
-            "desc": "هل أصبح قريبك المصاب بالخرف فجأة أكثر ارتباكًا أو نعاسًا أو اضطرابًا بكثير؟ قد يكون ذلك هذيانًا: حالة خطيرة لكنها غالبًا قابلة للعلاج. كيف تتعرّف عليه، وما أسبابه، وكيف تتصرف بسرعة.",
-            "seo_title": "الهذيان والخرف: الارتباك المفاجئ | Dear Larbi",
-            "seo_desc": "أكثر ارتباكًا أو نعاسًا أو اضطرابًا فجأة؟ قد يكون هذيانًا: حالة خطيرة لكنها غالبًا قابلة للعلاج. كيف تتعرّف عليه وكيف تتصرف بسرعة.",
+            "desc": "هل صار قريبك المصاب بالخرف فجأة أكثر ارتباكًا أو توهانًا أو نعاسًا، وأحيانًا مع ارتباك يأتي ويذهب؟ قد يكون هذيانًا: حالة خطيرة لكنها غالبًا قابلة للعلاج. كيف تتعرّف عليه وتتصرف بسرعة.",
+            "seo_title": "الارتباك المفاجئ في الخرف: هل هو هذيان؟ | Dear Larbi",
+            "seo_desc": "ارتباك وتوهان مفاجئان، أو ارتباك يأتي ويذهب؟ مع الخرف قد يكون هذيانًا: حالة خطيرة لكنها غالبًا قابلة للعلاج. تصرّف بسرعة.",
             "lead": "يبدو الهذيان كأنه «الخرف يزداد سوءًا»، لكنه شيء آخر: ارتباك مفاجئ له سبب جسدي. والتصرف السريع يصنع الفرق.",
             "quick": [
                 "الهذيان ارتباك مفاجئ وشديد: يظهر خلال ساعات أو أيام.",
@@ -619,6 +623,10 @@ EN_AR = {
 <li>تقلّبات خلال اليوم.</li>
 </ul>
 <p><strong>انتبه في الخرف بأجسام ليوي:</strong> التقلّبات والهلوسة جزء منه أصلًا، مما يجعل الهذيان أسهل في أن يفوتك. خذ كل تغيّر مفاجئ أو غير متوقع على محمل الجد.</p>
+
+<h2>ارتباك يأتي ويذهب</h2>
+<p>في الهذيان لا يكون الارتباك غالبًا بالشدة نفسها طوال اليوم. فقد <strong>يأتي ويذهب</strong>: في الصباح يبدو قريبك تقريبًا كعادته، وفي المساء أو الليل يصبح فجأة تائهًا أو مضطربًا أو على العكس ناعسًا. هذا التقلّب من علامات الهذيان، وليس سببًا للانتظار. المهم هو <strong>التغيّر المفاجئ</strong> مقارنة بالأيام أو الأسابيع السابقة.</p>
+<p>وفي <a href="what-is-lewy-body-dementia.html">الخرف بأجسام ليوي</a> تتقلّب اليقظة أيضًا من ساعة إلى أخرى كجزء من المرض. فإذا كان التقلّب جديدًا أو أشد بكثير من المعتاد، اتصل مع ذلك بطبيب الأسرة: فالطبيب وحده يستطيع استبعاد الهذيان.</p>
 
 <h2>ما أسبابه؟</h2>
 <p>يمكن لأي شيء تقريبًا أن يثير الهذيان، وغالبًا تجتمع عدة أسباب في الوقت نفسه. أكثرها شيوعًا:</p>
@@ -661,7 +669,7 @@ EN_AR = {
             "short": "Dementia help in Belgium",
             "desc": "An overview for families across Belgium: free dementia helplines, family groups and Alzheimer Cafés, expertise centres, home nursing, respite at home, day care and short stays. Where do you start?",
             "seo_title": "Dementia help in Belgium: where to turn | Dear Larbi",
-            "seo_desc": "For families in Belgium: free dementia helplines, family groups and Alzheimer Cafés, expertise centres, home nursing, respite, day care and short stays.",
+            "seo_desc": "For families in Belgium: who to call in a dementia crisis, free dementia helplines, family groups, Alzheimer Cafés, home care and respite.",
             "lead": "After the diagnosis, many families feel alone. Yet there is a lot of help in Belgium. This is where you can start.",
             "quick": [
                 "Free helplines: Dementielijn (Dutch) 0800 88 100, Ligue Alzheimer (French) 0800 15 225.",
@@ -671,6 +679,14 @@ EN_AR = {
                 "Time to breathe: day care, short stays and respite at home with Baluchon Alzheimer.",
             ],
             "body": """
+<h2>Dementia crisis: who do you call?</h2>
+<ul>
+<li><strong>Immediate danger</strong> (serious fall, unconscious, difficulty breathing, violence): <a href="tel:112">112</a>.</li>
+<li><strong>Sudden change</strong> (much more confused, drowsy or restless, fever) and your GP can't be reached: the GP on call via <a href="tel:1733">1733</a> (evenings, nights, weekends and public holidays). Also read our guide on <a href="dementia-delirium-sudden-confusion.html">delirium</a>.</li>
+<li><strong>Agitation or aggression</strong> without immediate danger: your own GP. Read our guide on <a href="dementia-agitation-aggression.html">agitation</a>.</li>
+<li><strong>Advice or someone to talk to</strong>: the Dementielijn on <a href="tel:080088100">0800&nbsp;88&nbsp;100</a> (Dutch) or the Ligue Alzheimer on <a href="tel:080015225">0800&nbsp;15&nbsp;225</a> (French), both free; Tele-Onthaal <a href="tel:106">106</a> or Télé-Accueil <a href="tel:107">107</a>, day and night.</li>
+</ul>
+
 <h2>1. Someone to listen, and information</h2>
 <ul>
 <li><strong>Dementielijn of Alzheimer Liga Vlaanderen</strong> (in Dutch): <a href=\"tel:080088100\">0800&nbsp;88&nbsp;100</a> (free). A team of experts and people with lived experience listens to your questions and your story.</li>
@@ -710,7 +726,7 @@ EN_AR = {
             "short": "المساعدة في بلجيكا",
             "desc": "نظرة عامة للعائلات في كل أنحاء بلجيكا: خطوط هاتفية مجانية للخرف، ومجموعات العائلات ومقاهي ألزهايمر، ومراكز الخبرة، والتمريض المنزلي، والاستراحة في البيت، والرعاية النهارية والإقامة القصيرة. من أين تبدأ؟",
             "seo_title": "المساعدة في حالات الخرف في بلجيكا | Dear Larbi",
-            "seo_desc": "للعائلات في بلجيكا: خطوط مجانية للخرف، ومجموعات العائلات ومقاهي ألزهايمر، ومراكز الخبرة، والتمريض المنزلي، والاستراحة والرعاية النهارية.",
+            "seo_desc": "للعائلات في بلجيكا: بمن تتصل عند أزمة الخرف، وخطوط مجانية للخرف، ومجموعات العائلات، ومقاهي ألزهايمر، والرعاية المنزلية والاستراحة.",
             "lead": "بعد التشخيص تشعر عائلات كثيرة بالوحدة. ومع ذلك توجد في بلجيكا مساعدة كثيرة. هذا هو المكان الذي تستطيع أن تبدأ منه.",
             "quick": [
                 "خطوط مجانية: Dementielijn (بالهولندية) \u20660800\u00a088\u00a0100\u2069، وLigue Alzheimer (بالفرنسية) \u20660800\u00a015\u00a0225\u2069.",
@@ -720,6 +736,14 @@ EN_AR = {
                 "لتلتقط أنفاسك: الرعاية النهارية، والإقامة القصيرة، والاستراحة في البيت مع Baluchon Alzheimer.",
             ],
             "body": """
+<h2>أزمة خرف: بمن تتصل؟</h2>
+<ul>
+<li><strong>خطر مباشر</strong> (سقوط خطير، فقدان الوعي، صعوبة في التنفس، عنف): <a href="tel:112"><bdi dir="ltr">112</bdi></a>.</li>
+<li><strong>تغيّر مفاجئ</strong> (ارتباك أو نعاس أو اضطراب أكثر بكثير، حمّى) ولا يمكن الوصول إلى طبيب الأسرة: طبيب المناوبة على <a href="tel:1733"><bdi dir="ltr">1733</bdi></a> (المساء والليل ونهاية الأسبوع والعطل). واقرأ أيضًا دليلنا عن <a href="dementia-delirium-sudden-confusion.html">الهذيان</a>.</li>
+<li><strong>اضطراب أو عدوانية</strong> دون خطر مباشر: طبيب الأسرة. اقرأ دليلنا عن <a href="dementia-agitation-aggression.html">الاضطراب</a>.</li>
+<li><strong>نصيحة أو من تتحدث إليه</strong>: Dementielijn على <a href="tel:080088100"><bdi dir="ltr">0800&nbsp;88&nbsp;100</bdi></a> (بالهولندية) أو Ligue Alzheimer على <a href="tel:080015225"><bdi dir="ltr">0800&nbsp;15&nbsp;225</bdi></a> (بالفرنسية)، وكلاهما مجاني؛ أو Tele-Onthaal على <a href="tel:106"><bdi dir="ltr">106</bdi></a> أو Télé-Accueil على <a href="tel:107"><bdi dir="ltr">107</bdi></a>، ليلًا ونهارًا.</li>
+</ul>
+
 <h2>1. من يستمع إليك، والمعلومات</h2>
 <ul>
 <li><strong>خط الخرف Dementielijn التابع لـ Alzheimer Liga Vlaanderen</strong> (بالهولندية): <a href=\"tel:080088100\"><bdi dir=\"ltr\">0800&nbsp;88&nbsp;100</bdi></a> (مجاني). فريق من الخبراء وأشخاص عاشوا التجربة يستمع إلى أسئلتك وقصتك.</li>
@@ -1232,6 +1256,125 @@ EN_AR.update({
 ''',
             "doctor": "<p>تحدّث مع طبيب الأسرة إذا <strong>بدأ التجوّل فجأة أو ازداد</strong>: قد يكون وراءه ألم، أو عدوى، أو دواء جديد، أو قلة النوم. وتحدّث معه أيضًا عن المشي في الليل، أو السقوط، أو القلق الشديد. إذا صار فجأة أكثر ارتباكًا من المعتاد: اتصل <strong>في اليوم نفسه</strong>.</p>",
             "app": "<p>في Dear Larbi يبيّن لك قسم <strong>«ماذا أفعل؟» ← «خرج وضاع أو مفقود»</strong> خطوة بخطوة ما تفعله فورًا. وتجمع <strong>بطاقة التنبيه الطبية</strong> الاسم والتشخيص والعنوان والأدوية والطبيب ورقم هاتفك مع رمز QR، لتعرضها بسرعة على الشرطة أو فرق الإسعاف. وتُظهر <strong>اليوميات</strong> في أي أوقات يأتي القلق عادة.</p>",
+        },
+    },
+})
+
+
+# ---------------------------------------------------------------- guide 12: Lewy body life expectancy and treatment
+EN_AR.update({
+    "lbd_outlook": {
+        "en": {
+            "slug": "lewy-body-dementia-life-expectancy-treatment",
+            "title": "Lewy body dementia: life expectancy and treatment",
+            "short": "Life expectancy and treatment",
+            "desc": "How long do people live with Lewy body dementia, and which treatment helps? Honest figures, what affects the course, which medicines and therapies help and which to avoid.",
+            "seo_title": "Lewy body dementia: life expectancy | Dear Larbi",
+            "seo_desc": "How long do people live with Lewy body dementia, and which treatment helps? Honest figures, medicines, therapies and what to avoid.",
+            "lead": "After the diagnosis, many families want to know two things: how much time is left, and what can we do? An honest answer, without false hope and without taking away your courage.",
+            "quick": [
+                "On average, people live about 5 to 7 years after diagnosis, but the differences are large: some live much longer.",
+                "No medicine slows the disease yet, but treatment can ease symptoms for years.",
+                "Cholinesterase inhibitors such as rivastigmine and donepezil are the first choice for thinking problems, confusion and hallucinations.",
+                "Traditional antipsychotics such as haloperidol can cause severe reactions in Lewy body dementia: avoid them.",
+                "Exercise, physiotherapy, speech therapy and planning ahead matter as much as medicines.",
+            ],
+            "body": """
+<h2>How long do people live with Lewy body dementia?</h2>
+<p>Nobody can predict it exactly. On average, people live about <strong>5 to 7 years after diagnosis</strong>, but that is an average: some live less long, others much longer. How fast the disease progresses differs a lot from person to person.</p>
+<p>On average, Lewy body dementia does progress somewhat faster than Alzheimer's. In a large analysis of 11 studies, average survival after diagnosis was about 4 years in Lewy body dementia, against about 5.5 years in Alzheimer's. Figures like these describe groups, not your loved one.</p>
+
+<h2>What affects the course?</h2>
+<ul>
+<li><strong>Age and general health</strong> at diagnosis, and other illnesses such as heart or lung problems.</li>
+<li><strong>Falls</strong>: because of stiffness, low blood pressure on standing up and changing alertness, people with Lewy body dementia often fall. A fall with a fracture is often a turning point.</li>
+<li><strong>Choking and pneumonia</strong>: food or drink going down the wrong way can lead to pneumonia. Read our guide on <a href="dementia-eating-drinking.html">eating and drinking</a>.</li>
+<li><strong>The wrong medicines</strong>: some sedatives can cause a severe, sometimes lasting decline.</li>
+<li><strong>Infections and delirium</strong>: a sudden decline often has a treatable cause. Read our guide on <a href="dementia-delirium-sudden-confusion.html">delirium</a>.</li>
+</ul>
+<p>You can do something about many of these. Good care does not always change how long someone lives, but it does change <strong>how well</strong>.</p>
+
+<h2>Which treatment helps?</h2>
+<p>There is <strong>no medicine yet that cures or slows Lewy body dementia</strong>. Treatment targets the symptoms, and for many people that can make a difference for years. The doctor, often a neurologist or geriatrician, draws up a care plan together with you.</p>
+<h3>Medicines</h3>
+<ul>
+<li><strong>Thinking, confusion and hallucinations</strong>: cholinesterase inhibitors (rivastigmine, donepezil, galantamine) are the first choice. In some people they also help with hallucinations and daytime sleepiness. Possible side effects: nausea, diarrhoea, headaches and muscle cramps. Memantine is an option if these are not tolerated.</li>
+<li><strong>Movement</strong>: levodopa can reduce stiffness and slowness, but can make hallucinations and confusion worse. The doctor looks for the lowest dose that helps; sometimes not treating is better.</li>
+<li><strong>Acting out dreams in sleep</strong> (hitting, kicking or shouting): this often responds well to treatment, for example with melatonin.</li>
+<li><strong>Hallucinations that cause no distress</strong> do not always need treatment. Read our guide on <a href="lewy-body-dementia-hallucinations.html">hallucinations</a>.</li>
+</ul>
+<h3>Be careful with antipsychotics</h3>
+<p>People with Lewy body dementia are <strong>very sensitive to antipsychotics</strong>. Up to half can react badly: more confusion, heavy drowsiness or stiffness that is sometimes permanent. Traditional medicines such as <strong>haloperidol</strong> should be avoided. Tell every doctor, also in hospital or in A&amp;E, that your loved one has Lewy body dementia. Also read our guide on <a href="lewy-body-dementia-medication.html">medicines in Lewy body dementia</a>.</p>
+<h3>Without medicines</h3>
+<ul>
+<li><strong>Physiotherapy and daily exercise</strong> for balance and strength, and to prevent falls.</li>
+<li><strong>Occupational therapy</strong> to make the home safer and keep doing everyday things for as long as possible.</li>
+<li><strong>Speech and language therapy</strong> for problems with speaking or swallowing.</li>
+<li><strong>Music, activities and company</strong> for mood and wellbeing.</li>
+<li><strong>Support for you</strong> as a carer. Read our guide on <a href="carer-looking-after-yourself.html">looking after yourself</a>.</li>
+</ul>
+
+<h2>Planning ahead</h2>
+<p>Talk in good time, while your loved one can still help decide, about what matters: where do they want to be cared for, what should happen after a serious fall or pneumonia, and who decides when they can no longer do so themselves. Record it with the GP. It takes away a lot of doubt and guilt later.</p>
+""",
+            "doctor": "<p>Call the GP <strong>the same day</strong> for a sudden decline, fever, frequent choking or a fall. Call a doctor or <a href=\"#help-t\">the emergency number</a> <strong>straight away</strong> for a high fever with muscle stiffness after a new sedative: that can be a severe reaction to an antipsychotic.</p>",
+            "app": "<p>In the Dear Larbi <strong>Medication</strong> tab you keep track of your loved one's medicines, and in the <strong>Diary</strong> what changes. The <strong>summary for the doctor</strong> turns that into a short overview for the next visit. For Lewy body dementia the <strong>medical alert card</strong> automatically warns about antipsychotics, so even a doctor who doesn't know your loved one sees it straight away.</p>",
+        },
+        "ar": {
+            "slug": "lewy-body-dementia-life-expectancy-treatment",
+            "title": "الخرف بأجسام ليوي: متوسط العمر المتوقع والعلاج",
+            "short": "متوسط العمر المتوقع والعلاج",
+            "desc": "كم يعيش المصاب بالخرف بأجسام ليوي، وأي علاج يساعد؟ أرقام صادقة، وما يؤثر في مسار المرض، والأدوية والعلاجات التي تساعد وتلك التي يجب تجنّبها.",
+            "seo_title": "الخرف بأجسام ليوي: متوسط العمر المتوقع | Dear Larbi",
+            "seo_desc": "كم يعيش المصاب بالخرف بأجسام ليوي، وأي علاج يساعد؟ أرقام صادقة، والأدوية والعلاجات، وما يجب تجنّبه.",
+            "lead": "بعد التشخيص تريد عائلات كثيرة أن تعرف أمرين: كم بقي من الوقت، وماذا نستطيع أن نفعل؟ جواب صادق، بلا أمل زائف ودون أن يُضعف عزيمتك.",
+            "quick": [
+                "في المتوسط يعيش المصابون نحو 5 إلى 7 سنوات بعد التشخيص، لكن الفروق كبيرة: بعضهم يعيش أطول بكثير.",
+                "لا يوجد بعدُ دواء يبطئ المرض، لكن العلاج قد يخفّف الأعراض لسنوات.",
+                "مثبطات الكولينستيراز مثل ريفاستيغمين ودونيبيزيل هي الخيار الأول لمشاكل التفكير والارتباك والهلوسات.",
+                "مضادات الذهان التقليدية مثل هالوبيريدول قد تسبب ردود فعل خطيرة في الخرف بأجسام ليوي: تجنّبها.",
+                "الحركة والعلاج الطبيعي وعلاج النطق والتخطيط المسبق مهمة بقدر الأدوية.",
+            ],
+            "body": """
+<h2>كم يعيش المصاب بالخرف بأجسام ليوي؟</h2>
+<p>لا أحد يستطيع أن يتنبأ بذلك بدقة. في المتوسط يعيش المصابون نحو <strong>5 إلى 7 سنوات بعد التشخيص</strong>، لكن هذا متوسط: بعضهم يعيش أقل، وآخرون أطول بكثير. وتختلف سرعة تقدّم المرض كثيرًا من شخص إلى آخر.</p>
+<p>في المتوسط يتقدّم الخرف بأجسام ليوي أسرع قليلًا من مرض ألزهايمر. ففي تحليل كبير لـ 11 دراسة كان متوسط البقاء بعد التشخيص نحو 4 سنوات في الخرف بأجسام ليوي، مقابل نحو 5.5 سنوات في ألزهايمر. هذه الأرقام تخص مجموعات، لا قريبك أنت.</p>
+
+<h2>ما الذي يؤثر في مسار المرض؟</h2>
+<ul>
+<li><strong>العمر والصحة العامة</strong> عند التشخيص، وأمراض أخرى مثل مشاكل القلب أو الرئتين.</li>
+<li><strong>السقوط</strong>: بسبب التيبّس، وانخفاض ضغط الدم عند الوقوف، وتقلّب اليقظة، يسقط المصابون كثيرًا. والسقوط مع كسر يكون غالبًا نقطة تحوّل.</li>
+<li><strong>الاختناق بالطعام والتهاب الرئة</strong>: دخول الطعام أو الشراب في المجرى الخطأ قد يؤدي إلى التهاب رئوي. اقرأ دليلنا عن <a href="dementia-eating-drinking.html">الأكل والشرب</a>.</li>
+<li><strong>الأدوية الخاطئة</strong>: بعض المهدئات قد تسبب تدهورًا خطيرًا، يكون أحيانًا دائمًا.</li>
+<li><strong>العدوى والهذيان</strong>: التدهور المفاجئ يكون غالبًا له سبب قابل للعلاج. اقرأ دليلنا عن <a href="dementia-delirium-sudden-confusion.html">الهذيان</a>.</li>
+</ul>
+<p>تستطيع أن تفعل شيئًا في كثير من هذه النقاط. الرعاية الجيدة لا تغيّر دائمًا طول العمر، لكنها تغيّر <strong>جودته</strong>.</p>
+
+<h2>أي علاج يساعد؟</h2>
+<p>لا يوجد بعدُ <strong>دواء يشفي من الخرف بأجسام ليوي أو يبطئه</strong>. العلاج يستهدف الأعراض، وقد يصنع ذلك فرقًا لسنوات عند كثير من الناس. ويضع الطبيب، وهو غالبًا طبيب أعصاب أو طبيب مسنين، خطة رعاية معكم.</p>
+<h3>الأدوية</h3>
+<ul>
+<li><strong>التفكير والارتباك والهلوسات</strong>: مثبطات الكولينستيراز (ريفاستيغمين، دونيبيزيل، غالانتامين) هي الخيار الأول. وعند بعض الناس تساعد أيضًا على تخفيف الهلوسات والنعاس في النهار. آثار جانبية محتملة: الغثيان، والإسهال، والصداع، وتشنّج العضلات. والميمانتين خيار إذا لم تُحتمل هذه الأدوية.</li>
+<li><strong>الحركة</strong>: قد يخفّف ليفودوبا التيبّس والبطء، لكنه قد يزيد الهلوسات والارتباك. يبحث الطبيب عن أقل جرعة مفيدة، وأحيانًا يكون عدم العلاج أفضل.</li>
+<li><strong>تمثيل الأحلام أثناء النوم</strong> (الضرب أو الركل أو الصراخ): يستجيب هذا غالبًا جيدًا للعلاج، مثلًا بالميلاتونين.</li>
+<li><strong>الهلوسات التي لا تزعج</strong> لا تحتاج دائمًا إلى علاج. اقرأ دليلنا عن <a href="lewy-body-dementia-hallucinations.html">الهلوسات</a>.</li>
+</ul>
+<h3>انتبه مع مضادات الذهان</h3>
+<p>المصابون بالخرف بأجسام ليوي <strong>حساسون جدًا لمضادات الذهان</strong>. وقد يتفاعل معها حتى نصفهم تفاعلًا خطيرًا: ارتباك أكثر، أو نعاس شديد، أو تيبّس يكون أحيانًا دائمًا. ويجب تجنّب الأدوية التقليدية مثل <strong>هالوبيريدول</strong>. أخبر كل طبيب، حتى في المستشفى أو في الطوارئ، أن قريبك مصاب بالخرف بأجسام ليوي. واقرأ أيضًا دليلنا عن <a href="lewy-body-dementia-medication.html">الأدوية في الخرف بأجسام ليوي</a>.</p>
+<h3>من دون أدوية</h3>
+<ul>
+<li><strong>العلاج الطبيعي والحركة اليومية</strong> للتوازن والقوة، ولمنع السقوط.</li>
+<li><strong>العلاج الوظيفي</strong> لجعل البيت أكثر أمانًا وللاستمرار في الأعمال اليومية أطول مدة ممكنة.</li>
+<li><strong>علاج النطق والبلع</strong> عند صعوبات الكلام أو البلع.</li>
+<li><strong>الموسيقى والأنشطة والتواصل</strong> للمزاج والراحة النفسية.</li>
+<li><strong>الدعم لك أنت</strong> بصفتك مقدّم رعاية. اقرأ دليلنا عن <a href="carer-looking-after-yourself.html">الاعتناء بنفسك</a>.</li>
+</ul>
+
+<h2>التخطيط المسبق</h2>
+<p>تحدّثوا في وقت مبكر، ما دام قريبك يستطيع المشاركة في القرار، عمّا هو مهم: أين يريد أن يُعتنى به، وماذا يجب أن يحدث بعد سقوط خطير أو التهاب رئوي، ومن يقرّر حين لا يعود قادرًا على ذلك بنفسه. سجّلوا ذلك عند طبيب الأسرة. هذا يزيل لاحقًا كثيرًا من الشك والشعور بالذنب.</p>
+""",
+            "doctor": "<p>اتصل بطبيب الأسرة <strong>في اليوم نفسه</strong> عند تدهور مفاجئ، أو حمّى، أو اختناق متكرر بالطعام، أو سقوط. واتصل بطبيب أو ب<a href=\"#help-t\">رقم الطوارئ</a> <strong>فورًا</strong> عند حمّى شديدة مع تيبّس العضلات بعد مهدئ جديد: قد يكون ذلك ردّ فعل خطيرًا على مضاد للذهان.</p>",
+            "app": "<p>في تبويب <strong>الأدوية</strong> في Dear Larbi تتابع أدوية قريبك، وفي <strong>اليوميات</strong> ما يتغيّر. ويحوّل <strong>الملخّص للطبيب</strong> ذلك إلى نظرة قصيرة للزيارة القادمة. وفي الخرف بأجسام ليوي تحذّر <strong>بطاقة التنبيه الطبية</strong> تلقائيًا من مضادات الذهان، ليعرف ذلك فورًا حتى طبيب لا يعرف قريبك.</p>",
         },
     },
 })

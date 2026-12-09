@@ -555,9 +555,9 @@ ARTICLES += [
         "sources": ["as_del", "duk_del", "da_del", "glos_del"],
         "nl": {
             "slug": "delier-herkennen",
-            "title": "Delier bij dementie: plotse verwardheid herkennen",
+            "title": "Delier bij dementie: plotse verwardheid die komt en gaat",
             "short": "Delier herkennen",
-            "desc": "Je naaste met dementie is plots veel verwarder, suffer of onrustiger? Dat kan een delier zijn: ernstig maar vaak behandelbaar. Zo herken je het, dit zijn de oorzaken en zo handel je snel.",
+            "desc": "Je naaste met dementie is plots veel verwarder, gedesoriënteerd of suffer, soms met verwardheid die komt en gaat? Dat kan een delier zijn: ernstig maar vaak behandelbaar. Zo herken je het en zo handel je snel.",
             "lead": "Een delier lijkt op \"de dementie die erger wordt\", maar is iets anders: een plotse verwardheid met een lichamelijke oorzaak. Snel handelen maakt het verschil.",
             "quick": [
                 "Een delier is een plotse, sterke verwardheid: het ontstaat in uren of dagen.",
@@ -581,6 +581,10 @@ ARTICLES += [
 <li>Schommelingen in de loop van de dag.</li>
 </ul>
 <p><strong>Let op bij Lewy body dementie:</strong> schommelingen en hallucinaties horen daar al bij, waardoor een delier nog makkelijker gemist wordt. Neem elke plotse of onverwachte verandering ernstig.</p>
+
+<h2>Verwardheid die komt en gaat</h2>
+<p>Bij een delier is de verwardheid vaak niet de hele dag even erg. Ze kan <strong>komen en gaan</strong>: 's ochtends lijkt je naaste bijna zichzelf, 's avonds of 's nachts is hij plots gedesoriënteerd, onrustig of juist suf. Dat wisselen is typisch voor een delier en is geen reden om af te wachten. Wat telt is de <strong>plotse verandering</strong> tegenover de dagen of weken ervoor.</p>
+<p>Bij <a href="wat-is-lewy-body-dementie.html">Lewy body dementie</a> wisselt de alertheid ook van uur tot uur, als deel van de ziekte. Is het wisselen nieuw of veel erger dan gewoonlijk, bel dan toch de huisarts: alleen een arts kan een delier uitsluiten.</p>
 
 <h2>Wat zijn de oorzaken?</h2>
 <p>Bijna alles kan een delier uitlokken, en vaak zijn er meerdere oorzaken tegelijk. De meest voorkomende:</p>
@@ -616,9 +620,9 @@ ARTICLES += [
         },
         "fr": {
             "slug": "delirium-reconnaitre",
-            "title": "Delirium et démence : reconnaître une confusion soudaine",
+            "title": "Delirium et démence : une confusion soudaine qui va et vient",
             "short": "Reconnaître un delirium",
-            "desc": "Votre proche atteint de démence est soudain beaucoup plus confus, somnolent ou agité ? Cela peut être un delirium : grave mais souvent traitable. Comment le reconnaître, ses causes et comment agir vite.",
+            "desc": "Votre proche atteint de démence est soudain beaucoup plus confus, désorienté ou somnolent, parfois avec une confusion qui va et vient ? Cela peut être un delirium : grave mais souvent traitable. Comment le reconnaître et agir vite.",
             "lead": "Un delirium ressemble à « la démence qui s'aggrave », mais c'est autre chose : une confusion soudaine avec une cause physique. Agir vite fait toute la différence.",
             "quick": [
                 "Le delirium est une confusion soudaine et forte : il apparaît en quelques heures ou jours.",
@@ -642,6 +646,10 @@ ARTICLES += [
 <li>Variations au cours de la journée.</li>
 </ul>
 <p><strong>Attention dans la démence à corps de Lewy :</strong> fluctuations et hallucinations en font déjà partie, ce qui rend le delirium encore plus facile à manquer. Prenez au sérieux tout changement soudain ou inattendu.</p>
+
+<h2>Une confusion qui va et vient</h2>
+<p>Dans un delirium, la confusion n'est souvent pas la même toute la journée. Elle peut <strong>aller et venir</strong> : le matin, votre proche semble presque comme d'habitude, le soir ou la nuit il est soudain désorienté, agité ou au contraire somnolent. Ces variations sont typiques du delirium et ne sont pas une raison d'attendre. Ce qui compte, c'est le <strong>changement soudain</strong> par rapport aux jours ou semaines précédents.</p>
+<p>Dans la <a href="demence-a-corps-de-lewy.html">démence à corps de Lewy</a>, la vigilance varie aussi d'heure en heure, comme partie de la maladie. Si ces variations sont nouvelles ou bien plus fortes que d'habitude, appelez quand même le médecin : seul un médecin peut exclure un delirium.</p>
 
 <h2>Quelles sont les causes ?</h2>
 <p>Presque tout peut déclencher un delirium, et souvent plusieurs causes s'additionnent. Les plus fréquentes :</p>
@@ -679,7 +687,7 @@ ARTICLES += [
     # ------------------------------------------------------------------ 7
     {
         "id": "belgium",
-        "sources": ["alv_brochure", "ecd", "baluchon", "aidants"],
+        "sources": ["alv_brochure", "ecd", "baluchon", "aidants", "be_1733"],
         "nl": {
             "slug": "hulp-bij-dementie-belgie",
             "title": "Hulp bij dementie in België: waar kun je terecht?",
@@ -694,6 +702,14 @@ ARTICLES += [
                 "Even op adem komen: dagopvang en kortverblijf voor je naaste.",
             ],
             "body": """
+<h2>Crisis bij dementie: wie bel je?</h2>
+<ul>
+<li><strong>Direct gevaar</strong> (ernstige val, bewusteloos, moeilijk ademen, geweld): <a href="tel:112">112</a>.</li>
+<li><strong>Plotse verandering</strong> (veel verwarder, suffer of onrustiger, koorts) en je huisarts is niet bereikbaar: de huisarts van wacht via <a href="tel:1733">1733</a> (avond, nacht, weekend en feestdagen). Lees ook onze gids over <a href="delier-herkennen.html">delier</a>.</li>
+<li><strong>Onrust of agressie</strong> zonder direct gevaar: je eigen huisarts. Lees onze gids over <a href="onrust-agitatie-dementie.html">onrust</a>.</li>
+<li><strong>Advies of iemand om mee te praten</strong>: de Dementielijn op <a href="tel:080088100">0800&nbsp;88&nbsp;100</a> (gratis) of Tele-Onthaal op <a href="tel:106">106</a>, dag en nacht.</li>
+</ul>
+
 <h2>1. Een luisterend oor en informatie</h2>
 <ul>
 <li><strong>Dementielijn van Alzheimer Liga Vlaanderen</strong>: <a href=\"tel:080088100\">0800&nbsp;88&nbsp;100</a> (gratis). Een team van deskundigen en ervaringsdeskundigen luistert naar je vragen en je verhaal.</li>
@@ -740,6 +756,14 @@ ARTICLES += [
                 "Pour souffler : centre d'accueil de jour et court séjour pour votre proche.",
             ],
             "body": """
+<h2>Crise de démence : qui appeler ?</h2>
+<ul>
+<li><strong>Danger immédiat</strong> (chute grave, perte de connaissance, difficulté à respirer, violence) : le <a href="tel:112">112</a>.</li>
+<li><strong>Changement soudain</strong> (beaucoup plus confus, somnolent ou agité, fièvre) et votre médecin n'est pas joignable : le médecin de garde au <a href="tel:1733">1733</a> (soir, nuit, week-end et jours fériés). Lisez aussi notre guide sur le <a href="delirium-reconnaitre.html">delirium</a>.</li>
+<li><strong>Agitation ou agressivité</strong> sans danger immédiat : votre médecin traitant. Lisez notre guide sur l'<a href="agitation-demence.html">agitation</a>.</li>
+<li><strong>Besoin de conseils ou de parler</strong> : la Ligue Alzheimer au <a href="tel:080015225">0800&nbsp;15&nbsp;225</a> (gratuit) ou Télé-Accueil au <a href="tel:107">107</a>, jour et nuit.</li>
+</ul>
+
 <h2>1. Écoute et information</h2>
 <ul>
 <li><strong>Ligue Alzheimer</strong> : <a href=\"tel:080015225\">0800&nbsp;15&nbsp;225</a> (gratuit). Informations, écoute et orientation vers les activités près de chez vous.</li>
@@ -880,10 +904,10 @@ SEO = {
         "Je naaste met dementie weigert te douchen of zich te wassen? Waarom dat gebeurt en tips die echt helpen: rust, warmte, privacy en kleine stappen."),
     "wat-is-lewy-body-dementie": ("Wat is Lewy body dementie? Uitleg | Dear Larbi",
         "Lewy body dementie in gewone taal: typische klachten zoals hallucinaties en schommelingen, de diagnose, wat helpt en waar families op letten."),
-    "delier-herkennen": ("Delier bij dementie herkennen | Dear Larbi",
-        "Plots veel verwarder, suffer of onrustiger? Dat kan een delier zijn: ernstig maar vaak behandelbaar. Zo herken je het en zo handel je snel."),
+    "delier-herkennen": ("Plotse verwardheid bij dementie: delier? | Dear Larbi",
+        "Plots verward en gedesoriënteerd, of verwardheid die komt en gaat? Bij dementie kan dat een delier zijn: ernstig maar vaak behandelbaar. Zo handel je."),
     "hulp-bij-dementie-belgie": ("Hulp bij dementie in België: waar terecht? | Dear Larbi",
-        "Voor families in Vlaanderen en Brussel: de gratis Dementielijn, familiegroepen, praatcafés, expertisecentra, thuiszorg, dagopvang en kortverblijf."),
+        "Voor families in Vlaanderen en Brussel: wie bel je bij een crisis, de gratis Dementielijn, familiegroepen, praatcafés, thuiszorg en kortverblijf."),
     "zorgen-voor-jezelf-mantelzorger": ("Mantelzorger bij dementie: zorg voor jezelf | Dear Larbi",
         "Zorgen voor iemand met dementie is zwaar. Waarom zelfzorg geen luxe is, signalen van overbelasting en manieren om op adem te komen."),
     "hallucinations-demence-corps-de-lewy": ("Hallucinations et corps de Lewy : que faire ? | Dear Larbi",
@@ -896,10 +920,10 @@ SEO = {
         "Votre proche atteint de démence refuse la douche ou la toilette ? Pourquoi cela arrive et des conseils qui aident : calme, chaleur, intimité."),
     "demence-a-corps-de-lewy": ("Démence à corps de Lewy : explications | Dear Larbi",
         "La démence à corps de Lewy expliquée simplement : symptômes typiques, diagnostic, ce qui aide et les points d'attention pour les familles."),
-    "delirium-reconnaitre": ("Delirium et démence : le reconnaître | Dear Larbi",
-        "Soudain beaucoup plus confus, somnolent ou agité ? Cela peut être un delirium : grave mais souvent traitable. Comment le reconnaître et agir vite."),
+    "delirium-reconnaitre": ("Confusion soudaine et démence : delirium ? | Dear Larbi",
+        "Soudain confus et désorienté, ou une confusion qui va et vient ? Avec une démence, cela peut être un delirium : grave mais souvent traitable. Agissez vite."),
     "aide-demence-belgique": ("Aide pour la démence en Belgique | Dear Larbi",
-        "Pour les familles en Wallonie et à Bruxelles : la ligne gratuite de la Ligue Alzheimer, les Alzheimer Cafés, le répit, les centres de jour."),
+        "Pour les familles en Wallonie et à Bruxelles : qui appeler en cas de crise, la ligne gratuite de la Ligue Alzheimer, les Alzheimer Cafés, le répit."),
     "prendre-soin-de-soi-aidant": ("Aidant et démence : prendre soin de soi | Dear Larbi",
         "Accompagner une personne atteinte de démence est épuisant. Pourquoi prendre soin de soi n'est pas un luxe, les signes d'épuisement et comment souffler."),
 }
@@ -1311,4 +1335,136 @@ SEO.update({
         "Votre proche mange ou boit trop peu, ou fait des fausses routes ? Les causes et des conseils pratiques pour des repas calmes et assez boire."),
     "demence-errance-disparition": ("Errance et démence : que faire ? | Dear Larbi",
         "Votre proche erre ou part de la maison ? Pourquoi, comment sécuriser sans enfermer, et que faire tout de suite en cas de disparition."),
+})
+
+
+# ---------------------------------------------------------------- guide 12: Lewy body life expectancy and treatment
+SRC.update({
+    "nhs_dlb_main2": ("NHS — Dementia with Lewy bodies (outlook)", "https://www.nhs.uk/conditions/dementia-with-lewy-bodies/"),
+    "medline_dlb": ("MedlinePlus Genetics — Dementia with Lewy bodies", "https://medlineplus.gov/genetics/condition/dementia-with-lewy-bodies/"),
+    "dlb_meta": ("Mueller et al. — Survival in DLB vs Alzheimer's disease: meta-analysis (University of Cambridge)", "https://neuroscience.cam.ac.uk/publications/survival-time-and-differences-between-dementia-with-lewy-bodies-and-alzheimers-disease-following-diagnosis-a-metaanalysis-of-longitudinal-studies"),
+    "lbda_treat": ("Lewy Body Dementia Association — Treatment options", "https://lbda.org/treatment-options"),
+    "be_1733": ("FOD Volksgezondheid / SPF Santé — 1733: huisarts van wacht / médecin de garde", "https://www.health.belgium.be/en/health/need-call-doctor-call-1733"),
+})
+
+ARTICLES += [
+    {
+        "id": "lbd_outlook",
+        "sources": ["nhs_dlb_main2", "medline_dlb", "dlb_meta", "lbda_treat", "nhs_dlb"],
+        "nl": {
+            "slug": "lewy-body-dementie-levensverwachting-behandeling",
+            "title": "Lewy body dementie: levensverwachting en behandeling",
+            "short": "Levensverwachting en behandeling",
+            "desc": "Hoe lang leeft iemand met Lewy body dementie, en welke behandeling helpt? Eerlijke cijfers, wat het verloop beïnvloedt, welke medicijnen en therapieën helpen en welke je beter vermijdt.",
+            "lead": "Na de diagnose willen veel families twee dingen weten: hoeveel tijd is er nog, en wat kunnen we doen? Een eerlijk antwoord, zonder valse hoop en zonder je de moed te ontnemen.",
+            "quick": [
+                "Gemiddeld leven mensen nog ongeveer 5 tot 7 jaar na de diagnose, maar de verschillen zijn groot: sommigen leven veel langer.",
+                "Er is nog geen medicijn dat de ziekte afremt, maar behandeling kan klachten jarenlang verlichten.",
+                "Cholinesteraseremmers zoals rivastigmine en donepezil zijn de eerste keuze bij problemen met denken, verwardheid en hallucinaties.",
+                "Klassieke antipsychotica zoals haloperidol kunnen bij Lewy body dementie ernstige reacties geven: vermijd ze.",
+                "Bewegen, kinesitherapie, logopedie en vooruit plannen zijn even belangrijk als medicijnen.",
+            ],
+            "body": """
+<h2>Hoe lang leeft iemand met Lewy body dementie?</h2>
+<p>Dat kan niemand precies voorspellen. Gemiddeld leven mensen nog ongeveer <strong>5 tot 7 jaar na de diagnose</strong>, maar dat is een gemiddelde: sommigen leven korter, anderen veel langer. Hoe snel de ziekte verergert, verschilt sterk van persoon tot persoon.</p>
+<p>Gemiddeld verloopt Lewy body dementie wel iets sneller dan alzheimer. In een grote analyse van 11 studies was de gemiddelde overleving na de diagnose ongeveer 4 jaar bij Lewy body dementie, tegenover ongeveer 5,5 jaar bij alzheimer. Zulke cijfers gaan over groepen, niet over jouw naaste.</p>
+
+<h2>Wat beïnvloedt het verloop?</h2>
+<ul>
+<li><strong>Leeftijd en algemene gezondheid</strong> bij de diagnose, en andere ziektes zoals hart- of longproblemen.</li>
+<li><strong>Vallen</strong>: door stijfheid, lage bloeddruk bij het rechtstaan en wisselende alertheid vallen mensen met Lewy body dementie vaak. Een val met een breuk is vaak een keerpunt.</li>
+<li><strong>Verslikken en longontsteking</strong>: verslikken kan tot een longontsteking leiden. Lees onze gids over <a href="dementie-eten-drinken.html">eten en drinken</a>.</li>
+<li><strong>Verkeerde medicijnen</strong>: sommige kalmeermiddelen kunnen een ernstige, soms blijvende verslechtering geven.</li>
+<li><strong>Infecties en delier</strong>: een plotse verslechtering heeft vaak een behandelbare oorzaak. Lees onze gids over <a href="delier-herkennen.html">delier</a>.</li>
+</ul>
+<p>Op veel van die punten kun je zelf iets doen. Goede zorg verandert niet altijd hoe lang iemand leeft, maar wel <strong>hoe goed</strong>.</p>
+
+<h2>Welke behandeling helpt?</h2>
+<p>Er is nog <strong>geen medicijn dat Lewy body dementie geneest of afremt</strong>. De behandeling richt zich op de klachten, en dat kan voor veel mensen jarenlang verschil maken. De arts, vaak een neuroloog of geriater, maakt samen met jullie een zorgplan.</p>
+<h3>Medicijnen</h3>
+<ul>
+<li><strong>Denken, verwardheid en hallucinaties</strong>: cholinesteraseremmers (rivastigmine, donepezil, galantamine) zijn de eerste keuze. Bij sommige mensen helpen ze ook tegen hallucinaties en slaperigheid overdag. Mogelijke bijwerkingen: misselijkheid, diarree, hoofdpijn en spierkrampen. Memantine is een mogelijkheid als die middelen niet verdragen worden.</li>
+<li><strong>Bewegen</strong>: levodopa kan stijfheid en traagheid verminderen, maar kan hallucinaties en verwardheid verergeren. De arts zoekt de laagste dosis die helpt; soms is niet behandelen beter.</li>
+<li><strong>Dromen uitbeelden in de slaap</strong> (slaan, schoppen of roepen): dit reageert vaak goed op behandeling, bijvoorbeeld met melatonine.</li>
+<li><strong>Hallucinaties die geen last geven</strong> hoeven niet altijd behandeld te worden. Lees onze gids over <a href="hallucinaties-lewy-body-dementie.html">hallucinaties</a>.</li>
+</ul>
+<h3>Let op met antipsychotica</h3>
+<p>Mensen met Lewy body dementie zijn <strong>zeer gevoelig voor antipsychotica</strong>. Tot de helft kan er ernstig op reageren: meer verwardheid, sterke sufheid of stijfheid die soms blijvend is. Klassieke middelen zoals <strong>haloperidol</strong> moeten vermeden worden. Vertel elke arts, ook in het ziekenhuis of op de spoed, dat je naaste Lewy body dementie heeft. Lees ook onze gids over <a href="medicijnen-lewy-body-dementie.html">medicijnen bij Lewy body dementie</a>.</p>
+<h3>Zonder medicijnen</h3>
+<ul>
+<li><strong>Kinesitherapie en dagelijks bewegen</strong> voor evenwicht en kracht, en om vallen te voorkomen.</li>
+<li><strong>Ergotherapie</strong> om het huis veiliger te maken en dagelijkse dingen zo lang mogelijk zelf te doen.</li>
+<li><strong>Logopedie</strong> bij problemen met spreken of slikken.</li>
+<li><strong>Muziek, bezigheid en contact</strong> voor de stemming en het welzijn.</li>
+<li><strong>Steun voor jou</strong> als mantelzorger. Lees onze gids over <a href="zorgen-voor-jezelf-mantelzorger.html">zorgen voor jezelf</a>.</li>
+</ul>
+
+<h2>Vooruit plannen</h2>
+<p>Praat op tijd, zolang je naaste nog mee kan beslissen, over wat belangrijk is: waar wil hij of zij verzorgd worden, wat moet er gebeuren bij een ernstige val of longontsteking, en wie beslist als het zelf niet meer lukt. Leg dat vast bij de huisarts. Dat neemt later veel twijfel en schuldgevoel weg.</p>
+""",
+            "doctor": "<p>Bel <strong>dezelfde dag</strong> de huisarts bij een plotse verslechtering, koorts, vaak verslikken of een val. Bel <strong>meteen</strong> een arts of <a href=\"#help-t\">het noodnummer</a> bij hoge koorts met spierstijfheid na een nieuw kalmeermiddel: dat kan een ernstige reactie op een antipsychoticum zijn.</p>",
+            "app": "<p>In het tabblad <strong>Medicatie</strong> van Dear Larbi houd je bij welke medicijnen je naaste neemt, en in het <strong>dagboek</strong> wat er verandert. Met <strong>Samenvatting voor de arts</strong> maak je daar een kort overzicht van voor het volgende bezoek. De <strong>alarmkaart</strong> waarschuwt bij Lewy body dementie automatisch voor antipsychotica, zodat ook een onbekende arts het meteen weet.</p>",
+        },
+        "fr": {
+            "slug": "demence-corps-de-lewy-esperance-de-vie-traitement",
+            "title": "Démence à corps de Lewy : espérance de vie et traitement",
+            "short": "Espérance de vie et traitement",
+            "desc": "Combien de temps vit-on avec une démence à corps de Lewy, et quel traitement aide ? Des chiffres honnêtes, ce qui influence l'évolution, les médicaments et thérapies qui aident et ceux à éviter.",
+            "lead": "Après le diagnostic, beaucoup de familles veulent savoir deux choses : combien de temps reste-t-il, et que pouvons-nous faire ? Une réponse honnête, sans faux espoirs et sans vous décourager.",
+            "quick": [
+                "En moyenne, les personnes vivent environ 5 à 7 ans après le diagnostic, mais les différences sont grandes : certaines vivent beaucoup plus longtemps.",
+                "Aucun médicament ne ralentit encore la maladie, mais le traitement peut soulager les symptômes pendant des années.",
+                "Les inhibiteurs de la cholinestérase comme la rivastigmine et le donépézil sont le premier choix pour la pensée, la confusion et les hallucinations.",
+                "Les antipsychotiques classiques comme l'halopéridol peuvent provoquer des réactions graves dans la démence à corps de Lewy : évitez-les.",
+                "Bouger, la kinésithérapie, la logopédie et l'anticipation comptent autant que les médicaments.",
+            ],
+            "body": """
+<h2>Combien de temps vit-on avec une démence à corps de Lewy ?</h2>
+<p>Personne ne peut le prédire avec précision. En moyenne, les personnes vivent encore environ <strong>5 à 7 ans après le diagnostic</strong>, mais c'est une moyenne : certaines vivent moins longtemps, d'autres beaucoup plus. La vitesse d'évolution varie fortement d'une personne à l'autre.</p>
+<p>En moyenne, la démence à corps de Lewy évolue un peu plus vite que la maladie d'Alzheimer. Dans une grande analyse de 11 études, la survie moyenne après le diagnostic était d'environ 4 ans pour la démence à corps de Lewy, contre environ 5,5 ans pour Alzheimer. Ces chiffres concernent des groupes, pas votre proche.</p>
+
+<h2>Qu'est-ce qui influence l'évolution ?</h2>
+<ul>
+<li><strong>L'âge et l'état de santé général</strong> au moment du diagnostic, et d'autres maladies comme des problèmes cardiaques ou pulmonaires.</li>
+<li><strong>Les chutes</strong> : à cause de la raideur, de la tension basse en se levant et de la vigilance qui varie, les personnes atteintes tombent souvent. Une chute avec fracture est souvent un tournant.</li>
+<li><strong>Les fausses routes et la pneumonie</strong> : avaler de travers peut mener à une pneumonie. Lisez notre guide sur <a href="demence-manger-boire.html">manger et boire</a>.</li>
+<li><strong>De mauvais médicaments</strong> : certains calmants peuvent provoquer une aggravation grave, parfois durable.</li>
+<li><strong>Les infections et le delirium</strong> : une aggravation soudaine a souvent une cause traitable. Lisez notre guide sur le <a href="delirium-reconnaitre.html">delirium</a>.</li>
+</ul>
+<p>Vous pouvez agir sur beaucoup de ces points. De bons soins ne changent pas toujours la durée de vie, mais bien <strong>la qualité de vie</strong>.</p>
+
+<h2>Quel traitement aide ?</h2>
+<p>Il n'existe encore <strong>aucun médicament qui guérit ou ralentit la démence à corps de Lewy</strong>. Le traitement vise les symptômes, et cela peut faire une différence pendant des années. Le médecin, souvent un neurologue ou un gériatre, établit avec vous un plan de soins.</p>
+<h3>Médicaments</h3>
+<ul>
+<li><strong>Pensée, confusion et hallucinations</strong> : les inhibiteurs de la cholinestérase (rivastigmine, donépézil, galantamine) sont le premier choix. Chez certaines personnes, ils aident aussi contre les hallucinations et la somnolence en journée. Effets indésirables possibles : nausées, diarrhée, maux de tête et crampes. La mémantine est une option si ces médicaments ne sont pas tolérés.</li>
+<li><strong>Les mouvements</strong> : la lévodopa peut réduire la raideur et la lenteur, mais peut aggraver les hallucinations et la confusion. Le médecin cherche la plus petite dose efficace ; parfois, mieux vaut ne pas traiter.</li>
+<li><strong>Rêves vécus pendant le sommeil</strong> (frapper, donner des coups, crier) : cela répond souvent bien au traitement, par exemple à la mélatonine.</li>
+<li><strong>Les hallucinations qui ne dérangent pas</strong> ne doivent pas toujours être traitées. Lisez notre guide sur les <a href="hallucinations-demence-corps-de-lewy.html">hallucinations</a>.</li>
+</ul>
+<h3>Attention aux antipsychotiques</h3>
+<p>Les personnes atteintes de démence à corps de Lewy sont <strong>très sensibles aux antipsychotiques</strong>. Jusqu'à la moitié peut avoir une réaction grave : plus de confusion, une forte somnolence ou une raideur parfois durable. Les médicaments classiques comme l'<strong>halopéridol</strong> doivent être évités. Dites à chaque médecin, aussi à l'hôpital ou aux urgences, que votre proche a une démence à corps de Lewy. Lisez aussi notre guide sur les <a href="medicaments-demence-corps-de-lewy.html">médicaments et la démence à corps de Lewy</a>.</p>
+<h3>Sans médicaments</h3>
+<ul>
+<li><strong>Kinésithérapie et mouvement chaque jour</strong> pour l'équilibre et la force, et pour éviter les chutes.</li>
+<li><strong>Ergothérapie</strong> pour sécuriser la maison et garder le plus longtemps possible les gestes du quotidien.</li>
+<li><strong>Logopédie</strong> en cas de difficultés à parler ou à avaler.</li>
+<li><strong>Musique, activités et contacts</strong> pour l'humeur et le bien-être.</li>
+<li><strong>Du soutien pour vous</strong>, en tant qu'aidant. Lisez notre guide pour <a href="prendre-soin-de-soi-aidant.html">prendre soin de soi</a>.</li>
+</ul>
+
+<h2>Anticiper</h2>
+<p>Parlez à temps, tant que votre proche peut encore participer aux décisions, de ce qui compte : où veut-il ou elle être soigné, que faire en cas de chute grave ou de pneumonie, et qui décide quand ce n'est plus possible soi-même. Notez-le chez le médecin traitant. Cela évite plus tard beaucoup de doutes et de culpabilité.</p>
+""",
+            "doctor": "<p>Appelez le médecin traitant <strong>le jour même</strong> en cas d'aggravation soudaine, de fièvre, de fausses routes fréquentes ou de chute. Appelez <strong>tout de suite</strong> un médecin ou <a href=\"#help-t\">le numéro d'urgence</a> en cas de forte fièvre avec raideur musculaire après un nouveau calmant : cela peut être une réaction grave à un antipsychotique.</p>",
+            "app": "<p>Dans l'onglet <strong>Médicaments</strong> de Dear Larbi, vous suivez les médicaments de votre proche, et dans le <strong>journal</strong> ce qui change. Le <strong>résumé pour le médecin</strong> en fait un court aperçu pour la prochaine visite. La <strong>carte d'alerte</strong> avertit automatiquement du risque des antipsychotiques en cas de démence à corps de Lewy, pour qu'un médecin inconnu le sache tout de suite.</p>",
+        },
+    },
+]
+
+SEO.update({
+    "lewy-body-dementie-levensverwachting-behandeling": ("Lewy body dementie: levensverwachting | Dear Larbi",
+        "Hoe lang leeft iemand met Lewy body dementie en welke behandeling helpt? Eerlijke cijfers, medicijnen, therapieën en wat je beter vermijdt."),
+    "demence-corps-de-lewy-esperance-de-vie-traitement": ("Corps de Lewy : espérance de vie | Dear Larbi",
+        "Combien de temps vit-on avec une démence à corps de Lewy, et quel traitement aide ? Chiffres honnêtes, médicaments, thérapies et pièges à éviter."),
 })
