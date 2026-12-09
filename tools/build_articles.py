@@ -44,6 +44,7 @@ T = {
     "nl": {
         "guides": "Gidsen", "guides_title": "Praktische gidsen bij dementie",
         "guides_lead": "Korte, duidelijke antwoorden op vragen die families elke dag stellen. Gebaseerd op betrouwbare bronnen, in gewone taal.",
+        "guides_desc": "Gratis gidsen in gewone taal voor families met dementie: Lewy body, onrust, slaap, dwalen, eten, wassen, delier en steun voor mantelzorgers.",
         "home": "Home", "quick": "Kort antwoord", "doctor": "Wanneer bel je de arts?", "app": "Zo helpt Dear Larbi",
         "open": "Open de gratis app", "sources": "Bronnen", "updated": "Bijgewerkt op {date}",
         "related": "Lees ook", "help": "Hulp en een luisterend oor", "read": "Lees de gids",
@@ -57,6 +58,7 @@ T = {
     "fr": {
         "guides": "Guides", "guides_title": "Guides pratiques sur la démence",
         "guides_lead": "Des réponses courtes et claires aux questions que les familles se posent chaque jour. Fondées sur des sources fiables, en mots simples.",
+        "guides_desc": "Guides gratuits et clairs pour les familles face à la démence : Lewy body, agitation, sommeil, errance, repas, toilette, delirium et aidants.",
         "home": "Accueil", "quick": "En bref", "doctor": "Quand appeler le médecin ?", "app": "Comment Dear Larbi vous aide",
         "open": "Ouvrir l'application gratuite", "sources": "Sources", "updated": "Mis à jour le {date}",
         "related": "À lire aussi", "help": "Aide et écoute", "read": "Lire le guide",
@@ -71,6 +73,7 @@ T = {
 T["en"] = {
     "guides": "Guides", "guides_title": "Practical dementia guides",
     "guides_lead": "Short, clear answers to questions families ask every day. Based on reliable sources, in plain language.",
+        "guides_desc": "Free, plain-language guides for families living with dementia: Lewy body, agitation, sleep, wandering, eating, washing, delirium and carers.",
     "home": "Home", "quick": "In short", "doctor": "When should you call the doctor?", "app": "How Dear Larbi helps",
     "open": "Open the free app", "sources": "Sources", "updated": "Updated {date}",
     "related": "Read also", "help": "Help and someone to listen", "read": "Read the guide",
@@ -84,6 +87,7 @@ T["en"] = {
 T["ar"] = {
     "guides": "الأدلة", "guides_title": "أدلة عملية حول الخرف",
     "guides_lead": "إجابات قصيرة وواضحة عن الأسئلة التي تطرحها العائلات كل يوم. مبنية على مصادر موثوقة، وبلغة بسيطة.",
+        "guides_desc": "أدلة مجانية بلغة بسيطة لعائلات مرضى الخرف: خرف أجسام ليوي، والهياج، والنوم، والتجوّل، والأكل، والاستحمام، والهذيان، ودعم مقدّمي الرعاية.",
     "home": "الرئيسية", "quick": "باختصار", "doctor": "متى تتصل بالطبيب؟", "app": "كيف يساعدك Dear Larbi",
     "open": "افتح التطبيق المجاني", "sources": "المصادر", "updated": "آخر تحديث: {date}",
     "related": "اقرأ أيضًا", "help": "المساعدة ومن يستمع إليك", "read": "اقرأ الدليل",
@@ -329,7 +333,7 @@ def index_page(lang):
     </aside>
   </main>
 """
-    return head(lang, f"{t['guides_title']} | Dear Larbi", t["guides_lead"], canonical, alternates, ld) + header(lang, lang_links_for()) + body + footer(lang)
+    return head(lang, f"{t['guides_title']} | Dear Larbi", t["guides_desc"], canonical, alternates, ld) + header(lang, lang_links_for()) + body + footer(lang)
 
 
 def sitemap_entries():
@@ -369,7 +373,30 @@ def write_home_block():
     p.write_text(s2, encoding="utf-8")
 
 
+def write_llms_txt():
+    """/llms.txt: a plain summary with links, for AI assistants and answer engines."""
+    lines = [
+        "# Dear Larbi",
+        "",
+        "> Free companion app and plain-language guides for people living with dementia and the families who care for them. "
+        "In English, Dutch, French and Arabic. Made by Said Amghar in memory of his father Larbi. "
+        "Information and support, not medical advice.",
+        "",
+        "- App: https://dearlarbi.com/app/",
+        "- Privacy: https://dearlarbi.com/privacy.html (no cookies, no trackers)",
+        "- Contact: hello@dearlarbi.com",
+        "",
+        "## Guides (English)",
+        "",
+    ]
+    lines += [f"- [{a['en']['title']}]({url('en', a['en']['slug'])}): {a['en']['desc']}" for a in ARTICLES]
+    lines += ["", "## Other languages", ""]
+    lines += [f"- {NAMES[l]}: {url(l)}" for l in LANGS if l != "en"]
+    (ROOT / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def build():
+    write_llms_txt()
     for lang in LANGS:
         d = ROOT / home(lang).strip("/") / DIR[lang]
         d.mkdir(parents=True, exist_ok=True)

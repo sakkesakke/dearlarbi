@@ -1,0 +1,28 @@
+# Dear Larbi
+
+> Free companion app and plain-language guides for people living with dementia and the families who care for them. In English, Dutch, French and Arabic. Made by Said Amghar in memory of his father Larbi. Information and support, not medical advice.
+
+- App: https://dearlarbi.com/app/
+- Privacy: https://dearlarbi.com/privacy.html (no cookies, no trackers)
+- Contact: hello@dearlarbi.com
+
+## Guides (English)
+
+- [Hallucinations in Lewy body dementia: what can you do?](https://dearlarbi.com/guides/lewy-body-dementia-hallucinations.html): Does your loved one see people or animals that are not there? Why hallucinations are so common in Lewy body dementia, how to respond calmly and when to call the doctor.
+- [Lewy body dementia and medicines: why antipsychotics can be dangerous](https://dearlarbi.com/guides/lewy-body-dementia-medication.html): People with Lewy body dementia can react severely to antipsychotics such as haloperidol. What families need to know, what to watch for and how to protect your loved one, also in hospital.
+- [Agitation and aggression in dementia: look for the cause first](https://dearlarbi.com/guides/dementia-agitation-aggression.html): Is your loved one with dementia suddenly restless, angry or aggressive? Often pain, an infection, noise or boredom is behind it. How to find the cause, what helps in the moment and when to call the doctor.
+- [Someone with dementia refuses to wash: what helps?](https://dearlarbi.com/guides/dementia-refuses-to-wash.html): Does your loved one with dementia refuse to shower or wash? Why this often happens and practical tips that really help: calm, warmth, privacy and small steps.
+- [What is Lewy body dementia? An explanation for families](https://dearlarbi.com/guides/what-is-lewy-body-dementia.html): Lewy body dementia explained in plain language: the typical symptoms (hallucinations, fluctuations, movement, sleep), how it is diagnosed, what helps and what families should watch for.
+- [Delirium in dementia: sudden confusion that comes and goes](https://dearlarbi.com/guides/dementia-delirium-sudden-confusion.html): Is your loved one with dementia suddenly much more confused, disoriented or drowsy, sometimes with confusion that comes and goes? It may be delirium: serious but often treatable. How to recognise it and act quickly.
+- [Dementia help in Belgium: where can you turn?](https://dearlarbi.com/guides/dementia-help-belgium.html): An overview for families across Belgium: free dementia helplines, family groups and Alzheimer Cafés, expertise centres, home nursing, respite at home, day care and short stays. Where do you start?
+- [Looking after yourself as a dementia carer](https://dearlarbi.com/guides/carer-looking-after-yourself.html): Caring for someone with dementia is hard. Why looking after yourself is not a luxury, signs that it is becoming too much, and small and big ways to catch your breath.
+- [Sleep problems in dementia: what helps at night?](https://dearlarbi.com/guides/dementia-sleep-problems-night.html): Is your loved one with dementia sleeping badly, awake at night or restless when it gets dark? Possible causes and tips that help, without reaching for sleeping pills first.
+- [Dementia and eating and drinking: too little, forgetting or choking](https://dearlarbi.com/guides/dementia-eating-drinking.html): Is your loved one with dementia eating or drinking too little, forgetting to eat or choking? Possible causes and practical tips for calm meals and drinking enough.
+- [Wandering in dementia: staying safe and what to do if someone goes missing](https://dearlarbi.com/guides/dementia-wandering-going-missing.html): Does your loved one with dementia wander or walk off? Why it happens, how to make it safer without locking them in, and what to do straight away if they go missing.
+- [Lewy body dementia: life expectancy and treatment](https://dearlarbi.com/guides/lewy-body-dementia-life-expectancy-treatment.html): How long do people live with Lewy body dementia, and which treatment helps? Honest figures, what affects the course, which medicines and therapies help and which to avoid.
+
+## Other languages
+
+- Nederlands: https://dearlarbi.com/nl/gids/
+- Français: https://dearlarbi.com/fr/guide/
+- العربية: https://dearlarbi.com/ar/guides/
