@@ -17,7 +17,7 @@ SITE = "https://dearlarbi.com"
 LANGS = ["en", "nl", "fr", "ar"]
 RTL = {"ar"}
 OG_LOCALE = {"en": "en_GB", "nl": "nl_BE", "fr": "fr_BE", "ar": "ar_MA"}
-TODAY = "2026-12-01"
+TODAY = "2026-12-09"
 
 # Titles and descriptions written for search (kept under ~60 / ~160 characters where possible).
 META = {

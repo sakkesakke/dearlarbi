@@ -23,7 +23,7 @@ LOCAL_ONLY = {"belgium"}  # guides about one country keep that country's emergen
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://dearlarbi.com"
-DATE = "2026-12-01"
+DATE = "2026-12-09"
 MONTHS = {
     "nl": "januari februari maart april mei juni juli augustus september oktober november december".split(),
     "fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split(),
