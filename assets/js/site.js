@@ -118,6 +118,7 @@
 
   /* ---------- Gentle reveal ---------- */
   function reveal() {
+    if (matchMedia("(max-width: 760px)").matches) return;
     const items = document.querySelectorAll(".feature, .panel, .line, .principles li, .letter-card");
     if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const io = new IntersectionObserver((entries) => {
@@ -170,6 +171,10 @@
 
   /* ---------- Start ---------- */
   if (routeVisitor()) return;
+  // Carry the current page language into first-time setup, including new tabs.
+  document.querySelectorAll('a[href="/app/"]').forEach(link => {
+    link.search = '?lang=' + current;
+  });
   const select = document.getElementById("lang");
   if (select) {
     select.value = current;
