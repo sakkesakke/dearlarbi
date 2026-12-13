@@ -1,46 +1,50 @@
-/* Dear Larbi app — service worker. Offline-first for the app shell, network-first for the page itself. */
-const VERSION = "dl-app-v1";
-const SHELL = [
-  "./",
-  "./index.html",
-  "./web.js",
-  "./qrcode.min.js",
-  "./manifest.webmanifest",
+// Cache a complete version together. Keep the previous version if installation fails.
+const VERSION = "dl-app-v2";
+const CORE = ["./index.html", "./care.js", "./web.js", "./qrcode.min.js", "./manifest.webmanifest"];
+const OPTIONAL = [
   "/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2",
   "/assets/fonts/atkinson-hyperlegible-latin-700-normal.woff2",
-  "/assets/brand/icon-192.png",
-  "/assets/brand/apple-touch-icon.png",
-  "/assets/brand/favicon.svg"
+  "/assets/brand/icon-192.png", "/assets/brand/apple-touch-icon.png", "/assets/brand/favicon.svg"
 ];
+const address = path => new URL(path, self.location.href).href;
+const files = new Set([...CORE,...OPTIONAL].map(address));
 
-self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+self.addEventListener("install", event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(VERSION);
+    await cache.addAll(CORE.map(path => new Request(address(path), {cache:"reload"})));
+    await Promise.allSettled(OPTIONAL.map(path => cache.add(path)));
+    await self.skipWaiting();
+  })());
 });
-
-self.addEventListener("activate", (e) => {
-  e.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("dl-app-") && k !== VERSION).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+self.addEventListener("activate", event => {
+  event.waitUntil((async () => {
+    const old = (await caches.keys()).filter(k => k.startsWith("dl-app-") && k !== VERSION);
+    await Promise.all(old.map(k => caches.delete(k)));
+    await self.clients.claim();
+  })());
 });
-
-self.addEventListener("fetch", (e) => {
-  const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  if (req.mode === "navigate") {
-    // Page: try the network for the newest version, fall back to the cached app.
-    e.respondWith(
-      fetch(req)
-        .then((res) => { const copy = res.clone(); caches.open(VERSION).then((c) => c.put("./index.html", copy)); return res; })
-        .catch(() => caches.match("./index.html"))
-    );
-    return;
-  }
-  e.respondWith(
-    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-      if (res.ok) { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); }
-      return res;
-    }))
-  );
+self.addEventListener("fetch", event => {
+  const request = event.request;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin) return;
+  const page = request.mode === "navigate" && [address("./"),address("./index.html")].includes(url.origin + url.pathname);
+  if (!page && !files.has(url.href)) return;
+  event.respondWith((async () => {
+    const cache = await caches.open(VERSION);
+    const key = page ? address("./index.html") : request;
+    const cached = await cache.match(key);
+    if (cached && !page) return cached;
+    try {
+      const response = await fetch(request);
+      if (!response.ok || response.redirected) return cached || response;
+      if (!page || response.headers.get("content-type")?.includes("text/html")) {
+        await cache.put(key,response.clone()).catch(()=>{});
+      }
+      return response;
+    } catch (error) {
+      if (cached) return cached;
+      throw error;
+    }
+  })());
 });
