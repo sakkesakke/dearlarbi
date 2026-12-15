@@ -65,9 +65,9 @@ T = {
         "related": "À lire aussi", "help": "Aide et écoute", "read": "Lire le guide",
         "disclaimer": "Ces informations ne remplacent pas l'avis d'un médecin, d'un pharmacien ou d'un infirmier. Ne commencez, n'arrêtez et ne modifiez jamais un médicament vous-même.",
         "story": "L'histoire de Larbi", "appnav": "L'application", "helpnav": "Aide immédiate", "openShort": "Ouvrir l'app",
-        "owner": "Dear Larbi est créé et détenu par", "owner_name": "Said Amghar", "owner_end": ".",
+        "owner": "Dear Larbi a été créé par", "owner_name": "Said Amghar", "owner_end": ", qui en est le propriétaire.",
         "fine": "Dear Larbi offre information et soutien, pas d'avis médical. Consultez toujours un médecin ou un pharmacien pour la santé et les médicaments. © 2026 Said Amghar.",
-        "privacy": "Confidentialité", "skip": "Aller au contenu", "lang": "Langue", "memory": "En mémoire affectueuse de Larbi, et pour chaque famille qui suit ce chemin.",
+        "privacy": "Confidentialité", "skip": "Aller au contenu", "lang": "Langue", "memory": "À la douce mémoire de Larbi, et pour chaque famille qui vit la même épreuve.",
         "also": "Aussi en",
     },
 }
