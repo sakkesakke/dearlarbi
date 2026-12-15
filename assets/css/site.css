@@ -333,3 +333,17 @@ html[lang="ar"] .memory { font-family: "Naskh", serif; font-style: normal; }
 @media (max-width: 760px) {
   .site-header { background: var(--paper); backdrop-filter: none; }
 }
+
+/* Activity pack (/activities/): one activity per printed page */
+.activity { border-top: 1px solid var(--line); margin-top: 2.5rem; }
+.activity h3 { font-size: 1.05em; font-weight: 700; margin: 1.2rem 0 .3rem; }
+.activity .safe { background: #fff6d9; color: #2a2100; border: 1px solid #f0dc9a; border-radius: var(--radius); padding: .9rem 1.1rem; }
+.guide-body .pairs { list-style: none; padding: 0; font-size: 1.2rem; }
+@media print {
+  .skip, .site-header, .site-footer, .sources, .no-print { display: none; }
+  body, .guide { background: #fff; color: #000; padding: 0; max-width: none; }
+  .activity { break-before: page; border: 0; margin: 0; font-size: 16pt; }
+  .quick { font-size: 15pt; padding: 0; background: none; }
+  .activity .form-note { font-size: 14pt; }
+  .guide-body .pairs { font-size: 20pt; }
+}

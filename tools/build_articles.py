@@ -383,6 +383,7 @@ def write_llms_txt():
         "Information and support, not medical advice.",
         "",
         "- App: https://dearlarbi.com/app/",
+        "- Free activity pack for care homes: https://dearlarbi.com/activities/",
         "- Privacy: https://dearlarbi.com/privacy.html (no cookies, no trackers)",
         "- Contact: hello@dearlarbi.com",
         "",
