@@ -37,7 +37,7 @@
       "pv.h6": "L'application",
       "pv.p6": "L'application Dear Larbi sur dearlarbi.com/app conserve tout ce que vous saisissez, y compris les données de santé, uniquement sur votre propre appareil, dans votre navigateur. Rien ne nous est envoyé et nous ne pouvons pas le voir. Une sauvegarde que vous faites vous-même reste chez vous. Les données de santé ne sont jamais vendues ni utilisées pour la publicité.",
       "pv.h7": "Qui sommes-nous",
-      "pv.p7": "Dear Larbi est créé et détenu par Said Amghar, Belgique. Contact : hello@dearlarbi.com.",
+      "pv.p7": "Dear Larbi a été créé par Said Amghar (Belgique), qui en est le propriétaire. Contact : hello@dearlarbi.com.",
       "pv.updated": "Dernière mise à jour : 29 novembre 2026.",
       "pv.back": "Retour à Dear Larbi"
     },
