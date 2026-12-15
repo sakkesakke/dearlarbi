@@ -52,7 +52,7 @@ def page(lang):
     <header class="guide-head">
       <h1>{esc(p['title'])}</h1>
       <p class="lead">{esc(p['lead'])}</p>
-      <p class="no-print"><button class="btn btn-primary" type="button" data-print>{p['print']}</button></p>
+      <p class="cta-row no-print"><button class="btn btn-primary" type="button" data-print>{p['print']}</button> <a class="btn btn-ghost" href="#offer">{p['offer_t']}</a></p>
     </header>
     <section class="quick">
       <h2>{p['before_t']}</h2>
@@ -61,7 +61,7 @@ def page(lang):
     </section>
     <div class="guide-body">
 {"".join(activity(a, p, lang) for a in p['acts'])}    </div>
-    <section class="box box-app no-print">
+    <section class="box box-app no-print" id="offer">
       <h2>{p['offer_t']}</h2>
       <p>{esc(p['offer'])}</p>
       <p><a class="btn btn-primary" href="mailto:hello@dearlarbi.com?subject={quote(p['subject'])}">{p['offer_cta']}</a></p>
