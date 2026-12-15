@@ -8,6 +8,7 @@ import html
 import json
 from pathlib import Path
 
+from activities_content import PACK
 from articles_content import ARTICLES, SEO, SRC
 from articles_content_en_ar import EN_AR
 
@@ -199,6 +200,7 @@ def footer(lang):
         <ul>
           <li><a href="{home(lang)}#story">{t['story']}</a></li>
           <li><a href="{home(lang)}{DIR[lang]}/">{t['guides']}</a></li>
+          <li><a href="{home(lang)}{PACK[lang]['path']}/">{PACK[lang]['nav']}</a></li>
           <li><a href="/app/">{t['appnav']}</a></li>
         </ul>
         <ul>
