@@ -186,7 +186,7 @@ def build():
             soup.html["lang"] = lang
             soup.html["dir"] = "rtl" if lang in RTL else "ltr"
             translate(soup, lang, dicts)
-            for a in soup.select('a[data-i18n="for.c.4"]'):
+            for a in soup.select('a[href="/activities/"]'):
                 a["href"] = activities_path(lang)
             set_head(soup, page, lang, dicts, 1)
             set_switcher(soup, page)

@@ -32,7 +32,7 @@ PACK = {
         "offer": "We are finding out whether care homes want a new pack each month, in English, Dutch, French and Arabic. The planned price is €29 a month per home. Families keep using Dear Larbi for free.",
         "offer_cta": "Yes, I'm interested", "offer_note": "This opens an email to hello@dearlarbi.com. Please don't include any details about residents.",
         "subject": "Monthly activity pack for our care home",
-        "home_link": "Free activity pack to print",
+        "home_link": "For care homes: free activities to print", "nav": "Activities",
         "acts": [
             {"t": "The scent table", "m": "20 minutes · 2 to 6 people", "need": "Fresh mint, orange peel, coffee beans and a cinnamon stick, each in its own small bowl.",
              "steps": ["Show one bowl at a time and smell it yourself first.", "Offer the bowl and wait. Give people time.", "Ask an open question: \"What does this make you think of?\"", "Let people share, smile or simply enjoy the scent."],
@@ -77,7 +77,7 @@ PACK = {
         "offer": "We onderzoeken of woonzorgcentra elke maand een nieuw pakket willen, in het Nederlands, Frans, Engels en Arabisch. De geplande prijs is €29 per maand per woonzorgcentrum. Voor families blijft Dear Larbi gratis.",
         "offer_cta": "Ja, ik heb interesse", "offer_note": "Dit opent een e-mail naar hello@dearlarbi.com. Zet er geen gegevens van bewoners in.",
         "subject": "Maandelijks activiteitenpakket voor ons woonzorgcentrum",
-        "home_link": "Gratis activiteitenpakket om te printen",
+        "home_link": "Voor woonzorgcentra: gratis activiteiten om te printen", "nav": "Activiteiten",
         "acts": [
             {"t": "De geurentafel", "m": "20 minuten · 2 tot 6 mensen", "need": "Verse munt, sinaasappelschil, koffiebonen en een kaneelstokje, elk in een eigen kommetje.",
              "steps": ["Toon één kommetje tegelijk en ruik er eerst zelf aan.", "Bied het kommetje aan en wacht. Geef mensen de tijd.", "Stel een open vraag: \"Waar doet dit je aan denken?\"", "Laat mensen vertellen, glimlachen of gewoon van de geur genieten."],
@@ -122,7 +122,7 @@ PACK = {
         "offer": "Nous cherchons à savoir si les maisons de repos souhaitent un nouveau dossier chaque mois, en français, néerlandais, anglais et arabe. Le prix prévu est de 29 € par mois et par établissement. Dear Larbi reste gratuit pour les familles.",
         "offer_cta": "Oui, cela m'intéresse", "offer_note": "Ce bouton ouvre un e-mail à hello@dearlarbi.com. N'y mettez aucune donnée sur les résidents.",
         "subject": "Dossier d'activités mensuel pour notre maison de repos",
-        "home_link": "Dossier d'activités gratuit à imprimer",
+        "home_link": "Maisons de repos : activités gratuites à imprimer", "nav": "Activités",
         "acts": [
             {"t": "La table des odeurs", "m": "20 minutes · 2 à 6 personnes", "need": "De la menthe fraîche, de l'écorce d'orange, des grains de café et un bâton de cannelle, chacun dans un petit bol.",
              "steps": ["Présentez un bol à la fois et sentez-le d'abord vous-même.", "Tendez le bol et attendez. Laissez du temps.", "Posez une question ouverte : « À quoi cela vous fait-il penser ? »", "Laissez chacun raconter, sourire ou simplement profiter de l'odeur."],
@@ -167,7 +167,7 @@ PACK = {
         "offer": "نريد أن نعرف هل ترغب دور الرعاية في حزمة جديدة كل شهر، بالعربية والفرنسية والهولندية والإنجليزية. السعر المتوقع 29 يورو شهريًا لكل دار. ويبقى Dear Larbi مجانيًا للعائلات.",
         "offer_cta": "نعم، أنا مهتم", "offer_note": "يفتح هذا الزر رسالة إلى hello@dearlarbi.com. لا تكتب فيها أي معلومات عن المقيمين.",
         "subject": "حزمة أنشطة شهرية لدار الرعاية لدينا",
-        "home_link": "حزمة أنشطة مجانية للطباعة",
+        "home_link": "لدور الرعاية: أنشطة مجانية للطباعة", "nav": "أنشطة",
         "acts": [
             {"t": "طاولة الروائح", "m": "20 دقيقة · من شخصين إلى 6 أشخاص", "need": "نعناع طازج وقشر برتقال وحبوب قهوة وعود قرفة، كل منها في وعاء صغير.",
              "steps": ["اعرض وعاءً واحدًا في كل مرة وشمّه أنت أولًا.", "قدّم الوعاء وانتظر. أعطِ الناس وقتهم.", "اطرح سؤالًا مفتوحًا: «بماذا تذكّرك هذه الرائحة؟»", "دع كل شخص يحكي أو يبتسم أو يستمتع بالرائحة فقط."],
