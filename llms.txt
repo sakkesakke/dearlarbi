@@ -3,6 +3,7 @@
 > Free companion app and plain-language guides for people living with dementia and the families who care for them. In English, Dutch, French and Arabic. Made by Said Amghar in memory of his father Larbi. Information and support, not medical advice.
 
 - App: https://dearlarbi.com/app/
+- Free activity pack for care homes: https://dearlarbi.com/activities/
 - Privacy: https://dearlarbi.com/privacy.html (no cookies, no trackers)
 - Contact: hello@dearlarbi.com
 

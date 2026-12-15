@@ -13,6 +13,7 @@ Keep `<title>` at or under ~60 characters and meta descriptions at or under ~155
 
 ## Build and check
 1. `python3 tools/build_articles.py` (guides in `/guides/`, `/nl/gids/`, `/fr/guide/`, `/ar/guides/`, plus the guide lists on the home page)
-2. `python3 tools/build_i18n.py` (language home pages, hreflang, JSON-LD, `sitemap.xml`)
-3. `npx html-validate index.html privacy.html 404.html nl fr ar guides` must give 0 errors.
-4. Look at at least one Arabic page in a browser (RTL, numbers).
+2. `python3 tools/build_activities.py` (activity pack for care homes, text in `tools/activities_content.py`)
+3. `python3 tools/build_i18n.py` (language home pages, hreflang, JSON-LD, `sitemap.xml`)
+4. `npx html-validate index.html privacy.html 404.html nl fr ar guides activities` must give 0 errors.
+5. Look at at least one Arabic page in a browser (RTL, numbers).

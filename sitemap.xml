@@ -540,4 +540,40 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/guides/lewy-body-dementia-life-expectancy-treatment.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/guides/lewy-body-dementia-life-expectancy-treatment.html"/>
   </url>
+  <url>
+    <loc>https://dearlarbi.com/activities/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/activiteiten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/activities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/nl/activiteiten/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/activiteiten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/activities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/fr/activites/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/activiteiten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/activities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/activities/"/>
+  </url>
+  <url>
+    <loc>https://dearlarbi.com/ar/activities/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dearlarbi.com/activities/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://dearlarbi.com/nl/activiteiten/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dearlarbi.com/fr/activites/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://dearlarbi.com/ar/activities/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dearlarbi.com/activities/"/>
+  </url>
 </urlset>

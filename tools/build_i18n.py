@@ -12,6 +12,9 @@ import subprocess
 from pathlib import Path
 from bs4 import BeautifulSoup
 
+from build_activities import ALTERNATES, UPDATED, path as activities_path
+from build_articles import sitemap_entries
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://dearlarbi.com"
 LANGS = ["en", "nl", "fr", "ar"]
@@ -183,6 +186,8 @@ def build():
             soup.html["lang"] = lang
             soup.html["dir"] = "rtl" if lang in RTL else "ltr"
             translate(soup, lang, dicts)
+            for a in soup.select('a[data-i18n="for.c.4"]'):
+                a["href"] = activities_path(lang)
             set_head(soup, page, lang, dicts, 1)
             set_switcher(soup, page)
             rebase_paths(soup, "../")
@@ -202,19 +207,15 @@ def build():
                 lines.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url_for(page, l)}"/>')
             lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url_for(page, "en")}"/>')
             lines.append("  </url>")
-    try:
-        import sys
-        sys.path.insert(0, str(ROOT / "tools"))
-        from build_articles import sitemap_entries
-        for loc, alts in sitemap_entries():
+    activities = [(href, ALTERNATES) for _, href in ALTERNATES[:-1]]
+    for entries, updated in ((sitemap_entries(), TODAY), (activities, UPDATED)):
+        for loc, alts in entries:
             lines.append("  <url>")
             lines.append(f"    <loc>{loc}</loc>")
-            lines.append(f"    <lastmod>{TODAY}</lastmod>")
+            lines.append(f"    <lastmod>{updated}</lastmod>")
             for l, h in alts:
                 lines.append(f'    <xhtml:link rel="alternate" hreflang="{l}" href="{h}"/>')
             lines.append("  </url>")
-    except ImportError:
-        pass
     lines.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("built:", [str(p.relative_to(ROOT)) for p in sorted(ROOT.glob("*/*.html")) if p.parent.name in LANGS])

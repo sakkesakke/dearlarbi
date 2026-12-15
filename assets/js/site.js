@@ -184,5 +184,6 @@
   watchHeader();
   requestAnimationFrame(reveal); // measure after the first layout, not in the middle of the clock render
   setupForm();
+  document.querySelector("[data-print]")?.addEventListener("click", () => window.print());
   setInterval(renderClock, 60_000);
 })();
