@@ -17,3 +17,7 @@ Keep `<title>` at or under ~60 characters and meta descriptions at or under ~155
 3. `python3 tools/build_i18n.py` (language home pages, hreflang, JSON-LD, `sitemap.xml`)
 4. `npx html-validate index.html privacy.html 404.html nl fr ar guides activities` must give 0 errors.
 5. Look at at least one Arabic page in a browser (RTL, numbers).
+
+## Next ideas
+
+Planned ideas for after the Mindveto launch: read `docs/NEXT-IDEAS.md` before starting new features.
